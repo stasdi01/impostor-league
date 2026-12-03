@@ -55,6 +55,8 @@ npx expo start
 | ------------------------ | ---------------------------------------------------------- |
 | `npm run check`          | Typecheck, lint, tests with coverage, word bank validation |
 | `npm test`               | Unit and component tests                                   |
+| `npm run lint`           | ESLint and Prettier check                                  |
+| `npm run format`         | Format all files with Prettier                             |
 | `npm run e2e`            | Maestro end-to-end flows (Android emulator)                |
 | `npm run validate:words` | Check the word bank                                        |
 

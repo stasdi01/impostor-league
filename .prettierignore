@@ -1,0 +1,3 @@
+# Generated or vendor files (.gitignore entries are skipped too)
+package-lock.json
+assets/
