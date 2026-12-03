@@ -1,0 +1,15 @@
+/** Motion timings in milliseconds (PRD 6.3). */
+export const motion = {
+  screenTransition: 250,
+  cardReveal: 550,
+  cardHide: 400,
+  doneButtonFadeIn: 250,
+  whoStartsSpin: 1500,
+  resultPause: 800,
+  /** Small overshoot used for the card flip (cubic-bezier control points). */
+  overshootBezier: [0.34, 1.56, 0.64, 1],
+  /** Scale of a button while pressed. */
+  pressScale: 0.97,
+  /** Scale of the final name when the Who starts spin stops. */
+  whoStartsPopScale: 1.18,
+} as const;
