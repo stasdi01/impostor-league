@@ -1748,7 +1748,7 @@
     "name": "West Ham United",
     "sport": "football",
     "category": "club",
-    "hints": ["England", "London", "Claret and blue"],
+    "hints": ["England", "London", "Premier League"],
     "decoys": ["fb-c-crystal-palace", "fb-c-fulham", "fb-c-aston-villa"]
   },
   {
@@ -1764,7 +1764,7 @@
     "name": "Aston Villa",
     "sport": "football",
     "category": "club",
-    "hints": ["England", "Midlands", "Claret and blue"],
+    "hints": ["England", "Midlands", "European Cup"],
     "decoys": ["fb-c-wolves", "fb-c-west-ham", "fb-c-everton"]
   },
   {
@@ -1996,7 +1996,7 @@
     "name": "Galatasaray",
     "sport": "football",
     "category": "club",
-    "hints": ["Turkey", "Istanbul", "Yellow and red"],
+    "hints": ["Turkey", "Istanbul", "Europa League"],
     "decoys": ["fb-c-fenerbahce", "fb-c-besiktas", "fb-c-olympiacos"]
   },
   {
