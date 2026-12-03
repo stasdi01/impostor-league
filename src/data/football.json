@@ -1678,5 +1678,365 @@
     "category": "player",
     "hints": ["Argentina", "Midfielder", "Atlético Madrid"],
     "decoys": ["fb-p-enzo-fernandez", "fb-p-mac-allister", "fb-p-valverde"]
+  },
+  {
+    "id": "fb-c-manchester-united",
+    "name": "Manchester United",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Red shirts", "North West"],
+    "decoys": ["fb-c-manchester-city", "fb-c-liverpool", "fb-c-arsenal"]
+  },
+  {
+    "id": "fb-c-manchester-city",
+    "name": "Manchester City",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Sky blue", "North West"],
+    "decoys": ["fb-c-manchester-united", "fb-c-chelsea", "fb-c-liverpool"]
+  },
+  {
+    "id": "fb-c-liverpool",
+    "name": "Liverpool",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Red shirts", "Port city"],
+    "decoys": ["fb-c-everton", "fb-c-manchester-united", "fb-c-chelsea"]
+  },
+  {
+    "id": "fb-c-everton",
+    "name": "Everton",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Blue shirts", "North West"],
+    "decoys": ["fb-c-liverpool", "fb-c-aston-villa", "fb-c-west-ham"]
+  },
+  {
+    "id": "fb-c-arsenal",
+    "name": "Arsenal",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "London", "Red and white"],
+    "decoys": ["fb-c-tottenham", "fb-c-chelsea", "fb-c-manchester-united"]
+  },
+  {
+    "id": "fb-c-tottenham",
+    "name": "Tottenham Hotspur",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "London", "White shirts"],
+    "decoys": ["fb-c-arsenal", "fb-c-chelsea", "fb-c-newcastle"]
+  },
+  {
+    "id": "fb-c-chelsea",
+    "name": "Chelsea",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "London", "Blue shirts"],
+    "decoys": ["fb-c-arsenal", "fb-c-tottenham", "fb-c-manchester-city"]
+  },
+  {
+    "id": "fb-c-fulham",
+    "name": "Fulham",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "London", "White shirts"],
+    "decoys": ["fb-c-crystal-palace", "fb-c-west-ham", "fb-c-chelsea"]
+  },
+  {
+    "id": "fb-c-west-ham",
+    "name": "West Ham United",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "London", "Claret and blue"],
+    "decoys": ["fb-c-crystal-palace", "fb-c-fulham", "fb-c-aston-villa"]
+  },
+  {
+    "id": "fb-c-crystal-palace",
+    "name": "Crystal Palace",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "London", "Red and blue"],
+    "decoys": ["fb-c-fulham", "fb-c-west-ham", "fb-c-brighton"]
+  },
+  {
+    "id": "fb-c-aston-villa",
+    "name": "Aston Villa",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Midlands", "Claret and blue"],
+    "decoys": ["fb-c-wolves", "fb-c-west-ham", "fb-c-everton"]
+  },
+  {
+    "id": "fb-c-wolves",
+    "name": "Wolverhampton Wanderers",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Midlands", "Premier League"],
+    "decoys": ["fb-c-aston-villa", "fb-c-leicester", "fb-c-nottingham-forest"]
+  },
+  {
+    "id": "fb-c-newcastle",
+    "name": "Newcastle United",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Northern England", "Black and white"],
+    "decoys": ["fb-c-sunderland", "fb-c-leeds", "fb-c-tottenham"]
+  },
+  {
+    "id": "fb-c-sunderland",
+    "name": "Sunderland",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Northern England", "Red and white"],
+    "decoys": ["fb-c-newcastle", "fb-c-southampton", "fb-c-leeds"]
+  },
+  {
+    "id": "fb-c-leeds",
+    "name": "Leeds United",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Northern England", "White shirts"],
+    "decoys": ["fb-c-newcastle", "fb-c-sunderland", "fb-c-nottingham-forest"]
+  },
+  {
+    "id": "fb-c-leicester",
+    "name": "Leicester City",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Midlands", "Blue shirts"],
+    "decoys": ["fb-c-nottingham-forest", "fb-c-wolves", "fb-c-everton"]
+  },
+  {
+    "id": "fb-c-nottingham-forest",
+    "name": "Nottingham Forest",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "Midlands", "Red shirts"],
+    "decoys": ["fb-c-leicester", "fb-c-aston-villa", "fb-c-leeds"]
+  },
+  {
+    "id": "fb-c-brighton",
+    "name": "Brighton & Hove Albion",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "South coast", "Blue and white"],
+    "decoys": ["fb-c-southampton", "fb-c-bournemouth", "fb-c-crystal-palace"]
+  },
+  {
+    "id": "fb-c-southampton",
+    "name": "Southampton",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "South coast", "Red and white"],
+    "decoys": ["fb-c-brighton", "fb-c-bournemouth", "fb-c-sunderland"]
+  },
+  {
+    "id": "fb-c-bournemouth",
+    "name": "Bournemouth",
+    "sport": "football",
+    "category": "club",
+    "hints": ["England", "South coast", "Red and black"],
+    "decoys": ["fb-c-brighton", "fb-c-southampton", "fb-c-fulham"]
+  },
+  {
+    "id": "fb-c-real-madrid",
+    "name": "Real Madrid",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "White shirts", "Capital city"],
+    "decoys": ["fb-c-barcelona", "fb-c-atletico-madrid", "fb-c-valencia"]
+  },
+  {
+    "id": "fb-c-barcelona",
+    "name": "Barcelona",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Blue and red", "Second city"],
+    "decoys": ["fb-c-real-madrid", "fb-c-espanyol", "fb-c-atletico-madrid"]
+  },
+  {
+    "id": "fb-c-atletico-madrid",
+    "name": "Atlético Madrid",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Red and white", "Capital city"],
+    "decoys": ["fb-c-real-madrid", "fb-c-sevilla", "fb-c-valencia"]
+  },
+  {
+    "id": "fb-c-sevilla",
+    "name": "Sevilla",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "White shirts", "Europa League"],
+    "decoys": ["fb-c-real-betis", "fb-c-valencia", "fb-c-villarreal"]
+  },
+  {
+    "id": "fb-c-real-betis",
+    "name": "Real Betis",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Green and white", "La Liga"],
+    "decoys": ["fb-c-sevilla", "fb-c-celta-vigo", "fb-c-villarreal"]
+  },
+  {
+    "id": "fb-c-valencia",
+    "name": "Valencia",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "White shirts", "Mediterranean"],
+    "decoys": ["fb-c-villarreal", "fb-c-sevilla", "fb-c-atletico-madrid"]
+  },
+  {
+    "id": "fb-c-villarreal",
+    "name": "Villarreal",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Yellow shirts", "Europa League"],
+    "decoys": ["fb-c-valencia", "fb-c-real-betis", "fb-c-real-sociedad"]
+  },
+  {
+    "id": "fb-c-athletic-bilbao",
+    "name": "Athletic Bilbao",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Red and white", "La Liga"],
+    "decoys": ["fb-c-real-sociedad", "fb-c-celta-vigo", "fb-c-sevilla"]
+  },
+  {
+    "id": "fb-c-real-sociedad",
+    "name": "Real Sociedad",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Blue and white", "La Liga"],
+    "decoys": ["fb-c-athletic-bilbao", "fb-c-villarreal", "fb-c-celta-vigo"]
+  },
+  {
+    "id": "fb-c-celta-vigo",
+    "name": "Celta Vigo",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Sky blue", "La Liga"],
+    "decoys": ["fb-c-real-sociedad", "fb-c-espanyol", "fb-c-athletic-bilbao"]
+  },
+  {
+    "id": "fb-c-espanyol",
+    "name": "Espanyol",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Spain", "Blue and white", "Second city"],
+    "decoys": ["fb-c-barcelona", "fb-c-celta-vigo", "fb-c-real-betis"]
+  },
+  {
+    "id": "fb-c-benfica",
+    "name": "Benfica",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Portugal", "Capital city", "Red shirts"],
+    "decoys": ["fb-c-sporting", "fb-c-porto", "fb-c-braga"]
+  },
+  {
+    "id": "fb-c-sporting",
+    "name": "Sporting CP",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Portugal", "Capital city", "Green and white"],
+    "decoys": ["fb-c-benfica", "fb-c-porto", "fb-c-braga"]
+  },
+  {
+    "id": "fb-c-porto",
+    "name": "Porto",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Portugal", "Blue and white", "Second city"],
+    "decoys": ["fb-c-benfica", "fb-c-sporting", "fb-c-braga"]
+  },
+  {
+    "id": "fb-c-braga",
+    "name": "Braga",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Portugal", "Red shirts", "Primeira Liga"],
+    "decoys": ["fb-c-benfica", "fb-c-porto", "fb-c-sporting"]
+  },
+  {
+    "id": "fb-c-ajax",
+    "name": "Ajax",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Netherlands", "Eredivisie", "Youth academy"],
+    "decoys": ["fb-c-psv", "fb-c-feyenoord", "fb-c-benfica"]
+  },
+  {
+    "id": "fb-c-psv",
+    "name": "PSV Eindhoven",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Netherlands", "Eredivisie", "Red and white"],
+    "decoys": ["fb-c-ajax", "fb-c-feyenoord", "fb-c-az-alkmaar"]
+  },
+  {
+    "id": "fb-c-feyenoord",
+    "name": "Feyenoord",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Netherlands", "Eredivisie", "Port city"],
+    "decoys": ["fb-c-ajax", "fb-c-psv", "fb-c-az-alkmaar"]
+  },
+  {
+    "id": "fb-c-az-alkmaar",
+    "name": "AZ Alkmaar",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Netherlands", "Eredivisie", "Red shirts"],
+    "decoys": ["fb-c-psv", "fb-c-feyenoord", "fb-c-ajax"]
+  },
+  {
+    "id": "fb-c-galatasaray",
+    "name": "Galatasaray",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Turkey", "Istanbul", "Yellow and red"],
+    "decoys": ["fb-c-fenerbahce", "fb-c-besiktas", "fb-c-olympiacos"]
+  },
+  {
+    "id": "fb-c-fenerbahce",
+    "name": "Fenerbahçe",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Turkey", "Istanbul", "Yellow and blue"],
+    "decoys": ["fb-c-galatasaray", "fb-c-besiktas", "fb-c-panathinaikos"]
+  },
+  {
+    "id": "fb-c-besiktas",
+    "name": "Beşiktaş",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Turkey", "Istanbul", "Black and white"],
+    "decoys": ["fb-c-galatasaray", "fb-c-fenerbahce", "fb-c-paok"]
+  },
+  {
+    "id": "fb-c-olympiacos",
+    "name": "Olympiacos",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Greece", "Port city", "Red and white"],
+    "decoys": ["fb-c-panathinaikos", "fb-c-paok", "fb-c-galatasaray"]
+  },
+  {
+    "id": "fb-c-panathinaikos",
+    "name": "Panathinaikos",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Greece", "Capital city", "Green and white"],
+    "decoys": ["fb-c-olympiacos", "fb-c-paok", "fb-c-fenerbahce"]
+  },
+  {
+    "id": "fb-c-paok",
+    "name": "PAOK",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Greece", "Second city", "Black and white"],
+    "decoys": ["fb-c-olympiacos", "fb-c-panathinaikos", "fb-c-besiktas"]
   }
 ]
