@@ -1318,5 +1318,365 @@
     "category": "player",
     "hints": ["France", "Winger", "Bayern Munich"],
     "decoys": ["fb-p-saka", "fb-p-doku", "fb-p-raphinha"]
+  },
+  {
+    "id": "fb-p-neuer",
+    "name": "Manuel Neuer",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Goalkeeper", "Bayern Munich"],
+    "decoys": ["fb-p-buffon", "fb-p-casillas", "fb-p-ter-stegen"]
+  },
+  {
+    "id": "fb-p-thomas-muller",
+    "name": "Thomas Müller",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Bayern Munich", "Forward"],
+    "decoys": ["fb-p-reus", "fb-p-griezmann", "fb-p-havertz"]
+  },
+  {
+    "id": "fb-p-lahm",
+    "name": "Philipp Lahm",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Right back", "Bayern Munich"],
+    "decoys": ["fb-p-dani-alves", "fb-p-carvajal", "fb-p-cafu"]
+  },
+  {
+    "id": "fb-p-schweinsteiger",
+    "name": "Bastian Schweinsteiger",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Midfielder", "Bayern Munich"],
+    "decoys": ["fb-p-lampard", "fb-p-pirlo", "fb-p-busquets"]
+  },
+  {
+    "id": "fb-p-klose",
+    "name": "Miroslav Klose",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Striker", "World Cup"],
+    "decoys": ["fb-p-lewandowski", "fb-p-torres", "fb-p-mandzukic"]
+  },
+  {
+    "id": "fb-p-kimmich",
+    "name": "Joshua Kimmich",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Bayern Munich", "Midfielder"],
+    "decoys": ["fb-p-kroos", "fb-p-rodri", "fb-p-casemiro"]
+  },
+  {
+    "id": "fb-p-musiala",
+    "name": "Jamal Musiala",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Bayern Munich", "Attacking midfielder"],
+    "decoys": ["fb-p-wirtz", "fb-p-pedri", "fb-p-bellingham"]
+  },
+  {
+    "id": "fb-p-wirtz",
+    "name": "Florian Wirtz",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Bayer Leverkusen", "Attacking midfielder"],
+    "decoys": ["fb-p-musiala", "fb-p-bellingham", "fb-p-odegaard"]
+  },
+  {
+    "id": "fb-p-robben",
+    "name": "Arjen Robben",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Winger", "Bayern Munich"],
+    "decoys": ["fb-p-hazard", "fb-p-di-maria", "fb-p-salah"]
+  },
+  {
+    "id": "fb-p-reus",
+    "name": "Marco Reus",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Dortmund", "Forward"],
+    "decoys": ["fb-p-thomas-muller", "fb-p-griezmann", "fb-p-hazard"]
+  },
+  {
+    "id": "fb-p-hummels",
+    "name": "Mats Hummels",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Centre back", "Dortmund"],
+    "decoys": ["fb-p-van-dijk", "fb-p-varane", "fb-p-kompany"]
+  },
+  {
+    "id": "fb-p-gundogan",
+    "name": "İlkay Gündoğan",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Midfielder", "Manchester City"],
+    "decoys": ["fb-p-kroos", "fb-p-pirlo", "fb-p-rakitic"]
+  },
+  {
+    "id": "fb-p-sane",
+    "name": "Leroy Sané",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Winger", "Manchester City"],
+    "decoys": ["fb-p-hazard", "fb-p-salah", "fb-p-doku"]
+  },
+  {
+    "id": "fb-p-frenkie-de-jong",
+    "name": "Frenkie de Jong",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Midfielder", "Ajax"],
+    "decoys": ["fb-p-modric", "fb-p-kroos", "fb-p-verratti"]
+  },
+  {
+    "id": "fb-p-depay",
+    "name": "Memphis Depay",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Forward", "Lyon"],
+    "decoys": ["fb-p-benzema", "fb-p-dybala", "fb-p-higuain"]
+  },
+  {
+    "id": "fb-p-pele",
+    "name": "Pelé",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Santos", "Number 10"],
+    "decoys": ["fb-p-maradona", "fb-p-ronaldo-nazario", "fb-p-messi"]
+  },
+  {
+    "id": "fb-p-rivaldo",
+    "name": "Rivaldo",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Barcelona", "Attacking midfielder"],
+    "decoys": ["fb-p-ronaldinho", "fb-p-zidane", "fb-p-totti"]
+  },
+  {
+    "id": "fb-p-cafu",
+    "name": "Cafu",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Right back", "AC Milan"],
+    "decoys": ["fb-p-dani-alves", "fb-p-lahm", "fb-p-roberto-carlos"]
+  },
+  {
+    "id": "fb-p-gabriel-jesus",
+    "name": "Gabriel Jesus",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Forward", "Manchester City"],
+    "decoys": ["fb-p-firmino", "fb-p-darwin-nunez", "fb-p-lautaro"]
+  },
+  {
+    "id": "fb-p-emiliano-martinez",
+    "name": "Emiliano Martínez",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Argentina", "Goalkeeper", "Aston Villa"],
+    "decoys": ["fb-p-alisson", "fb-p-lloris", "fb-p-courtois"]
+  },
+  {
+    "id": "fb-p-julian-alvarez",
+    "name": "Julián Álvarez",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Argentina", "Forward", "Manchester City"],
+    "decoys": ["fb-p-lautaro", "fb-p-aguero", "fb-p-dybala"]
+  },
+  {
+    "id": "fb-p-mascherano",
+    "name": "Javier Mascherano",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Argentina", "Liverpool", "Defensive midfielder"],
+    "decoys": ["fb-p-kante", "fb-p-casemiro", "fb-p-rodri"]
+  },
+  {
+    "id": "fb-p-mandzukic",
+    "name": "Mario Mandžukić",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Croatia", "Striker", "Juventus"],
+    "decoys": ["fb-p-klose", "fb-p-lewandowski", "fb-p-diego-costa"]
+  },
+  {
+    "id": "fb-p-gvardiol",
+    "name": "Joško Gvardiol",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Croatia", "Centre back", "Manchester City"],
+    "decoys": ["fb-p-saliba", "fb-p-bastoni", "fb-p-marquinhos"]
+  },
+  {
+    "id": "fb-p-okocha",
+    "name": "Jay-Jay Okocha",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Africa", "Midfielder", "PSG"],
+    "decoys": ["fb-p-rivaldo", "fb-p-kaka", "fb-p-yaya-toure"]
+  },
+  {
+    "id": "fb-p-pulisic",
+    "name": "Christian Pulisic",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Winger", "Chelsea", "AC Milan"],
+    "decoys": ["fb-p-hazard", "fb-p-coman", "fb-p-saka"]
+  },
+  {
+    "id": "fb-p-forlan",
+    "name": "Diego Forlán",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Uruguay", "Striker", "Atlético Madrid"],
+    "decoys": ["fb-p-suarez", "fb-p-cavani", "fb-p-higuain"]
+  },
+  {
+    "id": "fb-p-darwin-nunez",
+    "name": "Darwin Núñez",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Uruguay", "Striker", "Liverpool"],
+    "decoys": ["fb-p-suarez", "fb-p-cavani", "fb-p-haaland"]
+  },
+  {
+    "id": "fb-p-james-rodriguez",
+    "name": "James Rodríguez",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Colombia", "Midfielder", "Real Madrid"],
+    "decoys": ["fb-p-ozil", "fb-p-kaka", "fb-p-dybala"]
+  },
+  {
+    "id": "fb-p-falcao",
+    "name": "Radamel Falcao",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Colombia", "Striker", "Atlético Madrid"],
+    "decoys": ["fb-p-forlan", "fb-p-cavani", "fb-p-lewandowski"]
+  },
+  {
+    "id": "fb-p-luis-diaz",
+    "name": "Luis Díaz",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Colombia", "Winger", "Liverpool"],
+    "decoys": ["fb-p-vinicius", "fb-p-raphinha", "fb-p-leao"]
+  },
+  {
+    "id": "fb-p-alexis-sanchez",
+    "name": "Alexis Sánchez",
+    "sport": "football",
+    "category": "player",
+    "hints": ["South America", "Forward", "Arsenal"],
+    "decoys": ["fb-p-suarez", "fb-p-cavani", "fb-p-di-maria"]
+  },
+  {
+    "id": "fb-p-arda-guler",
+    "name": "Arda Güler",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Midfielder", "Real Madrid", "Fenerbahçe"],
+    "decoys": ["fb-p-pedri", "fb-p-musiala", "fb-p-xavi-simons"]
+  },
+  {
+    "id": "fb-p-calhanoglu",
+    "name": "Hakan Çalhanoğlu",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Midfielder", "Inter Milan", "AC Milan"],
+    "decoys": ["fb-p-pirlo", "fb-p-eriksen", "fb-p-verratti"]
+  },
+  {
+    "id": "fb-p-eriksen",
+    "name": "Christian Eriksen",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Midfielder", "Tottenham", "Inter Milan"],
+    "decoys": ["fb-p-ozil", "fb-p-fabregas", "fb-p-odegaard"]
+  },
+  {
+    "id": "fb-p-shaqiri",
+    "name": "Xherdan Shaqiri",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Winger", "Liverpool", "Bayern Munich"],
+    "decoys": ["fb-p-mahrez", "fb-p-doku", "fb-p-ziyech"]
+  },
+  {
+    "id": "fb-p-alphonso-davies",
+    "name": "Alphonso Davies",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Left back", "Bayern Munich", "Bundesliga"],
+    "decoys": ["fb-p-theo-hernandez", "fb-p-nuno-mendes", "fb-p-robertson"]
+  },
+  {
+    "id": "fb-p-gnabry",
+    "name": "Serge Gnabry",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Winger", "Bayern Munich"],
+    "decoys": ["fb-p-sterling", "fb-p-saka", "fb-p-doku"]
+  },
+  {
+    "id": "fb-p-xavi-simons",
+    "name": "Xavi Simons",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Midfielder", "RB Leipzig"],
+    "decoys": ["fb-p-musiala", "fb-p-wirtz", "fb-p-odegaard"]
+  },
+  {
+    "id": "fb-p-gakpo",
+    "name": "Cody Gakpo",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Forward", "PSV Eindhoven"],
+    "decoys": ["fb-p-depay", "fb-p-leao", "fb-p-raphinha"]
+  },
+  {
+    "id": "fb-p-de-ligt",
+    "name": "Matthijs de Ligt",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Centre back", "Ajax"],
+    "decoys": ["fb-p-van-dijk", "fb-p-varane", "fb-p-hummels"]
+  },
+  {
+    "id": "fb-p-gyokeres",
+    "name": "Viktor Gyökeres",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Sweden", "Striker", "Sporting CP"],
+    "decoys": ["fb-p-haaland", "fb-p-isak", "fb-p-osimhen"]
+  },
+  {
+    "id": "fb-p-kubo",
+    "name": "Takefusa Kubo",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Winger", "Real Sociedad", "La Liga"],
+    "decoys": ["fb-p-son", "fb-p-doku", "fb-p-olise"]
+  },
+  {
+    "id": "fb-p-ziyech",
+    "name": "Hakim Ziyech",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Africa", "Winger", "Ajax"],
+    "decoys": ["fb-p-mahrez", "fb-p-shaqiri", "fb-p-salah"]
+  },
+  {
+    "id": "fb-p-de-paul",
+    "name": "Rodrigo De Paul",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Argentina", "Midfielder", "Atlético Madrid"],
+    "decoys": ["fb-p-enzo-fernandez", "fb-p-mac-allister", "fb-p-valverde"]
   }
 ]
