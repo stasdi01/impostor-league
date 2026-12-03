@@ -97,6 +97,18 @@ The Maestro flows in `.maestro/` run against the app on an Android emulator.
 
    Screenshots and reports are saved in `e2e-output/`.
 
+## Builds
+
+Builds run on [EAS Build](https://docs.expo.dev/build/introduction/), with three profiles in `eas.json`:
+
+| Profile       | What it builds                           |
+| ------------- | ---------------------------------------- |
+| `development` | Development build for testing on devices |
+| `preview`     | Android APK and iOS build for testers    |
+| `production`  | Store builds (Play AAB, App Store IPA)   |
+
+Build numbers are managed by EAS and go up automatically for production builds.
+
 ## License
 
 Copyright © 2026 Dimitrije Stasic. All rights reserved.
