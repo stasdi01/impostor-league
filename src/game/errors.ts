@@ -18,3 +18,16 @@ export class InvalidSetupError extends Error {
     this.code = code;
   }
 }
+
+export type WordBankErrorCode = 'EMPTY_POOL' | 'NO_WORDS_WITH_HINTS' | 'NO_WORDS_WITH_DECOYS';
+
+/** Thrown when the word bank has no usable word for a round. `code` says exactly why. */
+export class WordBankError extends Error {
+  readonly code: WordBankErrorCode;
+
+  constructor(code: WordBankErrorCode, message: string) {
+    super(message);
+    this.name = 'WordBankError';
+    this.code = code;
+  }
+}
