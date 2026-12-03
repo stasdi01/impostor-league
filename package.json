@@ -12,6 +12,7 @@
     "format": "prettier --write .",
     "test": "jest",
     "test:coverage": "jest --coverage",
+    "e2e": "maestro test .maestro --test-output-dir=e2e-output",
     "check": "npm run typecheck && npm run lint && npm run test:coverage"
   },
   "dependencies": {

@@ -69,6 +69,32 @@ npx expo start
 - End-to-end flows for full rounds in both modes
 - CI runs on every push
 
+### End-to-end tests (Android)
+
+The Maestro flows in `.maestro/` run against the app on an Android emulator.
+
+1. Install Java 17 or newer, Android Studio with an emulator, and the
+   [Maestro CLI](https://docs.maestro.dev):
+
+   ```bash
+   curl -fsSL "https://get.maestro.mobile.dev" | bash
+   ```
+
+2. Start the emulator, then build and install a release build of the app
+   (the JavaScript is bundled in, so no dev server is needed):
+
+   ```bash
+   npx expo run:android --variant release
+   ```
+
+3. Run the flows:
+
+   ```bash
+   npm run e2e
+   ```
+
+   Screenshots and reports are saved in `e2e-output/`.
+
 ## License
 
 Copyright © 2026 Dimitrije Stasic. All rights reserved.

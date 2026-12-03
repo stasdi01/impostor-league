@@ -1,0 +1,12 @@
+# Smoke test: the app starts from a clean install and shows Home.
+appId: com.stasdi.impostorleague
+tags:
+  - smoke
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: 'home-screen'
+- assertVisible: 'Impostor League'
+- assertVisible: 'Find the fake fan'
+- takeScreenshot: home

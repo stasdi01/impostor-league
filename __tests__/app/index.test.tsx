@@ -9,4 +9,10 @@ describe('Home screen', () => {
     expect(screen.getByText('Impostor League')).toBeOnTheScreen();
     expect(screen.getByText('Find the fake fan')).toBeOnTheScreen();
   });
+
+  it('has the home-screen test ID the Maestro smoke flow looks for', async () => {
+    await render(<HomeScreen />);
+
+    expect(screen.getByTestId('home-screen')).toBeOnTheScreen();
+  });
 });
