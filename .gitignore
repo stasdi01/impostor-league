@@ -48,3 +48,5 @@ coverage/
 
 # Maestro screenshots and reports
 e2e-output/
+
+design/
