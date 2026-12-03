@@ -1,0 +1,70 @@
+# Impostor League
+
+The sports impostor party game. Find the fake fan.
+
+Impostor League is a pass-and-play party game for 3–15 friends in the same room, on one phone.
+Everyone gets a secret football or basketball word, a player or a club, except the impostor.
+Give one-word clues, talk it out, vote out loud, and reveal who was faking it.
+
+> **Status:** in development. Coming to Google Play and the App Store.
+
+## Features
+
+- Two game modes
+  - **Impostor:** the impostor knows their role and gets only a hint
+  - **Different player:** the impostor gets a related word and doesn't know they're the impostor
+- Football and basketball: players, clubs, or a mix
+- 3–15 players, 1–3 impostors
+- Works fully offline, with no account and no sign-up
+- Hold-to-reveal cards, smooth animations and haptics
+- Remembers your group and settings
+
+## Tech stack
+
+- Expo, React Native, TypeScript (strict)
+- Expo Router, Zustand, MMKV
+- Reanimated, Gesture Handler, Lottie
+- Jest, React Native Testing Library, Maestro
+- PostHog (anonymous analytics), Sentry (crash reporting)
+- GitHub Actions CI, EAS Build / Submit / Update
+
+## Architecture
+
+```
+app/          Screens (UI only)
+src/game/     Game engine: pure TypeScript, fully unit tested
+src/data/     Word bank (JSON, shipped with the app)
+src/store/    Zustand stores
+src/components/, src/theme/, src/lib/
+```
+
+The game engine has no React, storage or network code. Randomness is passed in,
+so every rule (impostor limits, fair shuffling, who starts, no repeated words)
+is tested with fixed seeds.
+
+## Getting started
+
+```bash
+npm install
+npx expo start
+```
+
+## Scripts
+
+| Command                  | What it does                                               |
+| ------------------------ | ---------------------------------------------------------- |
+| `npm run check`          | Typecheck, lint, tests with coverage, word bank validation |
+| `npm test`               | Unit and component tests                                   |
+| `npm run e2e`            | Maestro end-to-end flows (Android emulator)                |
+| `npm run validate:words` | Check the word bank                                        |
+
+## Testing
+
+- Game engine: 100% test coverage
+- Rest of the app: 85%+ coverage
+- End-to-end flows for full rounds in both modes
+- CI runs on every push
+
+## License
+
+Copyright © 2026 Dimitrije Stasic. All rights reserved.
