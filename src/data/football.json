@@ -470,5 +470,477 @@
     "category": "player",
     "hints": ["Brazil", "Centre back", "Real Madrid"],
     "decoys": ["fb-p-rudiger", "fb-p-araujo", "fb-p-pepe"]
+  },
+  {
+    "id": "fb-p-rooney",
+    "name": "Wayne Rooney",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Manchester United", "Striker"],
+    "decoys": ["fb-p-kane", "fb-p-gerrard", "fb-p-vardy"]
+  },
+  {
+    "id": "fb-p-gerrard",
+    "name": "Steven Gerrard",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Liverpool", "Midfielder"],
+    "decoys": ["fb-p-lampard", "fb-p-scholes", "fb-p-rooney"]
+  },
+  {
+    "id": "fb-p-lampard",
+    "name": "Frank Lampard",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Chelsea", "Midfielder"],
+    "decoys": ["fb-p-gerrard", "fb-p-scholes", "fb-p-fabregas"]
+  },
+  {
+    "id": "fb-p-beckham",
+    "name": "David Beckham",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Manchester United", "Real Madrid"],
+    "decoys": ["fb-p-gerrard", "fb-p-lampard", "fb-p-figo"]
+  },
+  {
+    "id": "fb-p-henry",
+    "name": "Thierry Henry",
+    "sport": "football",
+    "category": "player",
+    "hints": ["France", "Arsenal", "Striker"],
+    "decoys": ["fb-p-drogba", "fb-p-aguero", "fb-p-benzema"]
+  },
+  {
+    "id": "fb-p-giggs",
+    "name": "Ryan Giggs",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Winger", "Manchester United", "One-club man"],
+    "decoys": ["fb-p-figo", "fb-p-bale", "fb-p-hazard"]
+  },
+  {
+    "id": "fb-p-scholes",
+    "name": "Paul Scholes",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Manchester United", "Midfielder"],
+    "decoys": ["fb-p-lampard", "fb-p-gerrard", "fb-p-xavi"]
+  },
+  {
+    "id": "fb-p-ferdinand",
+    "name": "Rio Ferdinand",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Centre back", "Manchester United"],
+    "decoys": ["fb-p-terry", "fb-p-kompany", "fb-p-van-dijk"]
+  },
+  {
+    "id": "fb-p-vidic",
+    "name": "Nemanja Vidić",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Serbia", "Centre back", "Manchester United"],
+    "decoys": ["fb-p-terry", "fb-p-kompany", "fb-p-pepe"]
+  },
+  {
+    "id": "fb-p-terry",
+    "name": "John Terry",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Chelsea", "Centre back"],
+    "decoys": ["fb-p-ferdinand", "fb-p-kompany", "fb-p-ramos"]
+  },
+  {
+    "id": "fb-p-drogba",
+    "name": "Didier Drogba",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Africa", "Chelsea", "Striker"],
+    "decoys": ["fb-p-henry", "fb-p-etoo", "fb-p-lukaku"]
+  },
+  {
+    "id": "fb-p-cech",
+    "name": "Petr Čech",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Goalkeeper", "Chelsea", "Arsenal"],
+    "decoys": ["fb-p-schmeichel", "fb-p-alisson", "fb-p-casillas"]
+  },
+  {
+    "id": "fb-p-ashley-cole",
+    "name": "Ashley Cole",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Left back", "Chelsea"],
+    "decoys": ["fb-p-robertson", "fb-p-marcelo", "fb-p-alexander-arnold"]
+  },
+  {
+    "id": "fb-p-schmeichel",
+    "name": "Peter Schmeichel",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Goalkeeper", "Manchester United", "Premier League"],
+    "decoys": ["fb-p-cech", "fb-p-casillas", "fb-p-alisson"]
+  },
+  {
+    "id": "fb-p-van-persie",
+    "name": "Robin van Persie",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Striker", "Arsenal"],
+    "decoys": ["fb-p-aguero", "fb-p-lewandowski", "fb-p-kane"]
+  },
+  {
+    "id": "fb-p-fabregas",
+    "name": "Cesc Fàbregas",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Spain", "Arsenal", "Midfielder"],
+    "decoys": ["fb-p-ozil", "fb-p-david-silva", "fb-p-xabi-alonso"]
+  },
+  {
+    "id": "fb-p-david-silva",
+    "name": "David Silva",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Spain", "Manchester City", "Midfielder"],
+    "decoys": ["fb-p-fabregas", "fb-p-iniesta", "fb-p-ozil"]
+  },
+  {
+    "id": "fb-p-salah",
+    "name": "Mohamed Salah",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Liverpool", "Winger", "Africa"],
+    "decoys": ["fb-p-sterling", "fb-p-hazard", "fb-p-son"]
+  },
+  {
+    "id": "fb-p-van-dijk",
+    "name": "Virgil van Dijk",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Netherlands", "Centre back", "Liverpool"],
+    "decoys": ["fb-p-ruben-dias", "fb-p-ferdinand", "fb-p-terry"]
+  },
+  {
+    "id": "fb-p-mane",
+    "name": "Sadio Mané",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Africa", "Liverpool", "Forward"],
+    "decoys": ["fb-p-son", "fb-p-sterling", "fb-p-mahrez"]
+  },
+  {
+    "id": "fb-p-firmino",
+    "name": "Roberto Firmino",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Liverpool", "Forward"],
+    "decoys": ["fb-p-benzema", "fb-p-neymar", "fb-p-havertz"]
+  },
+  {
+    "id": "fb-p-alexander-arnold",
+    "name": "Trent Alexander-Arnold",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Right back", "Liverpool"],
+    "decoys": ["fb-p-walker", "fb-p-carvajal", "fb-p-ashley-cole"]
+  },
+  {
+    "id": "fb-p-alisson",
+    "name": "Alisson",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Goalkeeper", "Liverpool"],
+    "decoys": ["fb-p-cech", "fb-p-courtois", "fb-p-oblak"]
+  },
+  {
+    "id": "fb-p-henderson",
+    "name": "Jordan Henderson",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Midfielder", "Liverpool"],
+    "decoys": ["fb-p-rice", "fb-p-lampard", "fb-p-kante"]
+  },
+  {
+    "id": "fb-p-de-bruyne",
+    "name": "Kevin De Bruyne",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Belgium", "Manchester City", "Midfielder"],
+    "decoys": ["fb-p-ozil", "fb-p-bruno-fernandes", "fb-p-hazard"]
+  },
+  {
+    "id": "fb-p-haaland",
+    "name": "Erling Haaland",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Striker", "Manchester City", "Dortmund"],
+    "decoys": ["fb-p-kane", "fb-p-lewandowski", "fb-p-isak"]
+  },
+  {
+    "id": "fb-p-aguero",
+    "name": "Sergio Agüero",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Argentina", "Manchester City", "Striker"],
+    "decoys": ["fb-p-suarez", "fb-p-van-persie", "fb-p-kane"]
+  },
+  {
+    "id": "fb-p-kompany",
+    "name": "Vincent Kompany",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Belgium", "Centre back", "Manchester City"],
+    "decoys": ["fb-p-terry", "fb-p-vidic", "fb-p-van-dijk"]
+  },
+  {
+    "id": "fb-p-yaya-toure",
+    "name": "Yaya Touré",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Africa", "Manchester City", "Midfielder"],
+    "decoys": ["fb-p-pogba", "fb-p-kante", "fb-p-casemiro"]
+  },
+  {
+    "id": "fb-p-sterling",
+    "name": "Raheem Sterling",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Winger", "Manchester City"],
+    "decoys": ["fb-p-saka", "fb-p-salah", "fb-p-hazard"]
+  },
+  {
+    "id": "fb-p-foden",
+    "name": "Phil Foden",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Manchester City", "Midfielder"],
+    "decoys": ["fb-p-palmer", "fb-p-saka", "fb-p-bellingham"]
+  },
+  {
+    "id": "fb-p-mahrez",
+    "name": "Riyad Mahrez",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Africa", "Winger", "Leicester City"],
+    "decoys": ["fb-p-salah", "fb-p-son", "fb-p-hazard"]
+  },
+  {
+    "id": "fb-p-kane",
+    "name": "Harry Kane",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Striker", "Tottenham"],
+    "decoys": ["fb-p-haaland", "fb-p-lewandowski", "fb-p-rooney"]
+  },
+  {
+    "id": "fb-p-son",
+    "name": "Son Heung-min",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Tottenham", "Forward", "Premier League"],
+    "decoys": ["fb-p-salah", "fb-p-mane", "fb-p-sterling"]
+  },
+  {
+    "id": "fb-p-saka",
+    "name": "Bukayo Saka",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Arsenal", "Winger"],
+    "decoys": ["fb-p-sterling", "fb-p-foden", "fb-p-grealish"]
+  },
+  {
+    "id": "fb-p-odegaard",
+    "name": "Martin Ødegaard",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Arsenal", "Midfielder", "Premier League"],
+    "decoys": ["fb-p-ozil", "fb-p-bruno-fernandes", "fb-p-de-bruyne"]
+  },
+  {
+    "id": "fb-p-rice",
+    "name": "Declan Rice",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Midfielder", "West Ham"],
+    "decoys": ["fb-p-henderson", "fb-p-kante", "fb-p-caicedo"]
+  },
+  {
+    "id": "fb-p-rashford",
+    "name": "Marcus Rashford",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Manchester United", "Forward"],
+    "decoys": ["fb-p-sterling", "fb-p-saka", "fb-p-grealish"]
+  },
+  {
+    "id": "fb-p-hazard",
+    "name": "Eden Hazard",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Belgium", "Chelsea", "Winger"],
+    "decoys": ["fb-p-salah", "fb-p-sterling", "fb-p-bale"]
+  },
+  {
+    "id": "fb-p-kante",
+    "name": "N'Golo Kanté",
+    "sport": "football",
+    "category": "player",
+    "hints": ["France", "Chelsea", "Midfielder"],
+    "decoys": ["fb-p-casemiro", "fb-p-rice", "fb-p-pogba"]
+  },
+  {
+    "id": "fb-p-palmer",
+    "name": "Cole Palmer",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Chelsea", "Midfielder"],
+    "decoys": ["fb-p-foden", "fb-p-odegaard", "fb-p-bellingham"]
+  },
+  {
+    "id": "fb-p-vardy",
+    "name": "Jamie Vardy",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Leicester City", "Striker"],
+    "decoys": ["fb-p-kane", "fb-p-watkins", "fb-p-rooney"]
+  },
+  {
+    "id": "fb-p-pogba",
+    "name": "Paul Pogba",
+    "sport": "football",
+    "category": "player",
+    "hints": ["France", "Manchester United", "Juventus"],
+    "decoys": ["fb-p-kante", "fb-p-yaya-toure", "fb-p-casemiro"]
+  },
+  {
+    "id": "fb-p-lukaku",
+    "name": "Romelu Lukaku",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Belgium", "Striker", "Inter Milan"],
+    "decoys": ["fb-p-drogba", "fb-p-haaland", "fb-p-lewandowski"]
+  },
+  {
+    "id": "fb-p-ozil",
+    "name": "Mesut Özil",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Arsenal", "Real Madrid"],
+    "decoys": ["fb-p-de-bruyne", "fb-p-odegaard", "fb-p-fabregas"]
+  },
+  {
+    "id": "fb-p-mac-allister",
+    "name": "Alexis Mac Allister",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Argentina", "Liverpool", "Midfielder"],
+    "decoys": ["fb-p-enzo-fernandez", "fb-p-rice", "fb-p-caicedo"]
+  },
+  {
+    "id": "fb-p-szoboszlai",
+    "name": "Dominik Szoboszlai",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Liverpool", "Midfielder", "RB Leipzig"],
+    "decoys": ["fb-p-odegaard", "fb-p-bruno-fernandes", "fb-p-palmer"]
+  },
+  {
+    "id": "fb-p-isak",
+    "name": "Alexander Isak",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Striker", "Newcastle United", "Real Sociedad"],
+    "decoys": ["fb-p-haaland", "fb-p-watkins", "fb-p-kane"]
+  },
+  {
+    "id": "fb-p-bruno-guimaraes",
+    "name": "Bruno Guimarães",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Midfielder", "Newcastle United"],
+    "decoys": ["fb-p-casemiro", "fb-p-caicedo", "fb-p-rice"]
+  },
+  {
+    "id": "fb-p-watkins",
+    "name": "Ollie Watkins",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Striker", "Aston Villa"],
+    "decoys": ["fb-p-vardy", "fb-p-isak", "fb-p-kane"]
+  },
+  {
+    "id": "fb-p-grealish",
+    "name": "Jack Grealish",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Winger", "Aston Villa"],
+    "decoys": ["fb-p-sterling", "fb-p-rashford", "fb-p-saka"]
+  },
+  {
+    "id": "fb-p-walker",
+    "name": "Kyle Walker",
+    "sport": "football",
+    "category": "player",
+    "hints": ["England", "Right back", "Manchester City"],
+    "decoys": ["fb-p-alexander-arnold", "fb-p-carvajal", "fb-p-ashley-cole"]
+  },
+  {
+    "id": "fb-p-caicedo",
+    "name": "Moisés Caicedo",
+    "sport": "football",
+    "category": "player",
+    "hints": ["South America", "Chelsea", "Midfielder"],
+    "decoys": ["fb-p-rice", "fb-p-kante", "fb-p-bruno-guimaraes"]
+  },
+  {
+    "id": "fb-p-enzo-fernandez",
+    "name": "Enzo Fernández",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Argentina", "Chelsea", "Midfielder"],
+    "decoys": ["fb-p-mac-allister", "fb-p-rice", "fb-p-bruno-guimaraes"]
+  },
+  {
+    "id": "fb-p-havertz",
+    "name": "Kai Havertz",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Germany", "Chelsea", "Arsenal"],
+    "decoys": ["fb-p-firmino", "fb-p-isak", "fb-p-benzema"]
+  },
+  {
+    "id": "fb-p-martinelli",
+    "name": "Gabriel Martinelli",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Brazil", "Arsenal", "Winger"],
+    "decoys": ["fb-p-raphinha", "fb-p-vinicius", "fb-p-rodrygo"]
+  },
+  {
+    "id": "fb-p-robertson",
+    "name": "Andrew Robertson",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Left back", "Liverpool", "Premier League"],
+    "decoys": ["fb-p-ashley-cole", "fb-p-marcelo", "fb-p-walker"]
+  },
+  {
+    "id": "fb-p-xhaka",
+    "name": "Granit Xhaka",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Arsenal", "Midfielder", "Bayer Leverkusen"],
+    "decoys": ["fb-p-rice", "fb-p-kante", "fb-p-casemiro"]
+  },
+  {
+    "id": "fb-p-doku",
+    "name": "Jérémy Doku",
+    "sport": "football",
+    "category": "player",
+    "hints": ["Belgium", "Winger", "Manchester City"],
+    "decoys": ["fb-p-saka", "fb-p-martinelli", "fb-p-hazard"]
   }
 ]
