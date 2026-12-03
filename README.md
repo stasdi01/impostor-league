@@ -45,6 +45,8 @@ is tested with fixed seeds.
 
 ## Getting started
 
+Requires Node.js 24 (see `.nvmrc`).
+
 ```bash
 npm install
 npx expo start
