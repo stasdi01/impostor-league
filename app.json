@@ -40,6 +40,17 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "0afa543b-50bf-4651-a61f-35b4bf486ac2"
+      }
+    },
+    "owner": "didastas"
   }
 }
