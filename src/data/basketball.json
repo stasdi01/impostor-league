@@ -1262,5 +1262,445 @@
     "category": "player",
     "hints": ["Spain", "Point guard", "EuroLeague"],
     "decoys": ["bb-p-mike-james", "bb-p-punter", "bb-p-calathes"]
+  },
+  {
+    "id": "bb-c-atlanta-hawks",
+    "name": "Atlanta Hawks",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Red shirts", "South"],
+    "decoys": ["bb-c-charlotte-hornets", "bb-c-miami-heat", "bb-c-orlando-magic"]
+  },
+  {
+    "id": "bb-c-boston-celtics",
+    "name": "Boston Celtics",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Green and white", "Historic franchise"],
+    "decoys": ["bb-c-new-york-knicks", "bb-c-philadelphia-76ers", "bb-c-los-angeles-lakers"]
+  },
+  {
+    "id": "bb-c-brooklyn-nets",
+    "name": "Brooklyn Nets",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Black and white", "East Coast"],
+    "decoys": ["bb-c-new-york-knicks", "bb-c-philadelphia-76ers", "bb-c-boston-celtics"]
+  },
+  {
+    "id": "bb-c-charlotte-hornets",
+    "name": "Charlotte Hornets",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Purple shirts", "South"],
+    "decoys": ["bb-c-atlanta-hawks", "bb-c-orlando-magic", "bb-c-new-orleans-pelicans"]
+  },
+  {
+    "id": "bb-c-chicago-bulls",
+    "name": "Chicago Bulls",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Red and black", "Midwest"],
+    "decoys": ["bb-c-detroit-pistons", "bb-c-milwaukee-bucks", "bb-c-cleveland-cavaliers"]
+  },
+  {
+    "id": "bb-c-cleveland-cavaliers",
+    "name": "Cleveland Cavaliers",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Midwest", "NBA champions"],
+    "decoys": ["bb-c-detroit-pistons", "bb-c-indiana-pacers", "bb-c-chicago-bulls"]
+  },
+  {
+    "id": "bb-c-dallas-mavericks",
+    "name": "Dallas Mavericks",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Texas", "Blue shirts"],
+    "decoys": ["bb-c-houston-rockets", "bb-c-san-antonio-spurs", "bb-c-oklahoma-city-thunder"]
+  },
+  {
+    "id": "bb-c-denver-nuggets",
+    "name": "Denver Nuggets",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Navy and gold", "NBA champions"],
+    "decoys": ["bb-c-utah-jazz", "bb-c-minnesota-timberwolves", "bb-c-oklahoma-city-thunder"]
+  },
+  {
+    "id": "bb-c-detroit-pistons",
+    "name": "Detroit Pistons",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Midwest", "Red and blue"],
+    "decoys": ["bb-c-chicago-bulls", "bb-c-cleveland-cavaliers", "bb-c-indiana-pacers"]
+  },
+  {
+    "id": "bb-c-golden-state-warriors",
+    "name": "Golden State Warriors",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "California", "Blue and yellow"],
+    "decoys": ["bb-c-los-angeles-lakers", "bb-c-los-angeles-clippers", "bb-c-sacramento-kings"]
+  },
+  {
+    "id": "bb-c-houston-rockets",
+    "name": "Houston Rockets",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Texas", "Red shirts"],
+    "decoys": ["bb-c-dallas-mavericks", "bb-c-san-antonio-spurs", "bb-c-memphis-grizzlies"]
+  },
+  {
+    "id": "bb-c-indiana-pacers",
+    "name": "Indiana Pacers",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Midwest", "Navy and gold"],
+    "decoys": ["bb-c-cleveland-cavaliers", "bb-c-milwaukee-bucks", "bb-c-detroit-pistons"]
+  },
+  {
+    "id": "bb-c-los-angeles-clippers",
+    "name": "Los Angeles Clippers",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "California", "Red and blue"],
+    "decoys": ["bb-c-los-angeles-lakers", "bb-c-golden-state-warriors", "bb-c-phoenix-suns"]
+  },
+  {
+    "id": "bb-c-los-angeles-lakers",
+    "name": "Los Angeles Lakers",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "California", "Historic franchise"],
+    "decoys": ["bb-c-boston-celtics", "bb-c-los-angeles-clippers", "bb-c-golden-state-warriors"]
+  },
+  {
+    "id": "bb-c-memphis-grizzlies",
+    "name": "Memphis Grizzlies",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "South", "Expansion team"],
+    "decoys": ["bb-c-new-orleans-pelicans", "bb-c-houston-rockets", "bb-c-oklahoma-city-thunder"]
+  },
+  {
+    "id": "bb-c-miami-heat",
+    "name": "Miami Heat",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "South", "Red and black"],
+    "decoys": ["bb-c-orlando-magic", "bb-c-atlanta-hawks", "bb-c-new-york-knicks"]
+  },
+  {
+    "id": "bb-c-milwaukee-bucks",
+    "name": "Milwaukee Bucks",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Midwest", "Green shirts"],
+    "decoys": ["bb-c-chicago-bulls", "bb-c-indiana-pacers", "bb-c-minnesota-timberwolves"]
+  },
+  {
+    "id": "bb-c-minnesota-timberwolves",
+    "name": "Minnesota Timberwolves",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Midwest", "Expansion team"],
+    "decoys": ["bb-c-milwaukee-bucks", "bb-c-denver-nuggets", "bb-c-utah-jazz"]
+  },
+  {
+    "id": "bb-c-new-orleans-pelicans",
+    "name": "New Orleans Pelicans",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "South", "Navy and gold"],
+    "decoys": ["bb-c-memphis-grizzlies", "bb-c-charlotte-hornets", "bb-c-san-antonio-spurs"]
+  },
+  {
+    "id": "bb-c-new-york-knicks",
+    "name": "New York Knicks",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "East Coast", "Historic franchise"],
+    "decoys": ["bb-c-brooklyn-nets", "bb-c-boston-celtics", "bb-c-miami-heat"]
+  },
+  {
+    "id": "bb-c-oklahoma-city-thunder",
+    "name": "Oklahoma City Thunder",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "NBA champions", "Blue shirts"],
+    "decoys": ["bb-c-denver-nuggets", "bb-c-dallas-mavericks", "bb-c-minnesota-timberwolves"]
+  },
+  {
+    "id": "bb-c-orlando-magic",
+    "name": "Orlando Magic",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "South", "Expansion team"],
+    "decoys": ["bb-c-miami-heat", "bb-c-atlanta-hawks", "bb-c-charlotte-hornets"]
+  },
+  {
+    "id": "bb-c-philadelphia-76ers",
+    "name": "Philadelphia 76ers",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "East Coast", "Red and blue"],
+    "decoys": ["bb-c-boston-celtics", "bb-c-new-york-knicks", "bb-c-washington-wizards"]
+  },
+  {
+    "id": "bb-c-phoenix-suns",
+    "name": "Phoenix Suns",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Purple shirts"],
+    "decoys": ["bb-c-sacramento-kings", "bb-c-utah-jazz", "bb-c-los-angeles-clippers"]
+  },
+  {
+    "id": "bb-c-portland-trail-blazers",
+    "name": "Portland Trail Blazers",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Red and black", "NBA champions"],
+    "decoys": ["bb-c-utah-jazz", "bb-c-sacramento-kings", "bb-c-phoenix-suns"]
+  },
+  {
+    "id": "bb-c-sacramento-kings",
+    "name": "Sacramento Kings",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "California", "Purple shirts"],
+    "decoys": ["bb-c-golden-state-warriors", "bb-c-phoenix-suns", "bb-c-portland-trail-blazers"]
+  },
+  {
+    "id": "bb-c-san-antonio-spurs",
+    "name": "San Antonio Spurs",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Texas", "Black and white"],
+    "decoys": ["bb-c-houston-rockets", "bb-c-dallas-mavericks", "bb-c-new-orleans-pelicans"]
+  },
+  {
+    "id": "bb-c-toronto-raptors",
+    "name": "Toronto Raptors",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Red shirts", "NBA champions"],
+    "decoys": ["bb-c-new-york-knicks", "bb-c-philadelphia-76ers", "bb-c-milwaukee-bucks"]
+  },
+  {
+    "id": "bb-c-utah-jazz",
+    "name": "Utah Jazz",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Western Conference", "Purple shirts"],
+    "decoys": ["bb-c-denver-nuggets", "bb-c-portland-trail-blazers", "bb-c-phoenix-suns"]
+  },
+  {
+    "id": "bb-c-washington-wizards",
+    "name": "Washington Wizards",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Eastern Conference", "Capital city", "Red and blue"],
+    "decoys": ["bb-c-philadelphia-76ers", "bb-c-atlanta-hawks", "bb-c-brooklyn-nets"]
+  },
+  {
+    "id": "bb-c-real-madrid",
+    "name": "Real Madrid",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Spain", "Capital city", "European Cup"],
+    "decoys": ["bb-c-barcelona", "bb-c-baskonia", "bb-c-valencia-basket"]
+  },
+  {
+    "id": "bb-c-barcelona",
+    "name": "Barcelona",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Spain", "Blue and red", "Mediterranean"],
+    "decoys": ["bb-c-real-madrid", "bb-c-baskonia", "bb-c-unicaja"]
+  },
+  {
+    "id": "bb-c-baskonia",
+    "name": "Baskonia",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Spain", "EuroLeague", "Blue and red"],
+    "decoys": ["bb-c-valencia-basket", "bb-c-unicaja", "bb-c-barcelona"]
+  },
+  {
+    "id": "bb-c-valencia-basket",
+    "name": "Valencia Basket",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Spain", "Mediterranean", "EuroLeague"],
+    "decoys": ["bb-c-unicaja", "bb-c-baskonia", "bb-c-real-madrid"]
+  },
+  {
+    "id": "bb-c-unicaja",
+    "name": "Unicaja",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Spain", "Green shirts", "Mediterranean"],
+    "decoys": ["bb-c-valencia-basket", "bb-c-baskonia", "bb-c-barcelona"]
+  },
+  {
+    "id": "bb-c-olympiacos",
+    "name": "Olympiacos",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Greece", "Red and white", "Mediterranean"],
+    "decoys": ["bb-c-panathinaikos", "bb-c-aek-athens", "bb-c-maccabi-tel-aviv"]
+  },
+  {
+    "id": "bb-c-panathinaikos",
+    "name": "Panathinaikos",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Greece", "Green and white", "Capital city"],
+    "decoys": ["bb-c-olympiacos", "bb-c-aek-athens", "bb-c-zalgiris-kaunas"]
+  },
+  {
+    "id": "bb-c-aek-athens",
+    "name": "AEK Athens",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Greece", "Capital city"],
+    "decoys": ["bb-c-panathinaikos", "bb-c-olympiacos", "bb-c-hapoel-tel-aviv"]
+  },
+  {
+    "id": "bb-c-fenerbahce",
+    "name": "Fenerbahçe",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Blue and yellow", "EuroLeague"],
+    "decoys": ["bb-c-anadolu-efes", "bb-c-maccabi-tel-aviv", "bb-c-olympiacos"]
+  },
+  {
+    "id": "bb-c-anadolu-efes",
+    "name": "Anadolu Efes",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Blue and white", "EuroLeague"],
+    "decoys": ["bb-c-fenerbahce", "bb-c-cska-moscow", "bb-c-zalgiris-kaunas"]
+  },
+  {
+    "id": "bb-c-cska-moscow",
+    "name": "CSKA Moscow",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Capital city", "Red and blue"],
+    "decoys": ["bb-c-anadolu-efes", "bb-c-zalgiris-kaunas", "bb-c-real-madrid"]
+  },
+  {
+    "id": "bb-c-maccabi-tel-aviv",
+    "name": "Maccabi Tel Aviv",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Mediterranean", "Blue and yellow", "EuroLeague"],
+    "decoys": ["bb-c-hapoel-tel-aviv", "bb-c-fenerbahce", "bb-c-olympiacos"]
+  },
+  {
+    "id": "bb-c-hapoel-tel-aviv",
+    "name": "Hapoel Tel Aviv",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Mediterranean", "Red shirts"],
+    "decoys": ["bb-c-maccabi-tel-aviv", "bb-c-aek-athens", "bb-c-monaco"]
+  },
+  {
+    "id": "bb-c-zalgiris-kaunas",
+    "name": "Žalgiris Kaunas",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Green and white", "EuroLeague"],
+    "decoys": ["bb-c-cska-moscow", "bb-c-panathinaikos", "bb-c-anadolu-efes"]
+  },
+  {
+    "id": "bb-c-partizan-belgrade",
+    "name": "Partizan Belgrade",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Balkans", "Capital city", "Black and white"],
+    "decoys": ["bb-c-red-star-belgrade", "bb-c-buducnost", "bb-c-cibona"]
+  },
+  {
+    "id": "bb-c-red-star-belgrade",
+    "name": "Red Star Belgrade",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Balkans", "Capital city", "EuroLeague"],
+    "decoys": ["bb-c-partizan-belgrade", "bb-c-buducnost", "bb-c-cibona"]
+  },
+  {
+    "id": "bb-c-olimpia-milano",
+    "name": "Olimpia Milano",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Red and white", "EuroLeague"],
+    "decoys": ["bb-c-virtus-bologna", "bb-c-monaco", "bb-c-bayern-munich"]
+  },
+  {
+    "id": "bb-c-virtus-bologna",
+    "name": "Virtus Bologna",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Black and white", "EuroLeague"],
+    "decoys": ["bb-c-olimpia-milano", "bb-c-asvel", "bb-c-bayern-munich"]
+  },
+  {
+    "id": "bb-c-bayern-munich",
+    "name": "Bayern Munich",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Red shirts", "EuroLeague"],
+    "decoys": ["bb-c-alba-berlin", "bb-c-olimpia-milano", "bb-c-paris-basketball"]
+  },
+  {
+    "id": "bb-c-alba-berlin",
+    "name": "ALBA Berlin",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Capital city", "Blue and yellow"],
+    "decoys": ["bb-c-bayern-munich", "bb-c-paris-basketball", "bb-c-zalgiris-kaunas"]
+  },
+  {
+    "id": "bb-c-monaco",
+    "name": "Monaco",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Mediterranean", "Red and white", "EuroLeague"],
+    "decoys": ["bb-c-asvel", "bb-c-paris-basketball", "bb-c-olimpia-milano"]
+  },
+  {
+    "id": "bb-c-asvel",
+    "name": "ASVEL",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Green and white", "EuroLeague"],
+    "decoys": ["bb-c-monaco", "bb-c-paris-basketball", "bb-c-virtus-bologna"]
+  },
+  {
+    "id": "bb-c-paris-basketball",
+    "name": "Paris Basketball",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Europe", "Capital city", "EuroLeague"],
+    "decoys": ["bb-c-asvel", "bb-c-monaco", "bb-c-alba-berlin"]
+  },
+  {
+    "id": "bb-c-buducnost",
+    "name": "Budućnost",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Balkans", "Capital city", "Blue and white"],
+    "decoys": ["bb-c-partizan-belgrade", "bb-c-red-star-belgrade", "bb-c-cibona"]
+  },
+  {
+    "id": "bb-c-cibona",
+    "name": "Cibona",
+    "sport": "basketball",
+    "category": "club",
+    "hints": ["Balkans", "Capital city", "European Cup"],
+    "decoys": ["bb-c-buducnost", "bb-c-partizan-belgrade", "bb-c-red-star-belgrade"]
   }
 ]
