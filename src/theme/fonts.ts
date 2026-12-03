@@ -13,3 +13,21 @@ export const fonts = {
     semibold: 'Inter_600SemiBold',
   },
 } as const;
+
+/** Font sizes in points, taken from the design canvas. */
+export const fontSize = {
+  xs: 12,
+  sm: 13,
+  md: 14,
+  base: 15,
+  lg: 16,
+  xl: 17,
+  '2xl': 18,
+  '3xl': 20,
+  '4xl': 26,
+  '5xl': 32,
+  '6xl': 34,
+  '7xl': 38,
+  '8xl': 44,
+  '9xl': 52,
+} as const;

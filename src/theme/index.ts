@@ -1,5 +1,5 @@
 export { colors, type ColorToken } from './colors';
-export { fonts } from './fonts';
+export { fonts, fontSize } from './fonts';
 export { fontSources } from './fontSources';
 export { motion } from './motion';
 export { radius, spacing, touchTarget } from './spacing';

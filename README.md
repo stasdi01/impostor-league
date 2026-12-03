@@ -23,6 +23,7 @@ Give one-word clues, talk it out, vote out loud, and reveal who was faking it.
 
 - Expo, React Native, TypeScript (strict)
 - Expo Router, Zustand, MMKV
+- NativeWind (Tailwind CSS), styled only from the app's own theme tokens
 - Reanimated, Gesture Handler, Lottie
 - Jest, React Native Testing Library, Maestro
 - PostHog (anonymous analytics), Sentry (crash reporting)

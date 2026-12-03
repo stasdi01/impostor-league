@@ -1,0 +1,38 @@
+import { colors } from './colors';
+import { fontSize, fonts } from './fonts';
+import { radius, spacing } from './spacing';
+import { tailwindTheme } from './tailwind';
+
+describe('tailwindTheme', () => {
+  it('offers only the theme colors, in kebab-case', () => {
+    expect(tailwindTheme.colors).toEqual({
+      transparent: 'transparent',
+      bg: colors.bg,
+      surface: colors.surface,
+      border: colors.border,
+      text: colors.text,
+      'text-muted': colors.textMuted,
+      accent: colors.accent,
+      'on-accent': colors.onAccent,
+      'crew-card': colors.crewCard,
+      'crew-card-text': colors.crewCardText,
+      'crew-card-label': colors.crewCardLabel,
+      impostor: colors.impostor,
+      'on-impostor': colors.onImpostor,
+      'on-impostor-label': colors.onImpostorLabel,
+    });
+  });
+
+  it('uses the point values of the spacing, radius and font size tokens', () => {
+    expect(tailwindTheme.spacing['4']).toBe(`${spacing[4]}px`);
+    expect(Object.keys(tailwindTheme.spacing)).toHaveLength(Object.keys(spacing).length);
+    expect(tailwindTheme.borderRadius.button).toBe(`${radius.button}px`);
+    expect(tailwindTheme.fontSize['8xl']).toBe(`${fontSize['8xl']}px`);
+  });
+
+  it('maps every font family class to a loaded font', () => {
+    expect(tailwindTheme.fontFamily['heading-bold']).toEqual([fonts.heading.bold]);
+    expect(tailwindTheme.fontFamily['body-regular']).toEqual([fonts.body.regular]);
+    expect(Object.keys(tailwindTheme.fontFamily)).toHaveLength(5);
+  });
+});

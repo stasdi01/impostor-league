@@ -1,18 +1,10 @@
-import { StyleSheet, Text, View } from 'react-native';
-
-import { fonts } from '@/theme';
+import { Text, View } from 'react-native';
 
 export default function HomeScreen() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Impostor League</Text>
-      <Text style={styles.subtitle}>Find the fake fan</Text>
+    <View className="flex-1 items-center justify-center bg-bg px-6">
+      <Text className="text-center font-heading-bold text-8xl text-text">Impostor League</Text>
+      <Text className="mt-3 font-body-regular text-lg text-text-muted">Find the fake fan</Text>
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1, alignItems: 'center', justifyContent: 'center' },
-  title: { fontFamily: fonts.heading.bold, fontSize: 32 },
-  subtitle: { fontFamily: fonts.body.regular, fontSize: 16 },
-});
