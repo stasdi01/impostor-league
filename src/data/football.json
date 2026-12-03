@@ -2038,5 +2038,373 @@
     "category": "club",
     "hints": ["Greece", "Second city", "Black and white"],
     "decoys": ["fb-c-olympiacos", "fb-c-panathinaikos", "fb-c-besiktas"]
+  },
+  {
+    "id": "fb-c-juventus",
+    "name": "Juventus",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Black and white", "Serie A"],
+    "decoys": ["fb-c-inter-milan", "fb-c-ac-milan", "fb-c-napoli"]
+  },
+  {
+    "id": "fb-c-ac-milan",
+    "name": "AC Milan",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Red and black", "European Cup"],
+    "decoys": ["fb-c-inter-milan", "fb-c-juventus", "fb-c-roma"]
+  },
+  {
+    "id": "fb-c-inter-milan",
+    "name": "Inter Milan",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "European Cup", "Treble"],
+    "decoys": ["fb-c-ac-milan", "fb-c-juventus", "fb-c-atalanta"]
+  },
+  {
+    "id": "fb-c-napoli",
+    "name": "Napoli",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Sky blue", "Port city"],
+    "decoys": ["fb-c-roma", "fb-c-juventus", "fb-c-lazio"]
+  },
+  {
+    "id": "fb-c-roma",
+    "name": "Roma",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Capital city", "Serie A"],
+    "decoys": ["fb-c-lazio", "fb-c-napoli", "fb-c-fiorentina"]
+  },
+  {
+    "id": "fb-c-lazio",
+    "name": "Lazio",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Capital city", "Sky blue"],
+    "decoys": ["fb-c-roma", "fb-c-napoli", "fb-c-fiorentina"]
+  },
+  {
+    "id": "fb-c-fiorentina",
+    "name": "Fiorentina",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Serie A", "Conference League"],
+    "decoys": ["fb-c-bologna", "fb-c-roma", "fb-c-lazio"]
+  },
+  {
+    "id": "fb-c-atalanta",
+    "name": "Atalanta",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Europa League", "Serie A"],
+    "decoys": ["fb-c-inter-milan", "fb-c-bologna", "fb-c-fiorentina"]
+  },
+  {
+    "id": "fb-c-parma",
+    "name": "Parma",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Yellow and blue", "Europa League"],
+    "decoys": ["fb-c-bologna", "fb-c-atalanta", "fb-c-fiorentina"]
+  },
+  {
+    "id": "fb-c-bologna",
+    "name": "Bologna",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Italy", "Red and blue", "Serie A"],
+    "decoys": ["fb-c-parma", "fb-c-fiorentina", "fb-c-atalanta"]
+  },
+  {
+    "id": "fb-c-bayern-munich",
+    "name": "Bayern Munich",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "Red shirts", "Bundesliga"],
+    "decoys": ["fb-c-borussia-dortmund", "fb-c-bayer-leverkusen", "fb-c-rb-leipzig"]
+  },
+  {
+    "id": "fb-c-borussia-dortmund",
+    "name": "Borussia Dortmund",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "Yellow shirts", "Bundesliga"],
+    "decoys": ["fb-c-bayern-munich", "fb-c-schalke", "fb-c-bayer-leverkusen"]
+  },
+  {
+    "id": "fb-c-bayer-leverkusen",
+    "name": "Bayer Leverkusen",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "Red and black", "Bundesliga"],
+    "decoys": ["fb-c-bayern-munich", "fb-c-borussia-dortmund", "fb-c-wolfsburg"]
+  },
+  {
+    "id": "fb-c-rb-leipzig",
+    "name": "RB Leipzig",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "White shirts", "Bundesliga"],
+    "decoys": ["fb-c-wolfsburg", "fb-c-bayer-leverkusen", "fb-c-red-bull-salzburg"]
+  },
+  {
+    "id": "fb-c-schalke",
+    "name": "Schalke 04",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "Blue shirts", "Bundesliga"],
+    "decoys": ["fb-c-borussia-dortmund", "fb-c-hamburger-sv", "fb-c-borussia-monchengladbach"]
+  },
+  {
+    "id": "fb-c-borussia-monchengladbach",
+    "name": "Borussia Mönchengladbach",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "White shirts", "Bundesliga"],
+    "decoys": ["fb-c-schalke", "fb-c-eintracht-frankfurt", "fb-c-bayer-leverkusen"]
+  },
+  {
+    "id": "fb-c-eintracht-frankfurt",
+    "name": "Eintracht Frankfurt",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "Red and black", "Europa League"],
+    "decoys": ["fb-c-borussia-monchengladbach", "fb-c-hamburger-sv", "fb-c-wolfsburg"]
+  },
+  {
+    "id": "fb-c-hamburger-sv",
+    "name": "Hamburger SV",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "Port city", "European Cup"],
+    "decoys": ["fb-c-schalke", "fb-c-eintracht-frankfurt", "fb-c-borussia-monchengladbach"]
+  },
+  {
+    "id": "fb-c-wolfsburg",
+    "name": "VfL Wolfsburg",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Germany", "Green and white", "Bundesliga"],
+    "decoys": ["fb-c-rb-leipzig", "fb-c-bayer-leverkusen", "fb-c-eintracht-frankfurt"]
+  },
+  {
+    "id": "fb-c-psg",
+    "name": "Paris Saint-Germain",
+    "sport": "football",
+    "category": "club",
+    "hints": ["France", "Capital city", "Star signings"],
+    "decoys": ["fb-c-marseille", "fb-c-lyon", "fb-c-monaco"]
+  },
+  {
+    "id": "fb-c-marseille",
+    "name": "Marseille",
+    "sport": "football",
+    "category": "club",
+    "hints": ["France", "Mediterranean", "White shirts"],
+    "decoys": ["fb-c-psg", "fb-c-lyon", "fb-c-nice"]
+  },
+  {
+    "id": "fb-c-lyon",
+    "name": "Lyon",
+    "sport": "football",
+    "category": "club",
+    "hints": ["France", "Second city", "Ligue 1"],
+    "decoys": ["fb-c-marseille", "fb-c-lille", "fb-c-monaco"]
+  },
+  {
+    "id": "fb-c-monaco",
+    "name": "Monaco",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Mediterranean", "Red and white", "Ligue 1"],
+    "decoys": ["fb-c-nice", "fb-c-psg", "fb-c-lyon"]
+  },
+  {
+    "id": "fb-c-lille",
+    "name": "Lille",
+    "sport": "football",
+    "category": "club",
+    "hints": ["France", "Red shirts", "Ligue 1"],
+    "decoys": ["fb-c-lyon", "fb-c-nice", "fb-c-monaco"]
+  },
+  {
+    "id": "fb-c-nice",
+    "name": "Nice",
+    "sport": "football",
+    "category": "club",
+    "hints": ["France", "Mediterranean", "Red and black"],
+    "decoys": ["fb-c-monaco", "fb-c-marseille", "fb-c-lille"]
+  },
+  {
+    "id": "fb-c-red-star-belgrade",
+    "name": "Red Star Belgrade",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Balkans", "Capital city", "European Cup"],
+    "decoys": ["fb-c-partizan-belgrade", "fb-c-dinamo-zagreb", "fb-c-hajduk-split"]
+  },
+  {
+    "id": "fb-c-partizan-belgrade",
+    "name": "Partizan Belgrade",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Balkans", "Capital city", "Black and white"],
+    "decoys": ["fb-c-red-star-belgrade", "fb-c-dinamo-zagreb", "fb-c-hajduk-split"]
+  },
+  {
+    "id": "fb-c-dinamo-zagreb",
+    "name": "Dinamo Zagreb",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Balkans", "Capital city", "Blue shirts"],
+    "decoys": ["fb-c-hajduk-split", "fb-c-red-star-belgrade", "fb-c-partizan-belgrade"]
+  },
+  {
+    "id": "fb-c-hajduk-split",
+    "name": "Hajduk Split",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Balkans", "Mediterranean", "White shirts"],
+    "decoys": ["fb-c-dinamo-zagreb", "fb-c-partizan-belgrade", "fb-c-red-star-belgrade"]
+  },
+  {
+    "id": "fb-c-shakhtar-donetsk",
+    "name": "Shakhtar Donetsk",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Eastern Europe", "Europa League"],
+    "decoys": ["fb-c-dynamo-kyiv", "fb-c-zenit", "fb-c-spartak-moscow"]
+  },
+  {
+    "id": "fb-c-dynamo-kyiv",
+    "name": "Dynamo Kyiv",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Eastern Europe", "Capital city", "White shirts"],
+    "decoys": ["fb-c-shakhtar-donetsk", "fb-c-spartak-moscow", "fb-c-cska-moscow"]
+  },
+  {
+    "id": "fb-c-zenit",
+    "name": "Zenit Saint Petersburg",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Russia", "Second city", "Blue shirts"],
+    "decoys": ["fb-c-spartak-moscow", "fb-c-cska-moscow", "fb-c-shakhtar-donetsk"]
+  },
+  {
+    "id": "fb-c-spartak-moscow",
+    "name": "Spartak Moscow",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Russia", "Capital city", "Red and white"],
+    "decoys": ["fb-c-cska-moscow", "fb-c-zenit", "fb-c-dynamo-kyiv"]
+  },
+  {
+    "id": "fb-c-cska-moscow",
+    "name": "CSKA Moscow",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Russia", "Capital city", "Red and blue"],
+    "decoys": ["fb-c-spartak-moscow", "fb-c-zenit", "fb-c-dynamo-kyiv"]
+  },
+  {
+    "id": "fb-c-red-bull-salzburg",
+    "name": "Red Bull Salzburg",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Youth academy", "White shirts", "Champions League"],
+    "decoys": ["fb-c-rb-leipzig", "fb-c-sparta-prague", "fb-c-dinamo-zagreb"]
+  },
+  {
+    "id": "fb-c-sparta-prague",
+    "name": "Sparta Prague",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Eastern Europe", "Capital city", "Champions League"],
+    "decoys": ["fb-c-red-bull-salzburg", "fb-c-dinamo-zagreb", "fb-c-dynamo-kyiv"]
+  },
+  {
+    "id": "fb-c-boca-juniors",
+    "name": "Boca Juniors",
+    "sport": "football",
+    "category": "club",
+    "hints": ["South America", "Capital city", "Blue and yellow"],
+    "decoys": ["fb-c-river-plate", "fb-c-flamengo", "fb-c-santos"]
+  },
+  {
+    "id": "fb-c-river-plate",
+    "name": "River Plate",
+    "sport": "football",
+    "category": "club",
+    "hints": ["South America", "Capital city", "White shirts"],
+    "decoys": ["fb-c-boca-juniors", "fb-c-flamengo", "fb-c-santos"]
+  },
+  {
+    "id": "fb-c-flamengo",
+    "name": "Flamengo",
+    "sport": "football",
+    "category": "club",
+    "hints": ["South America", "Red and black", "Copa Libertadores"],
+    "decoys": ["fb-c-santos", "fb-c-boca-juniors", "fb-c-river-plate"]
+  },
+  {
+    "id": "fb-c-santos",
+    "name": "Santos",
+    "sport": "football",
+    "category": "club",
+    "hints": ["South America", "White shirts", "Port city"],
+    "decoys": ["fb-c-flamengo", "fb-c-boca-juniors", "fb-c-river-plate"]
+  },
+  {
+    "id": "fb-c-inter-miami",
+    "name": "Inter Miami",
+    "sport": "football",
+    "category": "club",
+    "hints": ["MLS", "Star signings", "Young club"],
+    "decoys": ["fb-c-la-galaxy", "fb-c-lafc", "fb-c-al-nassr"]
+  },
+  {
+    "id": "fb-c-la-galaxy",
+    "name": "LA Galaxy",
+    "sport": "football",
+    "category": "club",
+    "hints": ["MLS", "White shirts", "Star signings"],
+    "decoys": ["fb-c-lafc", "fb-c-inter-miami", "fb-c-al-hilal"]
+  },
+  {
+    "id": "fb-c-lafc",
+    "name": "LAFC",
+    "sport": "football",
+    "category": "club",
+    "hints": ["MLS", "Young club"],
+    "decoys": ["fb-c-la-galaxy", "fb-c-inter-miami", "fb-c-al-hilal"]
+  },
+  {
+    "id": "fb-c-al-nassr",
+    "name": "Al-Nassr",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Saudi Arabia", "Yellow shirts", "Star signings"],
+    "decoys": ["fb-c-al-hilal", "fb-c-al-ittihad", "fb-c-inter-miami"]
+  },
+  {
+    "id": "fb-c-al-hilal",
+    "name": "Al-Hilal",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Saudi Arabia", "Blue shirts", "Capital city"],
+    "decoys": ["fb-c-al-nassr", "fb-c-al-ittihad", "fb-c-la-galaxy"]
+  },
+  {
+    "id": "fb-c-al-ittihad",
+    "name": "Al-Ittihad",
+    "sport": "football",
+    "category": "club",
+    "hints": ["Saudi Arabia", "Port city", "Star signings"],
+    "decoys": ["fb-c-al-nassr", "fb-c-al-hilal", "fb-c-inter-miami"]
   }
 ]
