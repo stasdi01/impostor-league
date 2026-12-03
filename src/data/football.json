@@ -5,7 +5,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Argentina", "Barcelona", "Forward"],
-    "decoys": ["fb-p-ronaldinho", "fb-p-neymar", "fb-p-cristiano-ronaldo"]
+    "decoys": ["fb-p-cristiano-ronaldo", "fb-p-ronaldo-nazario", "fb-p-aguero"]
   },
   {
     "id": "fb-p-cristiano-ronaldo",
@@ -29,7 +29,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Uruguay", "Liverpool", "Barcelona"],
-    "decoys": ["fb-p-lewandowski", "fb-p-diego-costa", "fb-p-neymar"]
+    "decoys": ["fb-p-lewandowski", "fb-p-diego-costa", "fb-p-aguero"]
   },
   {
     "id": "fb-p-iniesta",
@@ -37,7 +37,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Spain", "Barcelona", "Midfielder"],
-    "decoys": ["fb-p-pedri", "fb-p-rakitic", "fb-p-dani-olmo"]
+    "decoys": ["fb-p-pedri", "fb-p-dani-olmo", "fb-p-david-silva"]
   },
   {
     "id": "fb-p-xavi",
@@ -61,7 +61,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Spain", "Centre back", "Barcelona"],
-    "decoys": ["fb-p-ramos", "fb-p-pepe", "fb-p-araujo"]
+    "decoys": ["fb-p-ramos", "fb-p-pepe", "fb-p-van-dijk"]
   },
   {
     "id": "fb-p-puyol",
@@ -93,7 +93,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Croatia", "Real Madrid", "Midfielder"],
-    "decoys": ["fb-p-rakitic", "fb-p-kroos", "fb-p-xavi"]
+    "decoys": ["fb-p-rakitic", "fb-p-xavi", "fb-p-de-bruyne"]
   },
   {
     "id": "fb-p-kroos",
@@ -101,7 +101,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Germany", "Real Madrid", "Bayern Munich"],
-    "decoys": ["fb-p-modric", "fb-p-xabi-alonso", "fb-p-busquets"]
+    "decoys": ["fb-p-xabi-alonso", "fb-p-busquets", "fb-p-ozil"]
   },
   {
     "id": "fb-p-benzema",
@@ -117,7 +117,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Winger", "Real Madrid", "Tottenham"],
-    "decoys": ["fb-p-cristiano-ronaldo", "fb-p-figo", "fb-p-vinicius"]
+    "decoys": ["fb-p-figo", "fb-p-salah", "fb-p-sterling"]
   },
   {
     "id": "fb-p-marcelo",
@@ -125,7 +125,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Brazil", "Left back", "Real Madrid"],
-    "decoys": ["fb-p-dani-alves", "fb-p-carvajal", "fb-p-vinicius"]
+    "decoys": ["fb-p-dani-alves", "fb-p-ashley-cole", "fb-p-vinicius"]
   },
   {
     "id": "fb-p-vinicius",
@@ -149,7 +149,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["France", "Forward", "PSG"],
-    "decoys": ["fb-p-vinicius", "fb-p-cristiano-ronaldo", "fb-p-griezmann"]
+    "decoys": ["fb-p-cristiano-ronaldo", "fb-p-griezmann", "fb-p-haaland"]
   },
   {
     "id": "fb-p-rodrygo",
@@ -213,7 +213,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["France", "Forward", "Atlético Madrid"],
-    "decoys": ["fb-p-mbappe", "fb-p-benzema", "fb-p-joao-felix"]
+    "decoys": ["fb-p-mbappe", "fb-p-benzema", "fb-p-henry"]
   },
   {
     "id": "fb-p-torres",
@@ -237,7 +237,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["France", "Juventus", "Real Madrid"],
-    "decoys": ["fb-p-figo", "fb-p-kaka", "fb-p-ronaldinho"]
+    "decoys": ["fb-p-kaka", "fb-p-ronaldinho", "fb-p-ozil"]
   },
   {
     "id": "fb-p-ronaldinho",
@@ -245,7 +245,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Brazil", "Barcelona", "AC Milan"],
-    "decoys": ["fb-p-kaka", "fb-p-neymar", "fb-p-zidane"]
+    "decoys": ["fb-p-neymar", "fb-p-zidane", "fb-p-ozil"]
   },
   {
     "id": "fb-p-ronaldo-nazario",
@@ -261,7 +261,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Portugal", "Winger", "Barcelona"],
-    "decoys": ["fb-p-zidane", "fb-p-cristiano-ronaldo", "fb-p-bale"]
+    "decoys": ["fb-p-cristiano-ronaldo", "fb-p-bale", "fb-p-giggs"]
   },
   {
     "id": "fb-p-roberto-carlos",
@@ -277,7 +277,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Brazil", "AC Milan", "Midfielder"],
-    "decoys": ["fb-p-ronaldinho", "fb-p-zidane", "fb-p-modric"]
+    "decoys": ["fb-p-zidane", "fb-p-modric", "fb-p-de-bruyne"]
   },
   {
     "id": "fb-p-etoo",
@@ -301,7 +301,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Croatia", "Sevilla", "Midfielder"],
-    "decoys": ["fb-p-modric", "fb-p-busquets", "fb-p-koke"]
+    "decoys": ["fb-p-modric", "fb-p-koke", "fb-p-xabi-alonso"]
   },
   {
     "id": "fb-p-casemiro",
@@ -325,7 +325,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Spain", "Midfielder", "Atlético Madrid"],
-    "decoys": ["fb-p-gavi", "fb-p-rakitic", "fb-p-rodri"]
+    "decoys": ["fb-p-gavi", "fb-p-rakitic", "fb-p-henderson"]
   },
   {
     "id": "fb-p-oblak",
@@ -357,7 +357,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Spain", "Defensive midfielder", "Manchester City"],
-    "decoys": ["fb-p-busquets", "fb-p-casemiro", "fb-p-koke"]
+    "decoys": ["fb-p-busquets", "fb-p-casemiro", "fb-p-kante"]
   },
   {
     "id": "fb-p-pepe",
@@ -365,7 +365,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Portugal", "Centre back", "Real Madrid"],
-    "decoys": ["fb-p-ramos", "fb-p-ruben-dias", "fb-p-militao"]
+    "decoys": ["fb-p-ruben-dias", "fb-p-militao", "fb-p-ferdinand"]
   },
   {
     "id": "fb-p-bruno-fernandes",
@@ -397,7 +397,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Portugal", "Forward", "Benfica"],
-    "decoys": ["fb-p-bruno-fernandes", "fb-p-griezmann", "fb-p-bernardo-silva"]
+    "decoys": ["fb-p-bruno-fernandes", "fb-p-bernardo-silva", "fb-p-dani-olmo"]
   },
   {
     "id": "fb-p-nico-williams",
@@ -437,7 +437,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Uruguay", "Centre back", "Barcelona"],
-    "decoys": ["fb-p-militao", "fb-p-pique", "fb-p-ruben-dias"]
+    "decoys": ["fb-p-militao", "fb-p-ruben-dias", "fb-p-van-dijk"]
   },
   {
     "id": "fb-p-ter-stegen",
@@ -453,7 +453,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Spain", "Right back", "Real Madrid"],
-    "decoys": ["fb-p-dani-alves", "fb-p-kounde", "fb-p-marcelo"]
+    "decoys": ["fb-p-dani-alves", "fb-p-kounde", "fb-p-alexander-arnold"]
   },
   {
     "id": "fb-p-rudiger",
@@ -461,7 +461,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Germany", "Centre back", "Chelsea"],
-    "decoys": ["fb-p-militao", "fb-p-ruben-dias", "fb-p-pepe"]
+    "decoys": ["fb-p-ruben-dias", "fb-p-pepe", "fb-p-van-dijk"]
   },
   {
     "id": "fb-p-militao",
@@ -469,7 +469,7 @@
     "sport": "football",
     "category": "player",
     "hints": ["Brazil", "Centre back", "Real Madrid"],
-    "decoys": ["fb-p-rudiger", "fb-p-araujo", "fb-p-pepe"]
+    "decoys": ["fb-p-araujo", "fb-p-pepe", "fb-p-ruben-dias"]
   },
   {
     "id": "fb-p-rooney",
