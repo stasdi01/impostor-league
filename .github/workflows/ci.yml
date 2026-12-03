@@ -12,7 +12,7 @@ concurrency:
 
 jobs:
   checks:
-    name: Typecheck, lint and tests
+    name: Typecheck, lint, tests and word bank
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -36,3 +36,6 @@ jobs:
 
       - name: Tests with coverage
         run: npm run test:coverage -- --ci
+
+      - name: Validate word bank
+        run: npm run validate:words -- --ci

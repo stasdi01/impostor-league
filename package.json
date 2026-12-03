@@ -14,7 +14,7 @@
     "test:coverage": "jest --coverage",
     "e2e": "maestro test .maestro --test-output-dir=e2e-output",
     "validate:words": "jest src/data/wordBank.validate.test.ts --coverage=false",
-    "check": "npm run typecheck && npm run lint && npm run test:coverage"
+    "check": "npm run typecheck && npm run lint && npm run test:coverage && npm run validate:words"
   },
   "dependencies": {
     "@expo-google-fonts/inter": "^0.4.2",

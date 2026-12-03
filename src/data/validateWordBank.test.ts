@@ -254,7 +254,7 @@ describe('validateWordBank', () => {
         ),
       ).toEqual([
         'football/player: has 3 words, needs at least 200',
-        'football/club: has 0 words, needs at least 100',
+        'football/club: has 0 words, needs at least 90',
         'basketball/player: has 0 words, needs at least 150',
         'basketball/club: has 0 words, needs at least 50',
       ]);

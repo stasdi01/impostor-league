@@ -7,7 +7,7 @@ export type PoolName = `${Sport}/${WordCategory}`;
 /** Minimum pool sizes for V1 (PRD 7.1). */
 export const POOL_MINIMUMS: Record<PoolName, number> = {
   'football/player': 200,
-  'football/club': 100,
+  'football/club': 90,
   'basketball/player': 150,
   'basketball/club': 50,
 };

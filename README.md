@@ -14,6 +14,7 @@ Give one-word clues, talk it out, vote out loud, and reveal who was faking it.
   - **Impostor:** the impostor knows their role and gets only a hint
   - **Different player:** the impostor gets a related word and doesn't know they're the impostor
 - Football and basketball: players, clubs, or a mix
+- 500+ well-known players, clubs and teams, each with hand-checked hints and decoys
 - 3–15 players, 1–3 impostors
 - Works fully offline, with no account and no sign-up
 - Hold-to-reveal cards, smooth animations and haptics
@@ -54,15 +55,15 @@ npx expo start
 
 ## Scripts
 
-| Command                  | What it does                                |
-| ------------------------ | ------------------------------------------- |
-| `npm run check`          | Typecheck, lint and tests with coverage     |
-| `npm test`               | Unit and component tests                    |
-| `npm run test:coverage`  | Tests with coverage limits                  |
-| `npm run lint`           | ESLint and Prettier check                   |
-| `npm run format`         | Format all files with Prettier              |
-| `npm run e2e`            | Maestro end-to-end flows (Android emulator) |
-| `npm run validate:words` | Check the word bank                         |
+| Command                  | What it does                                               |
+| ------------------------ | ---------------------------------------------------------- |
+| `npm run check`          | Typecheck, lint, tests with coverage, word bank validation |
+| `npm test`               | Unit and component tests                                   |
+| `npm run test:coverage`  | Tests with coverage limits                                 |
+| `npm run lint`           | ESLint and Prettier check                                  |
+| `npm run format`         | Format all files with Prettier                             |
+| `npm run e2e`            | Maestro end-to-end flows (Android emulator)                |
+| `npm run validate:words` | Check the word bank (rules and pool sizes)                 |
 
 ## Testing
 
