@@ -838,5 +838,429 @@
     "category": "player",
     "hints": ["USA", "Cleveland Cavaliers", "Point guard"],
     "decoys": ["bb-p-haliburton", "bb-p-maxey", "bb-p-cade"]
+  },
+  {
+    "id": "bb-p-bogdan-bogdanovic",
+    "name": "Bogdan Bogdanović",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Shooting guard", "Fenerbahçe"],
+    "decoys": ["bb-p-bojan-bogdanovic", "bb-p-guduric", "bb-p-de-colo"]
+  },
+  {
+    "id": "bb-p-micic",
+    "name": "Vasilije Micić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Point guard", "Anadolu Efes"],
+    "decoys": ["bb-p-teodosic", "bb-p-calathes", "bb-p-campazzo"]
+  },
+  {
+    "id": "bb-p-teodosic",
+    "name": "Miloš Teodosić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Point guard", "CSKA Moscow"],
+    "decoys": ["bb-p-micic", "bb-p-calathes", "bb-p-llull"]
+  },
+  {
+    "id": "bb-p-bjelica",
+    "name": "Nemanja Bjelica",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Power forward", "Fenerbahçe"],
+    "decoys": ["bb-p-mirotic", "bb-p-saric", "bb-p-vezenkov"]
+  },
+  {
+    "id": "bb-p-marjanovic",
+    "name": "Boban Marjanović",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Center", "Red Star Belgrade"],
+    "decoys": ["bb-p-milutinov", "bb-p-valanciunas", "bb-p-tavares"]
+  },
+  {
+    "id": "bb-p-bodiroga",
+    "name": "Dejan Bodiroga",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Forward", "Panathinaikos"],
+    "decoys": ["bb-p-kalinic", "bb-p-gallinari", "bb-p-bojan-bogdanovic"]
+  },
+  {
+    "id": "bb-p-mirotic",
+    "name": "Nikola Mirotić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Power forward", "Barcelona"],
+    "decoys": ["bb-p-bjelica", "bb-p-saric", "bb-p-vezenkov"]
+  },
+  {
+    "id": "bb-p-djordjevic",
+    "name": "Aleksandar Đorđević",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Point guard", "Partizan Belgrade"],
+    "decoys": ["bb-p-jasikevicius", "bb-p-teodosic", "bb-p-spanoulis"]
+  },
+  {
+    "id": "bb-p-spanoulis",
+    "name": "Vassilis Spanoulis",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Greece", "Olympiacos", "Point guard"],
+    "decoys": ["bb-p-djordjevic", "bb-p-llull", "bb-p-calathes"]
+  },
+  {
+    "id": "bb-p-calathes",
+    "name": "Nick Calathes",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Greece", "Panathinaikos", "Point guard"],
+    "decoys": ["bb-p-spanoulis", "bb-p-micic", "bb-p-campazzo"]
+  },
+  {
+    "id": "bb-p-sloukas",
+    "name": "Kostas Sloukas",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Greece", "Point guard", "Fenerbahçe"],
+    "decoys": ["bb-p-llull", "bb-p-campazzo", "bb-p-sergio-rodriguez"]
+  },
+  {
+    "id": "bb-p-llull",
+    "name": "Sergio Llull",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Real Madrid", "Point guard"],
+    "decoys": ["bb-p-sloukas", "bb-p-teodosic", "bb-p-spanoulis"]
+  },
+  {
+    "id": "bb-p-rudy-fernandez",
+    "name": "Rudy Fernández",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Real Madrid", "Shooting guard"],
+    "decoys": ["bb-p-belinelli", "bb-p-de-colo", "bb-p-bogdan-bogdanovic"]
+  },
+  {
+    "id": "bb-p-rubio",
+    "name": "Ricky Rubio",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Point guard", "Barcelona"],
+    "decoys": ["bb-p-calathes", "bb-p-jasikevicius", "bb-p-teodosic"]
+  },
+  {
+    "id": "bb-p-marc-gasol",
+    "name": "Marc Gasol",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Center", "Memphis Grizzlies"],
+    "decoys": ["bb-p-valanciunas", "bb-p-vucevic", "bb-p-tavares"]
+  },
+  {
+    "id": "bb-p-sergio-rodriguez",
+    "name": "Sergio Rodríguez",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Point guard", "Real Madrid"],
+    "decoys": ["bb-p-calathes", "bb-p-teodosic", "bb-p-mike-james"]
+  },
+  {
+    "id": "bb-p-willy-hernangomez",
+    "name": "Willy Hernangómez",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Center", "Barcelona"],
+    "decoys": ["bb-p-marc-gasol", "bb-p-tavares", "bb-p-vucevic"]
+  },
+  {
+    "id": "bb-p-jasikevicius",
+    "name": "Šarūnas Jasikevičius",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Lithuania", "Point guard", "Panathinaikos"],
+    "decoys": ["bb-p-djordjevic", "bb-p-llull", "bb-p-rubio"]
+  },
+  {
+    "id": "bb-p-valanciunas",
+    "name": "Jonas Valančiūnas",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Lithuania", "Center", "Toronto Raptors"],
+    "decoys": ["bb-p-marc-gasol", "bb-p-ilgauskas", "bb-p-vucevic"]
+  },
+  {
+    "id": "bb-p-ilgauskas",
+    "name": "Žydrūnas Ilgauskas",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Lithuania", "Center", "Cleveland Cavaliers"],
+    "decoys": ["bb-p-valanciunas", "bb-p-marjanovic", "bb-p-marc-gasol"]
+  },
+  {
+    "id": "bb-p-saric",
+    "name": "Dario Šarić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Croatia", "Power forward", "Philadelphia 76ers"],
+    "decoys": ["bb-p-mirotic", "bb-p-bjelica", "bb-p-bojan-bogdanovic"]
+  },
+  {
+    "id": "bb-p-bojan-bogdanovic",
+    "name": "Bojan Bogdanović",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Croatia", "Small forward", "Fenerbahçe"],
+    "decoys": ["bb-p-saric", "bb-p-gallinari", "bb-p-hezonja"]
+  },
+  {
+    "id": "bb-p-hezonja",
+    "name": "Mario Hezonja",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Croatia", "Small forward", "Real Madrid"],
+    "decoys": ["bb-p-bojan-bogdanovic", "bb-p-vezenkov", "bb-p-gallinari"]
+  },
+  {
+    "id": "bb-p-dragic",
+    "name": "Goran Dragić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Point guard", "Miami Heat", "Phoenix Suns"],
+    "decoys": ["bb-p-rubio", "bb-p-calathes", "bb-p-schroder"]
+  },
+  {
+    "id": "bb-p-batum",
+    "name": "Nicolas Batum",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["France", "Small forward", "Portland Trail Blazers"],
+    "decoys": ["bb-p-fournier", "bb-p-gallinari", "bb-p-bojan-bogdanovic"]
+  },
+  {
+    "id": "bb-p-fournier",
+    "name": "Evan Fournier",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["France", "Shooting guard", "Orlando Magic"],
+    "decoys": ["bb-p-batum", "bb-p-de-colo", "bb-p-belinelli"]
+  },
+  {
+    "id": "bb-p-de-colo",
+    "name": "Nando de Colo",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["France", "Shooting guard", "CSKA Moscow"],
+    "decoys": ["bb-p-fournier", "bb-p-rudy-fernandez", "bb-p-bogdan-bogdanovic"]
+  },
+  {
+    "id": "bb-p-schroder",
+    "name": "Dennis Schröder",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Germany", "Point guard", "Atlanta Hawks"],
+    "decoys": ["bb-p-dragic", "bb-p-rubio", "bb-p-calathes"]
+  },
+  {
+    "id": "bb-p-gallinari",
+    "name": "Danilo Gallinari",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Italy", "Forward", "Denver Nuggets"],
+    "decoys": ["bb-p-belinelli", "bb-p-bjelica", "bb-p-scola"]
+  },
+  {
+    "id": "bb-p-belinelli",
+    "name": "Marco Belinelli",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Italy", "Shooting guard", "San Antonio Spurs"],
+    "decoys": ["bb-p-gallinari", "bb-p-rudy-fernandez", "bb-p-fournier"]
+  },
+  {
+    "id": "bb-p-scola",
+    "name": "Luis Scola",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Argentina", "Power forward", "Baskonia"],
+    "decoys": ["bb-p-gallinari", "bb-p-mirotic", "bb-p-shengelia"]
+  },
+  {
+    "id": "bb-p-campazzo",
+    "name": "Facundo Campazzo",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Argentina", "Point guard", "Real Madrid"],
+    "decoys": ["bb-p-calathes", "bb-p-micic", "bb-p-sloukas"]
+  },
+  {
+    "id": "bb-p-mike-james",
+    "name": "Mike James",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Point guard", "EuroLeague"],
+    "decoys": ["bb-p-punter", "bb-p-lorenzo-brown", "bb-p-sloukas"]
+  },
+  {
+    "id": "bb-p-larkin",
+    "name": "Shane Larkin",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Point guard", "Anadolu Efes", "EuroLeague"],
+    "decoys": ["bb-p-punter", "bb-p-lorenzo-brown", "bb-p-calathes"]
+  },
+  {
+    "id": "bb-p-hines",
+    "name": "Kyle Hines",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Power forward", "CSKA Moscow"],
+    "decoys": ["bb-p-lessort", "bb-p-tavares", "bb-p-vezenkov"]
+  },
+  {
+    "id": "bb-p-shengelia",
+    "name": "Tornike Shengelia",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Europe", "Power forward", "Baskonia"],
+    "decoys": ["bb-p-vezenkov", "bb-p-bjelica", "bb-p-melli"]
+  },
+  {
+    "id": "bb-p-vesely",
+    "name": "Jan Veselý",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Europe", "Center", "Fenerbahçe"],
+    "decoys": ["bb-p-tavares", "bb-p-lessort", "bb-p-marjanovic"]
+  },
+  {
+    "id": "bb-p-satoransky",
+    "name": "Tomáš Satoranský",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Europe", "Point guard", "Barcelona"],
+    "decoys": ["bb-p-campazzo", "bb-p-sloukas", "bb-p-spanoulis"]
+  },
+  {
+    "id": "bb-p-tavares",
+    "name": "Edy Tavares",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Africa", "Center", "Real Madrid"],
+    "decoys": ["bb-p-lessort", "bb-p-vesely", "bb-p-marc-gasol"]
+  },
+  {
+    "id": "bb-p-vucevic",
+    "name": "Nikola Vučević",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Balkans", "Center", "Orlando Magic"],
+    "decoys": ["bb-p-nurkic", "bb-p-marc-gasol", "bb-p-valanciunas"]
+  },
+  {
+    "id": "bb-p-nurkic",
+    "name": "Jusuf Nurkić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Balkans", "Center", "Portland Trail Blazers"],
+    "decoys": ["bb-p-vucevic", "bb-p-valanciunas", "bb-p-marjanovic"]
+  },
+  {
+    "id": "bb-p-kalinic",
+    "name": "Nikola Kalinić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Small forward", "Fenerbahçe"],
+    "decoys": ["bb-p-bodiroga", "bb-p-hezonja", "bb-p-bojan-bogdanovic"]
+  },
+  {
+    "id": "bb-p-vezenkov",
+    "name": "Sasha Vezenkov",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Europe", "Power forward", "Olympiacos"],
+    "decoys": ["bb-p-mirotic", "bb-p-bjelica", "bb-p-shengelia"]
+  },
+  {
+    "id": "bb-p-punter",
+    "name": "Kevin Punter",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Shooting guard", "Partizan Belgrade"],
+    "decoys": ["bb-p-mike-james", "bb-p-lorenzo-brown", "bb-p-guduric"]
+  },
+  {
+    "id": "bb-p-lessort",
+    "name": "Mathias Lessort",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["France", "Center", "Panathinaikos"],
+    "decoys": ["bb-p-tavares", "bb-p-hines", "bb-p-vesely"]
+  },
+  {
+    "id": "bb-p-hayes-davis",
+    "name": "Nigel Hayes-Davis",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Forward", "Fenerbahçe"],
+    "decoys": ["bb-p-vezenkov", "bb-p-melli", "bb-p-shengelia"]
+  },
+  {
+    "id": "bb-p-milutinov",
+    "name": "Nikola Milutinov",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Center", "CSKA Moscow"],
+    "decoys": ["bb-p-tavares", "bb-p-marjanovic", "bb-p-vesely"]
+  },
+  {
+    "id": "bb-p-musa",
+    "name": "Džanan Musa",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Balkans", "Forward", "Real Madrid"],
+    "decoys": ["bb-p-kalinic", "bb-p-bojan-bogdanovic", "bb-p-bogdan-bogdanovic"]
+  },
+  {
+    "id": "bb-p-guduric",
+    "name": "Marko Gudurić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Shooting guard", "Fenerbahçe"],
+    "decoys": ["bb-p-bogdan-bogdanovic", "bb-p-punter", "bb-p-rudy-fernandez"]
+  },
+  {
+    "id": "bb-p-petrusev",
+    "name": "Filip Petrušev",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Center", "Red Star Belgrade"],
+    "decoys": ["bb-p-tavares", "bb-p-marjanovic", "bb-p-valanciunas"]
+  },
+  {
+    "id": "bb-p-melli",
+    "name": "Nicolò Melli",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Italy", "Power forward", "Olimpia Milano"],
+    "decoys": ["bb-p-gallinari", "bb-p-shengelia", "bb-p-hayes-davis"]
+  },
+  {
+    "id": "bb-p-juancho-hernangomez",
+    "name": "Juancho Hernangómez",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Forward", "Panathinaikos"],
+    "decoys": ["bb-p-willy-hernangomez", "bb-p-mirotic", "bb-p-hezonja"]
+  },
+  {
+    "id": "bb-p-lorenzo-brown",
+    "name": "Lorenzo Brown",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Spain", "Point guard", "EuroLeague"],
+    "decoys": ["bb-p-mike-james", "bb-p-punter", "bb-p-calathes"]
   }
 ]
