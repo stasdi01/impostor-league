@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "Impostor League",
+    "slug": "impostor-league",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "impostorleague",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1C1B1A",
+    "ios": {
+      "bundleIdentifier": "com.stasdi.impostorleague",
+      "icon": "./assets/expo.icon",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.stasdi.impostorleague",
+      "adaptiveIcon": {
+        "backgroundColor": "#1C1B1A",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#1C1B1A",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
