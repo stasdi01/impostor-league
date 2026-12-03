@@ -1,0 +1,77 @@
+import type { WordEntry } from '../types';
+
+/** A small, made-up word list for engine tests. Not the real word bank. */
+export const testWords: WordEntry[] = [
+  {
+    id: 'fb-p-modric',
+    name: 'Luka Modrić',
+    sport: 'football',
+    category: 'player',
+    hints: ['Croatia', 'Midfielder'],
+    decoys: ['fb-p-rakitic', 'fb-p-kroos'],
+  },
+  {
+    id: 'fb-p-rakitic',
+    name: 'Ivan Rakitić',
+    sport: 'football',
+    category: 'player',
+    hints: ['Croatia', 'Sevilla'],
+    decoys: ['fb-p-modric'],
+  },
+  {
+    id: 'fb-p-kroos',
+    name: 'Toni Kroos',
+    sport: 'football',
+    category: 'player',
+    hints: ['Germany', 'Passing'],
+    decoys: ['fb-p-modric'],
+  },
+  {
+    id: 'fb-c-real',
+    name: 'Real Madrid',
+    sport: 'football',
+    category: 'club',
+    hints: ['Spain', 'White shirts'],
+    decoys: ['fb-c-barca'],
+  },
+  {
+    id: 'fb-c-barca',
+    name: 'FC Barcelona',
+    sport: 'football',
+    category: 'club',
+    hints: ['Spain', 'Catalonia'],
+    decoys: ['fb-c-real'],
+  },
+  {
+    id: 'bb-p-jokic',
+    name: 'Nikola Jokić',
+    sport: 'basketball',
+    category: 'player',
+    hints: ['Serbia', 'Denver'],
+    decoys: ['bb-p-doncic'],
+  },
+  {
+    id: 'bb-p-doncic',
+    name: 'Luka Dončić',
+    sport: 'basketball',
+    category: 'player',
+    hints: ['Slovenia', 'Guard'],
+    decoys: ['bb-p-jokic'],
+  },
+  {
+    id: 'bb-c-lakers',
+    name: 'Los Angeles Lakers',
+    sport: 'basketball',
+    category: 'club',
+    hints: ['California', 'Purple'],
+    decoys: ['bb-c-celtics'],
+  },
+  {
+    id: 'bb-c-celtics',
+    name: 'Boston Celtics',
+    sport: 'basketball',
+    category: 'club',
+    hints: ['Massachusetts', 'Green'],
+    decoys: ['bb-c-lakers'],
+  },
+];
