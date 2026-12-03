@@ -326,5 +326,517 @@
     "category": "player",
     "hints": ["Africa", "Power forward", "Oklahoma City Thunder"],
     "decoys": ["bb-p-horford", "bb-p-rodman", "bb-p-garnett"]
+  },
+  {
+    "id": "bb-p-lebron",
+    "name": "LeBron James",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Cleveland Cavaliers", "Small forward"],
+    "decoys": ["bb-p-durant", "bb-p-kawhi", "bb-p-giannis"]
+  },
+  {
+    "id": "bb-p-curry",
+    "name": "Stephen Curry",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Golden State Warriors", "Point guard"],
+    "decoys": ["bb-p-lillard", "bb-p-trae-young", "bb-p-kyrie"]
+  },
+  {
+    "id": "bb-p-durant",
+    "name": "Kevin Durant",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Small forward", "Oklahoma City Thunder"],
+    "decoys": ["bb-p-lebron", "bb-p-kawhi", "bb-p-tatum"]
+  },
+  {
+    "id": "bb-p-giannis",
+    "name": "Giannis Antetokounmpo",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Greece", "Milwaukee Bucks", "Power forward"],
+    "decoys": ["bb-p-anthony-davis", "bb-p-embiid", "bb-p-zion"]
+  },
+  {
+    "id": "bb-p-jokic",
+    "name": "Nikola Jokić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Serbia", "Denver Nuggets", "Center"],
+    "decoys": ["bb-p-embiid", "bb-p-domantas-sabonis", "bb-p-towns"]
+  },
+  {
+    "id": "bb-p-doncic",
+    "name": "Luka Dončić",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Point guard", "Dallas Mavericks", "Real Madrid"],
+    "decoys": ["bb-p-trae-young", "bb-p-sga", "bb-p-haliburton"]
+  },
+  {
+    "id": "bb-p-embiid",
+    "name": "Joel Embiid",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Africa", "Philadelphia 76ers", "Center"],
+    "decoys": ["bb-p-jokic", "bb-p-wembanyama", "bb-p-gobert"]
+  },
+  {
+    "id": "bb-p-tatum",
+    "name": "Jayson Tatum",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Boston Celtics", "Small forward"],
+    "decoys": ["bb-p-durant", "bb-p-paul-george", "bb-p-butler"]
+  },
+  {
+    "id": "bb-p-jaylen-brown",
+    "name": "Jaylen Brown",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Boston Celtics", "Shooting guard"],
+    "decoys": ["bb-p-booker", "bb-p-derozan", "bb-p-mitchell"]
+  },
+  {
+    "id": "bb-p-anthony-davis",
+    "name": "Anthony Davis",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Power forward", "Los Angeles Lakers"],
+    "decoys": ["bb-p-giannis", "bb-p-zion", "bb-p-embiid"]
+  },
+  {
+    "id": "bb-p-kawhi",
+    "name": "Kawhi Leonard",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Small forward", "Toronto Raptors"],
+    "decoys": ["bb-p-lebron", "bb-p-butler", "bb-p-tatum"]
+  },
+  {
+    "id": "bb-p-paul-george",
+    "name": "Paul George",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Small forward", "Indiana Pacers"],
+    "decoys": ["bb-p-tatum", "bb-p-butler", "bb-p-mikal-bridges"]
+  },
+  {
+    "id": "bb-p-harden",
+    "name": "James Harden",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Houston Rockets", "Shooting guard"],
+    "decoys": ["bb-p-booker", "bb-p-derozan", "bb-p-edwards"]
+  },
+  {
+    "id": "bb-p-westbrook",
+    "name": "Russell Westbrook",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Oklahoma City Thunder", "Point guard"],
+    "decoys": ["bb-p-morant", "bb-p-lillard", "bb-p-kyrie"]
+  },
+  {
+    "id": "bb-p-lillard",
+    "name": "Damian Lillard",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Portland Trail Blazers", "Point guard"],
+    "decoys": ["bb-p-curry", "bb-p-trae-young", "bb-p-kyrie"]
+  },
+  {
+    "id": "bb-p-kyrie",
+    "name": "Kyrie Irving",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Cleveland Cavaliers", "Point guard"],
+    "decoys": ["bb-p-curry", "bb-p-lillard", "bb-p-westbrook"]
+  },
+  {
+    "id": "bb-p-klay",
+    "name": "Klay Thompson",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Golden State Warriors", "Shooting guard"],
+    "decoys": ["bb-p-beal", "bb-p-derozan", "bb-p-booker"]
+  },
+  {
+    "id": "bb-p-draymond",
+    "name": "Draymond Green",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Golden State Warriors", "Power forward"],
+    "decoys": ["bb-p-bam", "bb-p-siakam", "bb-p-jaren-jackson-jr"]
+  },
+  {
+    "id": "bb-p-butler",
+    "name": "Jimmy Butler",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Miami Heat", "Small forward"],
+    "decoys": ["bb-p-kawhi", "bb-p-paul-george", "bb-p-derozan"]
+  },
+  {
+    "id": "bb-p-booker",
+    "name": "Devin Booker",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Phoenix Suns", "Shooting guard"],
+    "decoys": ["bb-p-mitchell", "bb-p-edwards", "bb-p-jaylen-brown"]
+  },
+  {
+    "id": "bb-p-morant",
+    "name": "Ja Morant",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Memphis Grizzlies", "Point guard"],
+    "decoys": ["bb-p-fox", "bb-p-trae-young", "bb-p-westbrook"]
+  },
+  {
+    "id": "bb-p-zion",
+    "name": "Zion Williamson",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "New Orleans Pelicans", "Power forward"],
+    "decoys": ["bb-p-banchero", "bb-p-anthony-davis", "bb-p-giannis"]
+  },
+  {
+    "id": "bb-p-trae-young",
+    "name": "Trae Young",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Atlanta Hawks", "Point guard"],
+    "decoys": ["bb-p-morant", "bb-p-lamelo-ball", "bb-p-doncic"]
+  },
+  {
+    "id": "bb-p-edwards",
+    "name": "Anthony Edwards",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Minnesota Timberwolves", "Shooting guard"],
+    "decoys": ["bb-p-booker", "bb-p-mitchell", "bb-p-morant"]
+  },
+  {
+    "id": "bb-p-sga",
+    "name": "Shai Gilgeous-Alexander",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Canada", "Oklahoma City Thunder", "Point guard"],
+    "decoys": ["bb-p-doncic", "bb-p-morant", "bb-p-brunson"]
+  },
+  {
+    "id": "bb-p-wembanyama",
+    "name": "Victor Wembanyama",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["France", "San Antonio Spurs", "Center"],
+    "decoys": ["bb-p-chet", "bb-p-gobert", "bb-p-embiid"]
+  },
+  {
+    "id": "bb-p-brunson",
+    "name": "Jalen Brunson",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "New York Knicks", "Point guard"],
+    "decoys": ["bb-p-haliburton", "bb-p-maxey", "bb-p-trae-young"]
+  },
+  {
+    "id": "bb-p-mitchell",
+    "name": "Donovan Mitchell",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Shooting guard", "Utah Jazz"],
+    "decoys": ["bb-p-booker", "bb-p-edwards", "bb-p-lavine"]
+  },
+  {
+    "id": "bb-p-fox",
+    "name": "De'Aaron Fox",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Sacramento Kings", "Point guard"],
+    "decoys": ["bb-p-morant", "bb-p-trae-young", "bb-p-lamelo-ball"]
+  },
+  {
+    "id": "bb-p-haliburton",
+    "name": "Tyrese Haliburton",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Indiana Pacers", "Point guard"],
+    "decoys": ["bb-p-brunson", "bb-p-maxey", "bb-p-lamelo-ball"]
+  },
+  {
+    "id": "bb-p-towns",
+    "name": "Karl-Anthony Towns",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Center", "Minnesota Timberwolves", "Number one pick"],
+    "decoys": ["bb-p-jokic", "bb-p-embiid", "bb-p-bam"]
+  },
+  {
+    "id": "bb-p-gobert",
+    "name": "Rudy Gobert",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["France", "Center", "Utah Jazz"],
+    "decoys": ["bb-p-wembanyama", "bb-p-bam", "bb-p-embiid"]
+  },
+  {
+    "id": "bb-p-bam",
+    "name": "Bam Adebayo",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Miami Heat", "Center"],
+    "decoys": ["bb-p-gobert", "bb-p-domantas-sabonis", "bb-p-jaren-jackson-jr"]
+  },
+  {
+    "id": "bb-p-domantas-sabonis",
+    "name": "Domantas Sabonis",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Lithuania", "Sacramento Kings", "Center"],
+    "decoys": ["bb-p-jokic", "bb-p-bam", "bb-p-towns"]
+  },
+  {
+    "id": "bb-p-siakam",
+    "name": "Pascal Siakam",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Africa", "Toronto Raptors", "Power forward"],
+    "decoys": ["bb-p-draymond", "bb-p-jaren-jackson-jr", "bb-p-randle"]
+  },
+  {
+    "id": "bb-p-lowry",
+    "name": "Kyle Lowry",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Toronto Raptors", "Point guard"],
+    "decoys": ["bb-p-chris-paul", "bb-p-holiday", "bb-p-kemba-walker"]
+  },
+  {
+    "id": "bb-p-derozan",
+    "name": "DeMar DeRozan",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Toronto Raptors", "Shooting guard"],
+    "decoys": ["bb-p-butler", "bb-p-klay", "bb-p-booker"]
+  },
+  {
+    "id": "bb-p-beal",
+    "name": "Bradley Beal",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Washington Wizards", "Shooting guard"],
+    "decoys": ["bb-p-klay", "bb-p-lavine", "bb-p-jaylen-brown"]
+  },
+  {
+    "id": "bb-p-lavine",
+    "name": "Zach LaVine",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Chicago Bulls", "Shooting guard"],
+    "decoys": ["bb-p-beal", "bb-p-mitchell", "bb-p-booker"]
+  },
+  {
+    "id": "bb-p-lamelo-ball",
+    "name": "LaMelo Ball",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Charlotte Hornets", "Point guard"],
+    "decoys": ["bb-p-trae-young", "bb-p-morant", "bb-p-lonzo-ball"]
+  },
+  {
+    "id": "bb-p-banchero",
+    "name": "Paolo Banchero",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Orlando Magic", "Power forward"],
+    "decoys": ["bb-p-zion", "bb-p-tatum", "bb-p-mobley"]
+  },
+  {
+    "id": "bb-p-chet",
+    "name": "Chet Holmgren",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Oklahoma City Thunder", "Center"],
+    "decoys": ["bb-p-wembanyama", "bb-p-mobley", "bb-p-jaren-jackson-jr"]
+  },
+  {
+    "id": "bb-p-jamal-murray",
+    "name": "Jamal Murray",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Canada", "Denver Nuggets", "Point guard"],
+    "decoys": ["bb-p-brunson", "bb-p-haliburton", "bb-p-sga"]
+  },
+  {
+    "id": "bb-p-porzingis",
+    "name": "Kristaps Porziņģis",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Europe", "Center", "New York Knicks"],
+    "decoys": ["bb-p-markkanen", "bb-p-sengun", "bb-p-gobert"]
+  },
+  {
+    "id": "bb-p-markkanen",
+    "name": "Lauri Markkanen",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Europe", "Utah Jazz", "Power forward"],
+    "decoys": ["bb-p-porzingis", "bb-p-franz-wagner", "bb-p-siakam"]
+  },
+  {
+    "id": "bb-p-sengun",
+    "name": "Alperen Şengün",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Europe", "Houston Rockets", "Center"],
+    "decoys": ["bb-p-jokic", "bb-p-domantas-sabonis", "bb-p-porzingis"]
+  },
+  {
+    "id": "bb-p-franz-wagner",
+    "name": "Franz Wagner",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["Germany", "Orlando Magic", "Small forward"],
+    "decoys": ["bb-p-markkanen", "bb-p-mikal-bridges", "bb-p-scottie-barnes"]
+  },
+  {
+    "id": "bb-p-cade",
+    "name": "Cade Cunningham",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Detroit Pistons", "Point guard"],
+    "decoys": ["bb-p-maxey", "bb-p-haliburton", "bb-p-lamelo-ball"]
+  },
+  {
+    "id": "bb-p-maxey",
+    "name": "Tyrese Maxey",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Philadelphia 76ers", "Point guard"],
+    "decoys": ["bb-p-cade", "bb-p-haliburton", "bb-p-brunson"]
+  },
+  {
+    "id": "bb-p-kevin-love",
+    "name": "Kevin Love",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Power forward", "Cleveland Cavaliers"],
+    "decoys": ["bb-p-blake-griffin", "bb-p-draymond", "bb-p-randle"]
+  },
+  {
+    "id": "bb-p-blake-griffin",
+    "name": "Blake Griffin",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Power forward", "Los Angeles Clippers"],
+    "decoys": ["bb-p-kevin-love", "bb-p-zion", "bb-p-randle"]
+  },
+  {
+    "id": "bb-p-jaren-jackson-jr",
+    "name": "Jaren Jackson Jr.",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Memphis Grizzlies", "Power forward"],
+    "decoys": ["bb-p-draymond", "bb-p-mobley", "bb-p-chet"]
+  },
+  {
+    "id": "bb-p-mikal-bridges",
+    "name": "Mikal Bridges",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Small forward", "Phoenix Suns"],
+    "decoys": ["bb-p-jalen-williams", "bb-p-franz-wagner", "bb-p-paul-george"]
+  },
+  {
+    "id": "bb-p-mobley",
+    "name": "Evan Mobley",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Cleveland Cavaliers", "Power forward"],
+    "decoys": ["bb-p-jaren-jackson-jr", "bb-p-chet", "bb-p-banchero"]
+  },
+  {
+    "id": "bb-p-scottie-barnes",
+    "name": "Scottie Barnes",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Toronto Raptors", "Forward"],
+    "decoys": ["bb-p-banchero", "bb-p-franz-wagner", "bb-p-jalen-williams"]
+  },
+  {
+    "id": "bb-p-jalen-williams",
+    "name": "Jalen Williams",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Oklahoma City Thunder", "Forward"],
+    "decoys": ["bb-p-mikal-bridges", "bb-p-scottie-barnes", "bb-p-franz-wagner"]
+  },
+  {
+    "id": "bb-p-derrick-white",
+    "name": "Derrick White",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Boston Celtics", "Guard"],
+    "decoys": ["bb-p-haliburton", "bb-p-maxey", "bb-p-austin-reaves"]
+  },
+  {
+    "id": "bb-p-austin-reaves",
+    "name": "Austin Reaves",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Los Angeles Lakers", "Shooting guard"],
+    "decoys": ["bb-p-derrick-white", "bb-p-jalen-green", "bb-p-klay"]
+  },
+  {
+    "id": "bb-p-aaron-gordon",
+    "name": "Aaron Gordon",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Denver Nuggets", "Power forward"],
+    "decoys": ["bb-p-randle", "bb-p-siakam", "bb-p-mobley"]
+  },
+  {
+    "id": "bb-p-michael-porter-jr",
+    "name": "Michael Porter Jr.",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Denver Nuggets", "Small forward"],
+    "decoys": ["bb-p-mikal-bridges", "bb-p-jalen-williams", "bb-p-franz-wagner"]
+  },
+  {
+    "id": "bb-p-randle",
+    "name": "Julius Randle",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "New York Knicks", "Power forward"],
+    "decoys": ["bb-p-siakam", "bb-p-aaron-gordon", "bb-p-blake-griffin"]
+  },
+  {
+    "id": "bb-p-vanvleet",
+    "name": "Fred VanVleet",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Toronto Raptors", "Point guard"],
+    "decoys": ["bb-p-brunson", "bb-p-maxey", "bb-p-haliburton"]
+  },
+  {
+    "id": "bb-p-jalen-green",
+    "name": "Jalen Green",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Houston Rockets", "Shooting guard"],
+    "decoys": ["bb-p-edwards", "bb-p-austin-reaves", "bb-p-lavine"]
+  },
+  {
+    "id": "bb-p-garland",
+    "name": "Darius Garland",
+    "sport": "basketball",
+    "category": "player",
+    "hints": ["USA", "Cleveland Cavaliers", "Point guard"],
+    "decoys": ["bb-p-haliburton", "bb-p-maxey", "bb-p-cade"]
   }
 ]
