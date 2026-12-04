@@ -5,6 +5,34 @@
 # from the run's annotations.
 set -uo pipefail
 
+shell() { adb shell "$@" | tr -d '\r'; }
+
+# The emulator runner already waits for the boot flag. Also wait until no boot animation runs
+# and the package manager to answer, then until the system has calmed down: right after boot,
+# Android is still busy and a slow launcher can stop responding and cover the app.
+wait_until_idle() {
+  adb wait-for-device
+  until [ "$(shell getprop sys.boot_completed)" = 1 ]; do sleep 2; done
+  while [ "$(shell getprop init.svc.bootanim)" = running ]; do sleep 2; done
+  until adb shell pm path android > /dev/null 2>&1; do sleep 2; done
+
+  # 1-minute load average below 1.5, for at most 5 minutes.
+  local waited=0 load
+  while :; do
+    load=$(shell cat /proc/loadavg | awk '{ print $1 }')
+    awk -v load="$load" 'BEGIN { exit !(load != "" && load + 0 < 1.5) }' && break
+    [ "$waited" -ge 300 ] && break
+    sleep 5
+    waited=$((waited + 5))
+  done
+  echo "::notice title=Emulator ready::load average ${load} after waiting ${waited} s for it to settle"
+
+  # Close anything the system left open, then start from the home screen.
+  adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS > /dev/null
+  adb shell input keyevent KEYCODE_HOME
+}
+
+wait_until_idle
 mkdir -p e2e-output
 adb install -r android/app/build/outputs/apk/release/app-release.apk || exit 1
 
