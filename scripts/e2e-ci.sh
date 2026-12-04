@@ -7,25 +7,27 @@ set -uo pipefail
 
 shell() { adb shell "$@" | tr -d '\r'; }
 
-# The emulator runner already waits for the boot flag. Also wait until no boot animation runs
-# and the package manager to answer, then until the system has calmed down: right after boot,
-# Android is still busy and a slow launcher can stop responding and cover the app.
+# The emulator runner already waits for the boot flag. Also wait until the boot animation is
+# gone and the package manager answers, then until the system has calmed down: right after
+# boot, Android is still busy and a slow launcher can stop responding and cover the app.
 wait_until_idle() {
   adb wait-for-device
   until [ "$(shell getprop sys.boot_completed)" = 1 ]; do sleep 2; done
   while [ "$(shell getprop init.svc.bootanim)" = running ]; do sleep 2; done
   until adb shell pm path android > /dev/null 2>&1; do sleep 2; done
 
-  # 1-minute load average below 1.5, for at most 5 minutes.
-  local waited=0 load
+  # 1-minute load average below 1.5, for at most 5 minutes. Every reading goes into the
+  # annotation ("seconds waited: load"), so a slow or odd start can be read afterwards.
+  local start=$SECONDS waited load readings=""
   while :; do
     load=$(shell cat /proc/loadavg | awk '{ print $1 }')
+    waited=$((SECONDS - start))
+    readings="${readings} ${waited}s:${load:-none}"
     awk -v load="$load" 'BEGIN { exit !(load != "" && load + 0 < 1.5) }' && break
     [ "$waited" -ge 300 ] && break
     sleep 5
-    waited=$((waited + 5))
   done
-  echo "::notice title=Emulator ready::load average ${load} after waiting ${waited} s for it to settle"
+  echo "::notice title=Emulator ready::load average ${load:-none} after ${waited} s. Readings:${readings}"
 
   # Close anything the system left open, then start from the home screen.
   adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS > /dev/null
