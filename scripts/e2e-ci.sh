@@ -23,7 +23,7 @@ wait_until_idle() {
     load=$(shell cat /proc/loadavg | awk '{ print $1 }')
     waited=$((SECONDS - start))
     readings="${readings} ${waited}s:${load:-none}"
-    awk -v load="$load" 'BEGIN { exit !(load != "" && load + 0 < 1.5) }' && break
+    awk -v reading="$load" 'BEGIN { exit !(reading != "" && reading + 0 < 1.5) }' && break
     [ "$waited" -ge 300 ] && break
     sleep 5
   done
