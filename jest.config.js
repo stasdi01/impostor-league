@@ -1,6 +1,7 @@
 /** @type {import('jest').Config} */
 module.exports = {
   preset: 'jest-expo',
+  setupFiles: ['<rootDir>/jest/setup.ts'],
   moduleNameMapper: { '\\.css$': '<rootDir>/jest/styleMock.js' },
   testPathIgnorePatterns: ['/node_modules/', '/.expo/', '/dist/'],
   collectCoverageFrom: ['app/**/*.{ts,tsx}', 'src/**/*.{ts,tsx}', '!**/*.d.ts'],
