@@ -5,6 +5,7 @@ import { IconButton } from '@/components/IconButton';
 import { BackIcon } from '@/components/icons';
 import { PlayersSection } from '@/components/PlayersSection';
 import { Screen } from '@/components/Screen';
+import { SportCategorySection } from '@/components/SportCategorySection';
 import { colors } from '@/theme';
 
 export default function SetupScreen() {
@@ -22,6 +23,7 @@ export default function SetupScreen() {
       </View>
       <ScrollView className="flex-1" keyboardShouldPersistTaps="handled">
         <PlayersSection />
+        <SportCategorySection />
       </ScrollView>
     </Screen>
   );
