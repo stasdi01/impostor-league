@@ -8,6 +8,13 @@ export default function GameLayout() {
   useKeepAwake();
 
   return (
-    <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: colors.bg } }} />
+    <Stack
+      screenOptions={{
+        headerShown: false,
+        contentStyle: { backgroundColor: colors.bg },
+        // Leaving goes through "Leave this round?", never a swipe back.
+        gestureEnabled: false,
+      }}
+    />
   );
 }

@@ -1,5 +1,6 @@
-import { fireEvent, userEvent } from '@testing-library/react-native';
+import { act, fireEvent, userEvent } from '@testing-library/react-native';
 import { renderRouter, screen } from 'expo-router/testing-library';
+import { Alert, type AlertButton, BackHandler } from 'react-native';
 
 import CardsScreen from '../../app/game/cards';
 import SetupScreen from '../../app/setup';
@@ -113,5 +114,87 @@ describe('card screen', () => {
     const router = await renderCards();
 
     expect(router.getPathname()).toBe('/setup');
+  });
+
+  describe('leaving the round', () => {
+    async function pressAlertButton(text: string) {
+      const buttons = jest.mocked(Alert.alert).mock.calls.at(-1)?.[2] as AlertButton[];
+      await act(async () => {
+        buttons.find((button) => button.text === text)?.onPress?.();
+        jest.runOnlyPendingTimers();
+      });
+    }
+
+    beforeEach(() => {
+      jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+    });
+
+    afterEach(() => {
+      jest.restoreAllMocks();
+    });
+
+    it('asks "Leave this round?" from the close button', async () => {
+      const user = userEvent.setup();
+      startRound();
+      await renderCards();
+
+      await user.press(screen.getByRole('button', { name: 'Leave this round' }));
+
+      expect(Alert.alert).toHaveBeenCalledWith(
+        'Leave this round?',
+        expect.any(String),
+        expect.any(Array),
+      );
+    });
+
+    it('stays on the card when the player picks Stay', async () => {
+      const user = userEvent.setup();
+      startRound();
+      const router = await renderCards();
+
+      await user.press(screen.getByRole('button', { name: 'Leave this round' }));
+      await pressAlertButton('Stay');
+
+      expect(router.getPathname()).toBe('/game/cards');
+      expect(useRoundStore.getState().round).not.toBeNull();
+    });
+
+    it('ends the round and goes back to Setup, keeping the setup, on Leave', async () => {
+      const user = userEvent.setup();
+      startRound('different-player');
+      const router = await renderCards();
+
+      await user.press(screen.getByRole('button', { name: 'Leave this round' }));
+      await pressAlertButton('Leave');
+
+      expect(router.getPathname()).toBe('/setup');
+      expect(useRoundStore.getState().round).toBeNull();
+      expect(useSetupStore.getState()).toMatchObject({
+        players: ['Marko', 'Ana', 'Jovan'],
+        mode: 'different-player',
+      });
+    });
+
+    it('asks the same question on the Android back button', async () => {
+      const addListener = jest.spyOn(BackHandler, 'addEventListener');
+      startRound();
+      await renderCards();
+
+      // The screen's listener is the last one added (the navigator adds its own first).
+      const onBack = addListener.mock.calls
+        .filter(([event]) => event === 'hardwareBackPress')
+        .at(-1)?.[1];
+      let handled: boolean | null | undefined;
+      act(() => {
+        handled = onBack?.({ type: 'hardwareBackPress', timeStamp: 0 });
+      });
+
+      expect(handled).toBe(true);
+      expect(Alert.alert).toHaveBeenCalledWith(
+        'Leave this round?',
+        expect.any(String),
+        expect.any(Array),
+      );
+    });
   });
 });

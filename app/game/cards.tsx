@@ -2,10 +2,14 @@ import { Redirect, useRouter } from 'expo-router';
 import { Text, View } from 'react-native';
 
 import { Button } from '@/components/Button';
+import { IconButton } from '@/components/IconButton';
+import { CloseIcon } from '@/components/icons';
 import { RevealCard } from '@/components/RevealCard';
 import { modeLabel, wordInfo } from '@/components/roundLabels';
 import { Screen } from '@/components/Screen';
+import { useLeaveRound } from '@/components/useLeaveRound';
 import { useRoundStore } from '@/store/roundStore';
+import { colors } from '@/theme';
 
 /** One player's turn: hold the card to see it, then pass the phone (PRD 5.4). */
 export default function CardsScreen() {
@@ -15,6 +19,7 @@ export default function CardsScreen() {
   const revealedOnce = useRoundStore((state) => state.revealedOnce);
   const markRevealed = useRoundStore((state) => state.markRevealed);
   const nextCard = useRoundStore((state) => state.nextCard);
+  const leave = useLeaveRound();
 
   const card = round?.cards[cardIndex];
   if (!round || !card) {
@@ -30,7 +35,12 @@ export default function CardsScreen() {
 
   return (
     <Screen testID="cards-screen">
-      <Text className="mt-6 text-center font-body-regular text-label text-text-muted">
+      <View className="-ml-2 flex-row">
+        <IconButton label="Leave this round" onPress={leave}>
+          <CloseIcon color={colors.text} size={22} />
+        </IconButton>
+      </View>
+      <Text className="-mt-4 text-center font-body-regular text-label text-text-muted">
         {modeLabel(round.mode)} · player {cardIndex + 1} of {round.cards.length}
       </Text>
       <Text
