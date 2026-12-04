@@ -48,15 +48,23 @@ is tested with fixed seeds.
 
 Requires Node.js 24 (see `.nvmrc`).
 
+The app uses native modules (MMKV, SVG and others), so it runs in a
+development build, not in Expo Go. With an Android emulator running:
+
 ```bash
 npm install
-npx expo start
+npm run android   # build and install the development build (only after native changes)
+npx expo start    # start the dev server; the installed build connects to it
 ```
+
+Rebuild with `npm run android` only after adding or updating a native
+package. JavaScript changes load from the dev server.
 
 ## Scripts
 
 | Command                  | What it does                                               |
 | ------------------------ | ---------------------------------------------------------- |
+| `npm run android`        | Build and install the Android development build            |
 | `npm run check`          | Typecheck, lint, tests with coverage, word bank validation |
 | `npm test`               | Unit and component tests                                   |
 | `npm run test:coverage`  | Tests with coverage limits                                 |

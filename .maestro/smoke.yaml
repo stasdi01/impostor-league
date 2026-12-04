@@ -3,8 +3,7 @@ appId: com.stasdi.impostorleague
 tags:
   - smoke
 ---
-- launchApp:
-    clearState: true
+- runFlow: subflows/launch.yaml
 - assertVisible:
     id: 'home-screen'
 - assertVisible: 'Impostor League'
