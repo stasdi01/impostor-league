@@ -28,4 +28,16 @@ describe('Button', () => {
 
     expect(onPress).toHaveBeenCalledTimes(1);
   });
+
+  it('ignores presses when disabled', async () => {
+    const onPress = jest.fn();
+    const user = userEvent.setup();
+    await render(<Button label="Start game" disabled onPress={onPress} />);
+
+    const button = screen.getByRole('button', { name: 'Start game' });
+    expect(button).toBeDisabled();
+    await user.press(button);
+
+    expect(onPress).not.toHaveBeenCalled();
+  });
 });

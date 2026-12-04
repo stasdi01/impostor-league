@@ -7,6 +7,7 @@ import { ImpostorsSection } from '@/components/ImpostorsSection';
 import { ModeSection } from '@/components/ModeSection';
 import { PlayersSection } from '@/components/PlayersSection';
 import { Screen } from '@/components/Screen';
+import { StartGame } from '@/components/StartGame';
 import { SportCategorySection } from '@/components/SportCategorySection';
 import { colors } from '@/theme';
 
@@ -29,6 +30,7 @@ export default function SetupScreen() {
         <ModeSection />
         <ImpostorsSection />
       </ScrollView>
+      <StartGame />
     </Screen>
   );
 }
