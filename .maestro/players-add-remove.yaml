@@ -1,0 +1,46 @@
+# Setup: add players, reject a duplicate name, rename and remove a player.
+appId: com.stasdi.impostorleague
+tags:
+  - setup
+---
+- runFlow: subflows/launch.yaml
+- tapOn: 'New game'
+- assertVisible: 'Players · 0'
+
+# Add three players
+- tapOn: 'Add player'
+- inputText: 'Marko'
+- tapOn: 'Add'
+- tapOn: 'Add player'
+- inputText: 'Ana'
+- tapOn: 'Add'
+- tapOn: 'Add player'
+- inputText: 'Jovan'
+- takeScreenshot: player-dialog-add
+- tapOn: 'Add'
+- assertVisible: 'Players · 3'
+
+# A duplicate name is rejected, in any case
+- tapOn: 'Add player'
+- inputText: 'ana'
+- tapOn: 'Add'
+- assertVisible: 'Someone in the group already has this name.'
+- takeScreenshot: player-dialog-duplicate
+- tapOn: 'Cancel'
+- assertVisible: 'Players · 3'
+
+# Rename a player
+- tapOn: 'Ana'
+- takeScreenshot: player-dialog-edit
+- eraseText
+- inputText: 'Mia'
+- tapOn: 'Save'
+- assertVisible: 'Mia'
+- assertNotVisible: 'Ana'
+
+# Remove a player
+- tapOn: 'Mia'
+- tapOn: 'Remove'
+- assertNotVisible: 'Mia'
+- assertVisible: 'Players · 2'
+- takeScreenshot: players-after-remove
