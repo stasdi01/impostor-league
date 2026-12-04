@@ -13,6 +13,13 @@ export const colors = {
   impostor: '#5B3FD1',
   onImpostor: '#FFFFFF',
   onImpostorLabel: '#DCD4FB',
+  /** Dashed border of the "+ Add" player chip. */
+  addChipBorder: '#6E6A63',
+  /** "Crewmate" badge on the revealed crewmate card. */
+  crewBadge: '#EADFC9',
+  onCrewBadge: '#4D3F27',
+  /** Hint pill on the impostor card: white at 16% over the impostor purple. */
+  impostorHintPill: '#FFFFFF29',
 } as const;
 
 export type ColorToken = keyof typeof colors;

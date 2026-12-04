@@ -20,6 +20,10 @@ describe('tailwindTheme', () => {
       impostor: colors.impostor,
       'on-impostor': colors.onImpostor,
       'on-impostor-label': colors.onImpostorLabel,
+      'add-chip-border': colors.addChipBorder,
+      'crew-badge': colors.crewBadge,
+      'on-crew-badge': colors.onCrewBadge,
+      'impostor-hint-pill': colors.impostorHintPill,
     });
   });
 

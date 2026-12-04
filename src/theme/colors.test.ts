@@ -1,5 +1,17 @@
 import { colors, type ColorToken } from './colors';
 
+/** Puts a #RRGGBBAA color over an opaque #RRGGBB color and returns the #RRGGBB result. */
+function blend(top: string, bottom: string): string {
+  const alpha = parseInt(top.slice(7, 9), 16) / 255;
+  const channel = (i: number) => {
+    const value =
+      parseInt(top.slice(i, i + 2), 16) * alpha +
+      parseInt(bottom.slice(i, i + 2), 16) * (1 - alpha);
+    return Math.round(value).toString(16).padStart(2, '0').toUpperCase();
+  };
+  return `#${[1, 3, 5].map(channel).join('')}`;
+}
+
 /** WCAG 2 contrast ratio between two #RRGGBB colors. */
 function contrastRatio(a: string, b: string): number {
   const luminance = (hex: string) => {
@@ -14,9 +26,11 @@ function contrastRatio(a: string, b: string): number {
 }
 
 describe('colors', () => {
-  it('uses six-digit hex values for every token', () => {
-    for (const value of Object.values(colors)) {
-      expect(value).toMatch(/^#[0-9A-F]{6}$/);
+  it('uses six-digit hex values for every token, plus alpha only for overlays', () => {
+    const overlays: ColorToken[] = ['impostorHintPill'];
+    for (const [token, value] of Object.entries(colors)) {
+      const pattern = overlays.includes(token as ColorToken) ? /^#[0-9A-F]{8}$/ : /^#[0-9A-F]{6}$/;
+      expect(value).toMatch(pattern);
     }
   });
 
@@ -32,9 +46,19 @@ describe('colors', () => {
     ['crewCardLabel', 'crewCard'],
     ['onImpostor', 'impostor'],
     ['onImpostorLabel', 'impostor'],
+    ['onCrewBadge', 'crewBadge'],
   ];
 
   it.each(textPairs)('%s on %s has at least 4.5:1 contrast', (fg, bg) => {
     expect(contrastRatio(colors[fg], colors[bg])).toBeGreaterThanOrEqual(4.5);
+  });
+
+  it('onImpostor on the hint pill (over impostor purple) has at least 4.5:1 contrast', () => {
+    const pill = blend(colors.impostorHintPill, colors.impostor);
+    expect(contrastRatio(colors.onImpostor, pill)).toBeGreaterThanOrEqual(4.5);
+  });
+
+  it('the "+ Add" chip border has at least 3:1 contrast with the background', () => {
+    expect(contrastRatio(colors.addChipBorder, colors.bg)).toBeGreaterThanOrEqual(3);
   });
 });
