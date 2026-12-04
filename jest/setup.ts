@@ -10,3 +10,9 @@ jest.mock('react-native-nitro-modules', () => ({
     },
   },
 }));
+
+/** Safe-area insets of zero in tests (the library's own Jest mock). */
+jest.mock(
+  'react-native-safe-area-context',
+  () => jest.requireActual('react-native-safe-area-context/jest/mock').default,
+);

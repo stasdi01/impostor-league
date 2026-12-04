@@ -35,7 +35,7 @@ describe('Root layout', () => {
 
     await renderApp();
 
-    expect(screen.queryByText('Impostor League')).not.toBeOnTheScreen();
+    expect(screen.queryByText(/Impostor\s+League/)).not.toBeOnTheScreen();
     expect(mockHideAsync).not.toHaveBeenCalled();
   });
 
@@ -45,7 +45,7 @@ describe('Root layout', () => {
     const router = await renderApp();
 
     expect(router.getPathname()).toBe('/');
-    expect(screen.getByText('Impostor League')).toBeOnTheScreen();
+    expect(screen.getByText(/Impostor\s+League/)).toBeOnTheScreen();
     expect(mockHideAsync).toHaveBeenCalledTimes(1);
   });
 
@@ -54,7 +54,7 @@ describe('Root layout', () => {
 
     await renderApp();
 
-    expect(screen.getByText('Impostor League')).toBeOnTheScreen();
+    expect(screen.getByText(/Impostor\s+League/)).toBeOnTheScreen();
     expect(mockHideAsync).toHaveBeenCalledTimes(1);
   });
 

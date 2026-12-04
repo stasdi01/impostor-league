@@ -1,8 +1,9 @@
 # Starts the app from a clean install.
 # A release build opens the app straight away. A development build opens
 # its launcher first, so connect it to the local dev server
-# (10.0.2.2 is the host computer as seen from the Android emulator) and
-# close the dev menu it shows on the first launch.
+# (10.0.2.2 is the host computer as seen from the Android emulator),
+# without the floating dev tools button that covers the settings button.
+# If the dev menu still opens on the first launch, close it.
 appId: com.stasdi.impostorleague
 ---
 - launchApp:
@@ -11,7 +12,7 @@ appId: com.stasdi.impostorleague
     when:
       visible: 'Development Build'
     commands:
-      - openLink: 'impostorleague://expo-development-client/?url=http%3A%2F%2F10.0.2.2%3A8081&disableOnboarding=1'
+      - openLink: 'impostorleague://?__expo_url=http%3A%2F%2F10.0.2.2%3A8081&__expo_disable_fab=1&__expo_disable_onboarding=1'
       - extendedWaitUntil:
           visible: 'Toggle performance monitor'
           timeout: 60000
