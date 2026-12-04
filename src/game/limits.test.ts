@@ -1,4 +1,10 @@
-import { MAX_PLAYERS, MIN_IMPOSTORS, MIN_PLAYERS, maxImpostors } from './limits';
+import {
+  MAX_PLAYERS,
+  MIN_IMPOSTORS,
+  MIN_PLAYERS,
+  clampImpostorCount,
+  maxImpostors,
+} from './limits';
 import type { Mode } from './types';
 
 const playerCounts = Array.from(
@@ -58,5 +64,29 @@ describe('maxImpostors', () => {
         expect(players - maxImpostors(mode, players)).toBeGreaterThanOrEqual(2);
       }
     }
+  });
+});
+
+describe('clampImpostorCount', () => {
+  it('keeps a count that is within the limit', () => {
+    expect(clampImpostorCount('impostor', 6, 2)).toBe(2);
+  });
+
+  it('lowers a count above the limit to the limit, for every mode and player count', () => {
+    for (const mode of modes) {
+      for (const players of playerCounts) {
+        expect(clampImpostorCount(mode, players, 3)).toBe(Math.min(3, maxImpostors(mode, players)));
+      }
+    }
+  });
+
+  it('lowers 2 impostors to 1 when switching to Different player mode with 4 players', () => {
+    expect(clampImpostorCount('impostor', 4, 2)).toBe(2);
+    expect(clampImpostorCount('different-player', 4, 2)).toBe(1);
+  });
+
+  it('never goes below one impostor', () => {
+    expect(clampImpostorCount('impostor', 6, 0)).toBe(MIN_IMPOSTORS);
+    expect(clampImpostorCount('different-player', 2, 1)).toBe(MIN_IMPOSTORS);
   });
 });

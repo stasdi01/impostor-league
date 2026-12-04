@@ -1,4 +1,4 @@
-import { InvalidSetupError } from './errors';
+import { InvalidSetupError, type SetupErrorCode } from './errors';
 import { MAX_PLAYERS, MIN_IMPOSTORS, MIN_PLAYERS, maxImpostors } from './limits';
 import type { Setup } from './types';
 
@@ -8,6 +8,41 @@ export const MAX_NAME_LENGTH = 20;
 export function normalizeName(name: string): string {
   return name.trim().toLowerCase();
 }
+
+export type PlayerNameProblem = Extract<
+  SetupErrorCode,
+  'EMPTY_NAME' | 'NAME_TOO_LONG' | 'DUPLICATE_NAME'
+>;
+
+/**
+ * Checks one player name against the names already in the list (PRD 5.2):
+ * trimmed, 1–20 characters, no duplicates (case-insensitive).
+ * When renaming, leave the player's own current name out of `otherNames`.
+ * Returns the problem, or null if the name is fine.
+ */
+export function checkPlayerName(
+  name: string,
+  otherNames: readonly string[],
+): PlayerNameProblem | null {
+  const trimmed = name.trim();
+  if (trimmed.length === 0) {
+    return 'EMPTY_NAME';
+  }
+  if (trimmed.length > MAX_NAME_LENGTH) {
+    return 'NAME_TOO_LONG';
+  }
+  const key = normalizeName(name);
+  if (otherNames.some((other) => normalizeName(other) === key)) {
+    return 'DUPLICATE_NAME';
+  }
+  return null;
+}
+
+const nameProblemMessages: Record<PlayerNameProblem, string> = {
+  EMPTY_NAME: 'Player names cannot be empty.',
+  NAME_TOO_LONG: `Player names can have at most ${MAX_NAME_LENGTH} characters.`,
+  DUPLICATE_NAME: 'Two players have the same name.',
+};
 
 /** Throws an InvalidSetupError if the setup can't be played (PRD 4.1 and 5.2). */
 export function validateSetup(setup: Setup): void {
@@ -26,24 +61,12 @@ export function validateSetup(setup: Setup): void {
     );
   }
 
-  const seen = new Set<string>();
-  for (const name of players) {
-    const trimmed = name.trim();
-    if (trimmed.length === 0) {
-      throw new InvalidSetupError('EMPTY_NAME', 'Player names cannot be empty.');
+  players.forEach((name, index) => {
+    const problem = checkPlayerName(name, players.slice(0, index));
+    if (problem !== null) {
+      throw new InvalidSetupError(problem, nameProblemMessages[problem]);
     }
-    if (trimmed.length > MAX_NAME_LENGTH) {
-      throw new InvalidSetupError(
-        'NAME_TOO_LONG',
-        `Player names can have at most ${MAX_NAME_LENGTH} characters.`,
-      );
-    }
-    const key = normalizeName(name);
-    if (seen.has(key)) {
-      throw new InvalidSetupError('DUPLICATE_NAME', 'Two players have the same name.');
-    }
-    seen.add(key);
-  }
+  });
 
   if (!Number.isInteger(impostorCount)) {
     throw new InvalidSetupError(

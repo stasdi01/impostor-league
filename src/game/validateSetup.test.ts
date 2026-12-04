@@ -1,5 +1,5 @@
 import { InvalidSetupError, type SetupErrorCode } from './errors';
-import { normalizeName, validateSetup } from './validateSetup';
+import { checkPlayerName, normalizeName, validateSetup } from './validateSetup';
 import type { Setup } from './types';
 
 function setup(overrides: Partial<Setup> = {}): Setup {
@@ -129,5 +129,36 @@ describe('InvalidSetupError', () => {
     expect(error.name).toBe('InvalidSetupError');
     expect(error.code).toBe('EMPTY_NAME');
     expect(error.message).toBe('message');
+  });
+});
+
+describe('checkPlayerName', () => {
+  const others = ['Marko', 'Ana'];
+
+  it('accepts a new name', () => {
+    expect(checkPlayerName('Jovan', others)).toBeNull();
+  });
+
+  it('accepts names of 1 and 20 characters after trimming', () => {
+    expect(checkPlayerName('  J  ', others)).toBeNull();
+    expect(checkPlayerName(` ${'a'.repeat(20)} `, others)).toBeNull();
+  });
+
+  it('rejects an empty or blank name with EMPTY_NAME', () => {
+    expect(checkPlayerName('', others)).toBe('EMPTY_NAME');
+    expect(checkPlayerName('   ', others)).toBe('EMPTY_NAME');
+  });
+
+  it('rejects a name longer than 20 characters with NAME_TOO_LONG', () => {
+    expect(checkPlayerName('a'.repeat(21), others)).toBe('NAME_TOO_LONG');
+  });
+
+  it('rejects a duplicate, ignoring case and spaces, with DUPLICATE_NAME', () => {
+    expect(checkPlayerName(' ana ', others)).toBe('DUPLICATE_NAME');
+    expect(checkPlayerName('MARKO', others)).toBe('DUPLICATE_NAME');
+  });
+
+  it('lets a player keep their own name when renaming (own name left out)', () => {
+    expect(checkPlayerName('ana', ['Marko'])).toBeNull();
   });
 });

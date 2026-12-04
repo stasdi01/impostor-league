@@ -6,7 +6,13 @@ export {
   type SetupErrorCode,
   type WordBankErrorCode,
 } from './errors';
-export { MAX_PLAYERS, MIN_IMPOSTORS, MIN_PLAYERS, maxImpostors } from './limits';
+export {
+  MAX_PLAYERS,
+  MIN_IMPOSTORS,
+  MIN_PLAYERS,
+  clampImpostorCount,
+  maxImpostors,
+} from './limits';
 export { pickStarter } from './pickStarter';
 export { getPool, poolKey } from './pools';
 export { createSeededRandom } from './random';
@@ -24,4 +30,10 @@ export type {
   WordCategory,
   WordEntry,
 } from './types';
-export { MAX_NAME_LENGTH, normalizeName, validateSetup } from './validateSetup';
+export {
+  MAX_NAME_LENGTH,
+  checkPlayerName,
+  normalizeName,
+  validateSetup,
+  type PlayerNameProblem,
+} from './validateSetup';

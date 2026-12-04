@@ -13,3 +13,11 @@ export function maxImpostors(mode: Mode, playerCount: number): number {
   const byPlayers = mode === 'impostor' ? playerCount - 2 : Math.floor((playerCount - 1) / 2);
   return Math.min(MAX_IMPOSTORS_ANY_MODE, byPlayers);
 }
+
+/**
+ * Keeps an impostor count inside the limits for a mode and player count (PRD 4.1):
+ * lowered to the most allowed when it is above, and never below one.
+ */
+export function clampImpostorCount(mode: Mode, playerCount: number, impostorCount: number): number {
+  return Math.max(MIN_IMPOSTORS, Math.min(impostorCount, maxImpostors(mode, playerCount)));
+}
