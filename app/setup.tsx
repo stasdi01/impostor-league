@@ -1,8 +1,9 @@
 import { useRouter } from 'expo-router';
-import { Text, View } from 'react-native';
+import { ScrollView, Text, View } from 'react-native';
 
 import { IconButton } from '@/components/IconButton';
 import { BackIcon } from '@/components/icons';
+import { PlayersSection } from '@/components/PlayersSection';
 import { Screen } from '@/components/Screen';
 import { colors } from '@/theme';
 
@@ -19,6 +20,9 @@ export default function SetupScreen() {
           Game setup
         </Text>
       </View>
+      <ScrollView className="flex-1" keyboardShouldPersistTaps="handled">
+        <PlayersSection />
+      </ScrollView>
     </Screen>
   );
 }

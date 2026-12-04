@@ -20,6 +20,10 @@ export const colors = {
   onCrewBadge: '#4D3F27',
   /** Hint pill on the impostor card: white at 16% over the impostor purple. */
   impostorHintPill: '#FFFFFF29',
+  /** Dims the screen behind a dialog: black at 70%. */
+  scrim: '#000000B3',
+  /** Error messages. Soft red, kept apart from the orange accent, which means "go". */
+  error: '#F87171',
 } as const;
 
 export type ColorToken = keyof typeof colors;

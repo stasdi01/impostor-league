@@ -24,6 +24,8 @@ describe('tailwindTheme', () => {
       'crew-badge': colors.crewBadge,
       'on-crew-badge': colors.onCrewBadge,
       'impostor-hint-pill': colors.impostorHintPill,
+      scrim: colors.scrim,
+      error: colors.error,
     });
   });
 
