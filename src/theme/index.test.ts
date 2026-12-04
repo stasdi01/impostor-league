@@ -5,6 +5,7 @@ describe('theme index', () => {
     expect(Object.keys(theme).sort()).toEqual(
       [
         'colors',
+        'controlHeight',
         'fontSize',
         'fonts',
         'fontSources',

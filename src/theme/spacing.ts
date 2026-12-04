@@ -24,5 +24,13 @@ export const radius = {
   pill: 999,
 } as const;
 
+/** Fixed heights of controls from the design canvas. Used as `h-button`, `h-segment`. */
+export const controlHeight = {
+  /** Full-width buttons: "New game", "Start game", "Done, pass the phone". */
+  button: 58,
+  /** One option in a segmented control. */
+  segment: 40,
+} as const;
+
 /** Minimum size of any touch target (PRD 6.5). */
 export const touchTarget = 44;

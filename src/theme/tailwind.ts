@@ -1,6 +1,6 @@
 import { colors } from './colors';
 import { fontSize, fonts } from './fonts';
-import { radius, spacing } from './spacing';
+import { controlHeight, radius, spacing } from './spacing';
 
 const kebab = (key: string) => key.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
 
@@ -29,5 +29,8 @@ export const tailwindTheme = {
     'body-regular': [fonts.body.regular],
     'body-medium': [fonts.body.medium],
     'body-semibold': [fonts.body.semibold],
+  },
+  extend: {
+    height: px(controlHeight),
   },
 };

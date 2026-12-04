@@ -1,6 +1,6 @@
 import { colors } from './colors';
 import { fontSize, fonts } from './fonts';
-import { radius, spacing } from './spacing';
+import { controlHeight, radius, spacing } from './spacing';
 import { tailwindTheme } from './tailwind';
 
 describe('tailwindTheme', () => {
@@ -33,6 +33,13 @@ describe('tailwindTheme', () => {
     expect(tailwindTheme.borderRadius.button).toBe(`${radius.button}px`);
     expect(tailwindTheme.fontSize.display).toBe(`${fontSize.display}px`);
     expect(Object.keys(tailwindTheme.fontSize)).toHaveLength(Object.keys(fontSize).length);
+  });
+
+  it('adds the control heights as h-button and h-segment', () => {
+    expect(tailwindTheme.extend.height).toEqual({
+      button: `${controlHeight.button}px`,
+      segment: `${controlHeight.segment}px`,
+    });
   });
 
   it('maps every font family class to a loaded font', () => {
