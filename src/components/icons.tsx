@@ -94,3 +94,21 @@ export function MaskIcon(props: IconProps) {
     </Icon>
   );
 }
+
+/** Setup: fewer impostors (the canvas draws it as a "−" character). */
+export function MinusIcon(props: IconProps) {
+  return (
+    <Icon {...props} strokeWidth={2}>
+      <Path d="M5 12h14" />
+    </Icon>
+  );
+}
+
+/** Setup: more impostors (the canvas draws it as a "+" character). */
+export function PlusIcon(props: IconProps) {
+  return (
+    <Icon {...props} strokeWidth={2}>
+      <Path d="M12 5v14M5 12h14" />
+    </Icon>
+  );
+}

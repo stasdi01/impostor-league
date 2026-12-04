@@ -15,9 +15,18 @@ export function maxImpostors(mode: Mode, playerCount: number): number {
 }
 
 /**
+ * The impostor counts the Setup stepper can offer for a mode and player count: from one up to
+ * maxImpostors, but never below one, even before there are enough players to start.
+ */
+export function impostorRange(mode: Mode, playerCount: number): { min: number; max: number } {
+  return { min: MIN_IMPOSTORS, max: Math.max(MIN_IMPOSTORS, maxImpostors(mode, playerCount)) };
+}
+
+/**
  * Keeps an impostor count inside the limits for a mode and player count (PRD 4.1):
  * lowered to the most allowed when it is above, and never below one.
  */
 export function clampImpostorCount(mode: Mode, playerCount: number, impostorCount: number): number {
-  return Math.max(MIN_IMPOSTORS, Math.min(impostorCount, maxImpostors(mode, playerCount)));
+  const { min, max } = impostorRange(mode, playerCount);
+  return Math.max(min, Math.min(impostorCount, max));
 }

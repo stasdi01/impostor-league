@@ -3,6 +3,7 @@ import { ScrollView, Text, View } from 'react-native';
 
 import { IconButton } from '@/components/IconButton';
 import { BackIcon } from '@/components/icons';
+import { ImpostorsSection } from '@/components/ImpostorsSection';
 import { ModeSection } from '@/components/ModeSection';
 import { PlayersSection } from '@/components/PlayersSection';
 import { Screen } from '@/components/Screen';
@@ -26,6 +27,7 @@ export default function SetupScreen() {
         <PlayersSection />
         <SportCategorySection />
         <ModeSection />
+        <ImpostorsSection />
       </ScrollView>
     </Screen>
   );

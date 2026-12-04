@@ -1,8 +1,26 @@
 import { render, screen } from '@testing-library/react-native';
 
-import { BackIcon, BallIcon, CloseIcon, FingerprintIcon, MaskIcon, SettingsIcon } from './icons';
+import {
+  BackIcon,
+  BallIcon,
+  CloseIcon,
+  FingerprintIcon,
+  MaskIcon,
+  MinusIcon,
+  PlusIcon,
+  SettingsIcon,
+} from './icons';
 
-const icons = { BackIcon, BallIcon, CloseIcon, FingerprintIcon, MaskIcon, SettingsIcon };
+const icons = {
+  BackIcon,
+  BallIcon,
+  CloseIcon,
+  FingerprintIcon,
+  MaskIcon,
+  MinusIcon,
+  PlusIcon,
+  SettingsIcon,
+};
 
 describe('icons', () => {
   it.each(Object.entries(icons))('%s draws at the given size and color', async (_, Icon) => {

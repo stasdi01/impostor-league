@@ -3,6 +3,7 @@ import {
   MIN_IMPOSTORS,
   MIN_PLAYERS,
   clampImpostorCount,
+  impostorRange,
   maxImpostors,
 } from './limits';
 import type { Mode } from './types';
@@ -88,5 +89,23 @@ describe('clampImpostorCount', () => {
   it('never goes below one impostor', () => {
     expect(clampImpostorCount('impostor', 6, 0)).toBe(MIN_IMPOSTORS);
     expect(clampImpostorCount('different-player', 2, 1)).toBe(MIN_IMPOSTORS);
+  });
+});
+
+describe('impostorRange', () => {
+  it('goes from one to maxImpostors for every mode and player count from 3 to 15', () => {
+    for (const mode of modes) {
+      for (const players of playerCounts) {
+        expect(impostorRange(mode, players)).toEqual({ min: 1, max: maxImpostors(mode, players) });
+      }
+    }
+  });
+
+  it('still offers one impostor before there are enough players', () => {
+    for (const mode of modes) {
+      for (const players of [0, 1, 2]) {
+        expect(impostorRange(mode, players)).toEqual({ min: 1, max: 1 });
+      }
+    }
   });
 });

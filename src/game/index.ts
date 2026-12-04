@@ -11,6 +11,7 @@ export {
   MIN_IMPOSTORS,
   MIN_PLAYERS,
   clampImpostorCount,
+  impostorRange,
   maxImpostors,
 } from './limits';
 export { pickStarter } from './pickStarter';
