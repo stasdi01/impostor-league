@@ -1,17 +1,57 @@
-import { Text } from 'react-native';
+import { Redirect, useRouter } from 'expo-router';
+import { Text, View } from 'react-native';
 
+import { Button } from '@/components/Button';
+import { RevealCard } from '@/components/RevealCard';
+import { modeLabel, wordInfo } from '@/components/roundLabels';
 import { Screen } from '@/components/Screen';
 import { useRoundStore } from '@/store/roundStore';
 
-/** The card screen. For now it only says whose turn it is; the card comes next. */
+/** One player's turn: hold the card to see it, then pass the phone (PRD 5.4). */
 export default function CardsScreen() {
-  const name = useRoundStore((state) => state.round?.cards[state.cardIndex]?.player);
+  const router = useRouter();
+  const round = useRoundStore((state) => state.round);
+  const cardIndex = useRoundStore((state) => state.cardIndex);
+  const revealedOnce = useRoundStore((state) => state.revealedOnce);
+  const markRevealed = useRoundStore((state) => state.markRevealed);
+  const nextCard = useRoundStore((state) => state.nextCard);
+
+  const card = round?.cards[cardIndex];
+  if (!round || !card) {
+    // No round is running, e.g. after the app was restarted: go back to Setup.
+    return <Redirect href="/setup" />;
+  }
+
+  const done = () => {
+    if (!nextCard()) {
+      router.replace('/game/starter');
+    }
+  };
 
   return (
     <Screen testID="cards-screen">
-      <Text role="heading" className="font-heading-bold text-heading text-text">
-        {name}&apos;s turn
+      <Text className="mt-6 text-center font-body-regular text-label text-text-muted">
+        {modeLabel(round.mode)} · player {cardIndex + 1} of {round.cards.length}
       </Text>
+      <Text
+        role="heading"
+        className="mb-8 mt-1 text-center font-heading-bold text-heading text-text"
+      >
+        {card.player}&apos;s turn
+      </Text>
+      <RevealCard
+        key={cardIndex}
+        card={card}
+        wordInfo={wordInfo(round.word)}
+        onReveal={markRevealed}
+      />
+      <Text className="mt-4 text-center font-body-regular text-label text-text-muted">
+        {round.mode === 'impostor'
+          ? 'Let go to hide it again'
+          : 'Every card looks the same in this mode'}
+      </Text>
+      <View className="flex-1" />
+      {revealedOnce && <Button label="Done, pass the phone" variant="secondary" onPress={done} />}
     </Screen>
   );
 }
