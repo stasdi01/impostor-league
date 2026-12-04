@@ -78,7 +78,8 @@ package. JavaScript changes load from the dev server.
 - Game engine: 100% test coverage
 - Rest of the app: 85%+ coverage
 - End-to-end flows for full rounds in both modes
-- CI runs on every push
+- CI runs typecheck, lint, tests and word bank checks on every push
+- Every push to `main` also builds a release APK and runs all Maestro flows on an Android emulator in CI
 
 ### End-to-end tests (Android)
 
@@ -105,6 +106,10 @@ The Maestro flows in `.maestro/` run against the app on an Android emulator.
    ```
 
    Screenshots and reports are saved in `e2e-output/`.
+
+In CI, the `E2E` workflow does the same on every push to `main` and can be
+started by hand from the Actions tab. Its screenshots and reports are saved as
+the `maestro-output` artifact.
 
 ## Builds
 
