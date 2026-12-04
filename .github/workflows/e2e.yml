@@ -51,6 +51,11 @@ jobs:
         working-directory: android
         run: ./gradlew assembleRelease -PreactNativeArchitectures=x86_64
 
+      # The Gradle daemon would keep using memory and CPU the emulator needs.
+      - name: Stop the Gradle daemon
+        working-directory: android
+        run: ./gradlew --stop
+
       - name: Install Maestro
         run: |
           curl -fsSL "https://get.maestro.mobile.dev" | bash
@@ -62,14 +67,35 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
+      # Without hardware acceleration the emulator is so slow that Android itself stops
+      # responding, so fail here instead of running the flows.
+      - name: Check that the emulator can use KVM
+        run: |
+          emulator="$ANDROID_HOME/emulator/emulator"
+          if [ ! -x "$emulator" ]; then
+            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" emulator > /dev/null
+          fi
+          if ! result=$("$emulator" -accel-check 2>&1); then
+            echo "::error title=No emulator acceleration::$(echo "$result" | tr '\n' ' ')"
+            exit 1
+          fi
+          echo "::notice title=Emulator acceleration::$(echo "$result" | tr '\n' ' ')"
+
       - name: Run the Maestro flows
         uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 35
+          # A light, stable image: Google APIs without the Play Store.
+          api-level: 34
           target: google_apis
           arch: x86_64
           # A modern phone screen, like the phones the app is made for.
           profile: pixel_7
+          # The runner has 4 cores and 16 GB of memory.
+          cores: 3
+          ram-size: 4096M
+          heap-size: 512M
+          disk-size: 6000M
+          emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim -camera-back none -camera-front none
           disable-animations: true
           script: bash scripts/e2e-ci.sh
 
