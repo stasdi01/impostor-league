@@ -68,6 +68,8 @@ jobs:
           api-level: 35
           target: google_apis
           arch: x86_64
+          # A modern phone screen, like the phones the app is made for.
+          profile: pixel_7
           disable-animations: true
           script: bash scripts/e2e-ci.sh
 
