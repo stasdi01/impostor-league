@@ -1,0 +1,19 @@
+# How to play opens from Home, shows the steps and both modes, and "Got it" goes back.
+appId: com.stasdi.impostorleague
+tags:
+  - other
+---
+- runFlow: subflows/launch.yaml
+- tapOn: 'How to play'
+- assertVisible: 'Pass the phone around. Each player holds the card to see their word.'
+- assertVisible: 'Tap reveal to see who it really was.'
+- assertVisible: 'Two modes'
+- assertVisible: 'Different player'
+- takeScreenshot: how-to-play
+- tapOn: 'Got it'
+- assertVisible:
+    id: 'home-screen'
+- tapOn: 'How to play'
+- tapOn: 'Close'
+- assertVisible:
+    id: 'home-screen'
