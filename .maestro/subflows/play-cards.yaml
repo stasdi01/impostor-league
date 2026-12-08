@@ -1,0 +1,15 @@
+# On the first card of a round with Marko, Ana and Jovan: each player holds their card, lets
+# go, and passes the phone. Ends on Who starts.
+appId: com.stasdi.impostorleague
+---
+- assertVisible: "Marko's turn"
+- longPressOn: 'Press and hold to reveal your card'
+- assertVisible: 'Hold to reveal'
+- tapOn: 'Done, pass the phone'
+- assertVisible: "Ana's turn"
+- longPressOn: 'Press and hold to reveal your card'
+- tapOn: 'Done, pass the phone'
+- assertVisible: "Jovan's turn"
+- longPressOn: 'Press and hold to reveal your card'
+- tapOn: 'Done, pass the phone'
+- assertVisible: 'Everyone has seen their card'

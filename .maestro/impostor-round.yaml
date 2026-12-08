@@ -1,0 +1,24 @@
+# A full round in Impostor mode: cards, Who starts, Result with the word.
+appId: com.stasdi.impostorleague
+tags:
+  - round
+---
+- runFlow: subflows/launch.yaml
+- runFlow: subflows/add-three-players.yaml
+- tapOn: 'Start game'
+- assertVisible: 'Impostor mode · player 1 of 3'
+- runFlow: subflows/play-cards.yaml
+
+# The spin stops, then "Reveal impostor" appears
+- extendedWaitUntil:
+    visible: 'Reveal impostor'
+    timeout: 10000
+- takeScreenshot: who-starts
+- tapOn: 'Reveal impostor'
+
+- extendedWaitUntil:
+    visible: 'The word was'
+    timeout: 10000
+- assertVisible: 'The impostor was'
+- assertNotVisible: 'Everyone had'
+- takeScreenshot: result-impostor

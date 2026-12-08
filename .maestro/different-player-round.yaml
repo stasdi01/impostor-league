@@ -1,0 +1,25 @@
+# A full round in Different player mode: cards, Who starts, Result with both words.
+appId: com.stasdi.impostorleague
+tags:
+  - round
+---
+- runFlow: subflows/launch.yaml
+- runFlow: subflows/add-three-players.yaml
+- tapOn: 'Different player'
+- tapOn: 'Start game'
+- assertVisible: 'Different player · player 1 of 3'
+- assertVisible: 'Every card looks the same in this mode'
+- runFlow: subflows/play-cards.yaml
+
+- extendedWaitUntil:
+    visible: 'Reveal impostor'
+    timeout: 10000
+- tapOn: 'Reveal impostor'
+
+- extendedWaitUntil:
+    visible: 'Everyone had'
+    timeout: 10000
+- assertVisible: 'The impostor was'
+- assertVisible: '(Marko|Ana|Jovan) had'
+- assertNotVisible: 'The word was'
+- takeScreenshot: result-different
