@@ -1,4 +1,5 @@
-"""Prints the steps up to the first failed one, for every failed Maestro flow (used by e2e-ci.sh)."""
+"""Prints the steps up to the first failed one, with how long each took, for every failed Maestro
+flow (used by e2e-ci.sh)."""
 
 import json
 import pathlib
@@ -21,7 +22,9 @@ for path in sorted(pathlib.Path(sys.argv[1]).rglob("commands*.json")):
     print(f"Steps of {path.parent.name} up to the failure:")
     for step in steps[max(0, failed[0] + 1 - STEPS_TO_SHOW) : failed[0] + 1]:
         meta = step["metadata"]
-        line = f"  {meta.get('status')}: {describe(step['command'])}"
+        duration = meta.get("duration")
+        took = f" ({duration} ms)" if duration is not None else ""
+        line = f"  {meta.get('status')}{took}: {describe(step['command'])}"
         error = meta.get("error", {})
         if isinstance(error, dict) and error.get("message"):
             line += f" -> {error['message']}"
