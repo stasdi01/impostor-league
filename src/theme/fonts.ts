@@ -37,6 +37,8 @@ export const fontSize = {
   'title-sm': 20,
   /** Screen titles and the impostor count: "Game setup". */
   title: 26,
+  /** The word on Result: "The word was Luka Modrić". */
+  'result-word': 28,
   /** Impostor card role line: "You're the impostor". */
   role: 32,
   /** Card screen heading: "Ana's turn". */
