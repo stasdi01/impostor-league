@@ -1,7 +1,9 @@
-import { act } from '@testing-library/react-native';
+import { act, userEvent } from '@testing-library/react-native';
 import { renderRouter, screen } from 'expo-router/testing-library';
+import { BackHandler } from 'react-native';
 
 import GameLayout from '../../app/game/_layout';
+import CardsScreen from '../../app/game/cards';
 import ResultScreen from '../../app/game/result';
 import SetupScreen from '../../app/setup';
 import { initials } from '@/components/initials';
@@ -24,7 +26,12 @@ function startRound(impostorCount = 1, mode: Mode = 'impostor') {
 
 function renderResult() {
   return renderRouter(
-    { setup: SetupScreen, 'game/_layout': GameLayout, 'game/result': ResultScreen },
+    {
+      setup: SetupScreen,
+      'game/_layout': GameLayout,
+      'game/cards': CardsScreen,
+      'game/result': ResultScreen,
+    },
     { initialUrl: '/game/result' },
   );
 }
@@ -120,5 +127,70 @@ describe('Result, Different player mode', () => {
     expect(screen.getByText(first!)).toBeOnTheScreen();
     expect(screen.getByText(second!)).toBeOnTheScreen();
     expect(screen.getByText(`${first} and ${second} had`)).toBeOnTheScreen();
+  });
+});
+
+describe('after the result', () => {
+  async function flushNavigation() {
+    await act(async () => {
+      jest.runOnlyPendingTimers();
+    });
+  }
+
+  it('Play again starts a new round with the same setup, at the first card', async () => {
+    const user = userEvent.setup();
+    const first = startRound(1, 'different-player');
+    const router = await renderResult();
+    await endPause();
+
+    await user.press(screen.getByRole('button', { name: 'Play again' }));
+    await flushNavigation();
+
+    const next = useRoundStore.getState().round!;
+    expect(router.getPathname()).toBe('/game/cards');
+    expect(next).not.toBe(first);
+    expect(next.word.id).not.toBe(first.word.id);
+    expect(next.mode).toBe('different-player');
+    expect(next.cards.map((card) => card.player)).toEqual(players);
+    expect(useRoundStore.getState().cardIndex).toBe(0);
+    expect(screen.getByRole('heading', { name: "Marko's turn" })).toBeOnTheScreen();
+  });
+
+  it('Change setup ends the round and opens Setup with everything filled in', async () => {
+    const user = userEvent.setup();
+    startRound(2, 'different-player');
+    const router = await renderResult();
+    await endPause();
+
+    await user.press(screen.getByRole('button', { name: 'Change setup' }));
+    await flushNavigation();
+
+    expect(router.getPathname()).toBe('/setup');
+    expect(useRoundStore.getState().round).toBeNull();
+    expect(useSetupStore.getState()).toMatchObject({
+      players,
+      mode: 'different-player',
+      impostorCount: 2,
+    });
+  });
+
+  it('the Android back button does the same as Change setup', async () => {
+    const addListener = jest.spyOn(BackHandler, 'addEventListener');
+    startRound();
+    const router = await renderResult();
+
+    const onBack = addListener.mock.calls
+      .filter(([event]) => event === 'hardwareBackPress')
+      .at(-1)?.[1];
+    let handled: boolean | null | undefined;
+    await act(async () => {
+      handled = onBack?.({ type: 'hardwareBackPress', timeStamp: 0 });
+    });
+    await flushNavigation();
+
+    expect(handled).toBe(true);
+    expect(router.getPathname()).toBe('/setup');
+    expect(useRoundStore.getState().round).toBeNull();
+    addListener.mockRestore();
   });
 });

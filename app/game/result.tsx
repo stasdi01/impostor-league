@@ -2,13 +2,14 @@ import { Redirect } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Text, View } from 'react-native';
 
+import { ResultActions } from '@/components/ResultActions';
 import { ResultImpostors } from '@/components/ResultImpostors';
 import { ResultWords } from '@/components/ResultWords';
 import { Screen } from '@/components/Screen';
 import { useRoundStore } from '@/store/roundStore';
 import { motion } from '@/theme';
 
-/** Result: after a short pause, who the impostor was and the word (PRD 5.6). */
+/** Result: after a short pause, who the impostor was and the word, then play again (PRD 5.6). */
 export default function ResultScreen() {
   const round = useRoundStore((state) => state.round);
   const [revealed, setRevealed] = useState(false);
@@ -52,6 +53,7 @@ export default function ResultScreen() {
           </>
         )}
       </View>
+      <ResultActions />
     </Screen>
   );
 }
