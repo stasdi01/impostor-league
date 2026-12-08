@@ -1,0 +1,14 @@
+# From Home: opens Setup and adds the players Marko, Ana and Jovan.
+appId: com.stasdi.impostorleague
+---
+- tapOn: 'New game'
+- tapOn: 'Add player'
+- inputText: 'Marko'
+- tapOn: 'Add'
+- tapOn: 'Add player'
+- inputText: 'Ana'
+- tapOn: 'Add'
+- tapOn: 'Add player'
+- inputText: 'Jovan'
+- tapOn: 'Add'
+- assertVisible: 'Players · 3'
