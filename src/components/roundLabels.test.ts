@@ -1,4 +1,4 @@
-import { modeLabel, wordInfo } from './roundLabels';
+import { joinNames, modeLabel, wordInfo } from './roundLabels';
 
 describe('modeLabel', () => {
   it('names both modes', () => {
@@ -15,5 +15,16 @@ describe('wordInfo', () => {
     ['basketball', 'club', 'Basketball · team'],
   ] as const)('%s %s is "%s"', (sport, category, expected) => {
     expect(wordInfo({ sport, category })).toBe(expected);
+  });
+});
+
+describe('joinNames', () => {
+  it.each([
+    [[], ''],
+    [['Jovan'], 'Jovan'],
+    [['Jovan', 'Mia'], 'Jovan and Mia'],
+    [['Jovan', 'Mia', 'Luka'], 'Jovan, Mia and Luka'],
+  ])('%j is "%s"', (names, expected) => {
+    expect(joinNames(names)).toBe(expected);
   });
 });

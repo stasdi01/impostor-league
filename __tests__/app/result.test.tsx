@@ -5,7 +5,7 @@ import GameLayout from '../../app/game/_layout';
 import ResultScreen from '../../app/game/result';
 import SetupScreen from '../../app/setup';
 import { initials } from '@/components/initials';
-import { createSeededRandom } from '@/game';
+import { createSeededRandom, type Mode } from '@/game';
 import { emptyHistory, useHistoryStore } from '@/store/historyStore';
 import { useRoundStore } from '@/store/roundStore';
 import { defaultSetup, useSetupStore } from '@/store/setupStore';
@@ -15,8 +15,8 @@ jest.mock('expo-keep-awake', () => ({ useKeepAwake: jest.fn() }));
 
 const players = ['Marko', 'Ana Marija', 'Jovan', 'Luka', 'Mia'];
 
-function startRound(impostorCount = 1) {
-  useSetupStore.setState({ ...defaultSetup, players, impostorCount });
+function startRound(impostorCount = 1, mode: Mode = 'impostor') {
+  useSetupStore.setState({ ...defaultSetup, players, impostorCount, mode });
   useHistoryStore.setState(emptyHistory);
   useRoundStore.getState().startRound(createSeededRandom(5));
   return useRoundStore.getState().round!;
@@ -77,9 +77,48 @@ describe('Result, Impostor mode', () => {
       .forEach((name) => expect(screen.queryByText(name)).not.toBeOnTheScreen());
   });
 
+  it('shows no "Everyone had" boxes', async () => {
+    startRound();
+    await renderResult();
+
+    await endPause();
+
+    expect(screen.queryByText('Everyone had')).not.toBeOnTheScreen();
+  });
+
   it('goes back to Setup when no round is running', async () => {
     const router = await renderResult();
 
     expect(router.getPathname()).toBe('/setup');
+  });
+});
+
+describe('Result, Different player mode', () => {
+  it('shows the impostor and both words side by side', async () => {
+    const round = startRound(1, 'different-player');
+    await renderResult();
+
+    await endPause();
+
+    const impostor = round.impostors[0]!;
+    expect(screen.getByText(impostor)).toBeOnTheScreen();
+    expect(screen.getByText('Everyone had')).toBeOnTheScreen();
+    expect(screen.getByText(round.word.name)).toBeOnTheScreen();
+    expect(screen.getByText(`${impostor} had`)).toBeOnTheScreen();
+    expect(screen.getByText(round.decoy!.name)).toBeOnTheScreen();
+    expect(screen.queryByText('The word was')).not.toBeOnTheScreen();
+  });
+
+  it('names every impostor in the second box when there are several', async () => {
+    const round = startRound(2, 'different-player');
+    await renderResult();
+
+    await endPause();
+
+    const [first, second] = round.impostors;
+    expect(screen.getByRole('heading', { name: 'The impostors were' })).toBeOnTheScreen();
+    expect(screen.getByText(first!)).toBeOnTheScreen();
+    expect(screen.getByText(second!)).toBeOnTheScreen();
+    expect(screen.getByText(`${first} and ${second} had`)).toBeOnTheScreen();
   });
 });
