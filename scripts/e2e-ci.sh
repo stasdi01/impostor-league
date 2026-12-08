@@ -38,7 +38,7 @@ wait_until_idle
 mkdir -p e2e-output
 adb install -r android/app/build/outputs/apk/release/app-release.apk || exit 1
 
-maestro test .maestro --test-output-dir=e2e-output 2>&1 | tee e2e-output/maestro.log
+maestro test .maestro -e RELEASE_BUILD=true --test-output-dir=e2e-output 2>&1 | tee e2e-output/maestro.log
 status=$?
 
 echo "::notice title=App launch to first screen::$(python3 scripts/e2e-launch-times.py e2e-output)"

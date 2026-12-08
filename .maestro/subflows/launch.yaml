@@ -4,6 +4,10 @@
 # (10.0.2.2 is the host computer as seen from the Android emulator),
 # without the floating dev tools button that covers the settings button.
 # If the dev menu still opens on the first launch, close it.
+#
+# A check like "when: visible" waits several seconds before it is skipped. CI runs a release build
+# and passes RELEASE_BUILD=true, so the development build checks are skipped at once there, and
+# the "isn't responding" safety net runs once, before the launch (the launcher froze at boot).
 appId: com.stasdi.impostorleague
 ---
 - runFlow: dismiss-anr.yaml
@@ -14,22 +18,25 @@ appId: com.stasdi.impostorleague
 - extendedWaitUntil:
     visible: 'New game|Development Build'
     timeout: 30000
-- runFlow: dismiss-anr.yaml
 - runFlow:
     when:
-      visible: 'Development Build'
+      true: ${typeof RELEASE_BUILD === 'undefined' || RELEASE_BUILD != 'true'}
     commands:
-      - openLink: 'impostorleague://?__expo_url=http%3A%2F%2F10.0.2.2%3A8081&__expo_disable_fab=1&__expo_disable_onboarding=1'
-      - extendedWaitUntil:
-          visible: 'Toggle performance monitor'
-          timeout: 60000
-          optional: true
       - runFlow:
           when:
-            visible: 'Toggle performance monitor'
+            visible: 'Development Build'
           commands:
-            - pressKey: back
-            - waitForAnimationToEnd
+            - openLink: 'impostorleague://?__expo_url=http%3A%2F%2F10.0.2.2%3A8081&__expo_disable_fab=1&__expo_disable_onboarding=1'
+            - extendedWaitUntil:
+                visible: 'Toggle performance monitor'
+                timeout: 60000
+                optional: true
+            - runFlow:
+                when:
+                  visible: 'Toggle performance monitor'
+                commands:
+                  - pressKey: back
+                  - waitForAnimationToEnd
 # Every flow starts on Home. A cold start on a slow CI emulator can take a while, so wait for it
 # (up to 30 s) before the flow's first step. These are waits, not retries: no Home, no pass.
 - extendedWaitUntil:
