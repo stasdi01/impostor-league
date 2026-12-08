@@ -3,6 +3,7 @@ import { render, screen } from '@testing-library/react-native';
 import {
   BackIcon,
   BallIcon,
+  ChevronIcon,
   CloseIcon,
   FingerprintIcon,
   MaskIcon,
@@ -14,6 +15,7 @@ import {
 const icons = {
   BackIcon,
   BallIcon,
+  ChevronIcon,
   CloseIcon,
   FingerprintIcon,
   MaskIcon,

@@ -24,6 +24,8 @@ export const colors = {
   scrim: '#000000B3',
   /** Error messages. Soft red, kept apart from the orange accent, which means "go". */
   error: '#F87171',
+  /** Track of a switch that is off, on the surface card. */
+  switchTrackOff: '#7D7870',
 } as const;
 
 export type ColorToken = keyof typeof colors;

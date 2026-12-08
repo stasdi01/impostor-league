@@ -81,6 +81,11 @@ describe('colors', () => {
     expect(contrastRatio(colors.addChipBorder, colors.bg)).toBeGreaterThanOrEqual(3);
   });
 
+  it('an off switch track has at least 3:1 contrast with the card, and the thumb shows on it', () => {
+    expect(contrastRatio(colors.switchTrackOff, colors.surface)).toBeGreaterThanOrEqual(3);
+    expect(contrastRatio(colors.text, colors.switchTrackOff)).toBeGreaterThanOrEqual(3);
+  });
+
   it('the error colour is clearly different from the accent (CIE76 delta E of at least 20)', () => {
     expect(deltaE(colors.error, colors.accent)).toBeGreaterThanOrEqual(20);
   });

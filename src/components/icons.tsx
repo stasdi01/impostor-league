@@ -66,6 +66,15 @@ export function BackIcon(props: IconProps) {
   );
 }
 
+/** Settings: a row that opens another screen. */
+export function ChevronIcon(props: IconProps) {
+  return (
+    <Icon {...props} strokeWidth={2}>
+      <Path d="M9 6l6 6-6 6" />
+    </Icon>
+  );
+}
+
 /** How to play and the card screen: close. */
 export function CloseIcon(props: IconProps) {
   return (

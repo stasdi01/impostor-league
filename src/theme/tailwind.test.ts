@@ -26,6 +26,7 @@ describe('tailwindTheme', () => {
       'impostor-hint-pill': colors.impostorHintPill,
       scrim: colors.scrim,
       error: colors.error,
+      'switch-track-off': colors.switchTrackOff,
     });
   });
 
