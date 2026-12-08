@@ -9,13 +9,19 @@ import re
 import sys
 
 STEPS_TO_SHOW = 12
-LOG_LINES_TO_SHOW = 20
+LOG_LINES_TO_SHOW = 15
 TEXTS_TO_SHOW = 40
 APP = "com.stasdi.impostorleague"
-LOG_PATTERN = re.compile(
-    rf"FATAL EXCEPTION|AndroidRuntime|ANR in|ReactNativeJS|Displayed {APP}|"
+# System lines about the app: started, shown, killed, crashed or frozen.
+SYSTEM_PATTERN = re.compile(
+    rf"FATAL EXCEPTION|Fatal signal|ANR in|Displayed {APP}|"
     rf"(Start proc|has died|Killing|Force stopping|crash).*{APP}|{APP}.*(died|crash)"
 )
+START_PATTERN = re.compile(rf"Start proc (\d+):{APP}")
+# "12-08 19:25:59.038 I/Tag( 1234): message": level and process id.
+# Warnings every start of the app prints, which say nothing about a failure.
+NOISE = re.compile(r"ViewManagerPropertyUpdater|ResourcesManager|CatalystInstance|is deprecated")
+LINE_PATTERN = re.compile(r"^\S+ \S+ ([VDIWEF])/[^(]*\(\s*(\d+)\)")
 
 
 def describe(command: dict) -> str:
@@ -25,11 +31,13 @@ def describe(command: dict) -> str:
 
 
 def screen_texts(flow_dir: pathlib.Path) -> list[str]:
-    """Texts in the screen hierarchy Maestro saved when the step failed."""
+    """Texts in the screen hierarchy Maestro saved when the step failed, without the status bar."""
     texts: list[str] = []
 
     def walk(node: dict) -> None:
         attributes = node.get("attributes", {})
+        if attributes.get("resource-id", "").startswith("com.android.systemui:"):
+            return
         for key in ("text", "accessibilityText", "resource-id"):
             value = attributes.get(key)
             if value:
@@ -42,12 +50,24 @@ def screen_texts(flow_dir: pathlib.Path) -> list[str]:
     return texts[:TEXTS_TO_SHOW]
 
 
-def log_lines(flow_dir: pathlib.Path) -> list[str]:
+def log_lines(flow_dir: pathlib.Path) -> tuple[list[str], list[str]]:
+    """System lines about the app, and the warnings and errors of the app's last process."""
     path = flow_dir / "logs" / "device-logcat.txt"
     if not path.exists():
-        return []
+        return [], []
     lines = path.read_text(errors="replace").splitlines()
-    return [line[:200] for line in lines if LOG_PATTERN.search(line)][-LOG_LINES_TO_SHOW:]
+    starts = [match.group(1) for line in lines if (match := START_PATTERN.search(line))]
+    app_pid = starts[-1] if starts else None
+
+    def from_app(line: str) -> bool:
+        match = LINE_PATTERN.match(line)
+        return bool(
+            match and match.group(2) == app_pid and match.group(1) in "WEF" and not NOISE.search(line)
+        )
+
+    system = [line[:200] for line in lines if SYSTEM_PATTERN.search(line)]
+    app = [line[:200] for line in lines if from_app(line)]
+    return system[-LOG_LINES_TO_SHOW:], app[-LOG_LINES_TO_SHOW:]
 
 
 for path in sorted(pathlib.Path(sys.argv[1]).rglob("commands*.json")):
@@ -68,8 +88,11 @@ for path in sorted(pathlib.Path(sys.argv[1]).rglob("commands*.json")):
         if isinstance(error, dict) and error.get("message"):
             line += f" -> {error['message']}"
         print(line)
+    system, app = log_lines(path.parent)
+    print("Device log, the app started, shown, killed, crashed or frozen:")
+    print("\n".join(f"  {line}" for line in system) if system else "  nothing")
+    print("Device log, warnings and errors of the app's last process:")
+    print("\n".join(f"  {line}" for line in app) if app else "  nothing")
     texts = screen_texts(path.parent)
-    print(f"Screen when it failed: {', '.join(texts) if texts else 'nothing (no app window or no hierarchy saved)'}")
-    logs = log_lines(path.parent)
-    print("Device log (crashes, freezes, app start):")
-    print("\n".join(f"  {line}" for line in logs) if logs else "  nothing matching")
+    empty = "nothing but the status bar (no readable window: a splash screen or a blank window)"
+    print(f"Screen when it failed: {', '.join(texts) if texts else empty}")

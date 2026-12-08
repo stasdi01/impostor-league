@@ -56,6 +56,14 @@ if [ "$status" -ne 0 ]; then
     echo "Texts on screen now:"
     adb exec-out uiautomator dump /dev/tty 2>/dev/null | grep -oE 'text="[^"]+"' | head -n 30
   } > e2e-output/failure.txt
+  # The annotation can be cut short, so the whole report also goes to the job log and the run's
+  # summary page.
+  echo "::group::Maestro failure report"
+  cat e2e-output/failure.txt
+  echo "::endgroup::"
+  if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
+    { echo '## Maestro failure report'; echo '```'; cat e2e-output/failure.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+  fi
   summary=$(sed 's/%/%25/g' e2e-output/failure.txt | awk '{printf "%s%%0A", $0}')
   echo "::error title=Maestro flows failed::${summary}"
 fi
