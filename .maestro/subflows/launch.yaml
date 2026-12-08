@@ -1,4 +1,4 @@
-# Starts the app from a clean install.
+# Starts the app from a clean install and waits for Home.
 # A release build opens the app straight away. A development build opens
 # its launcher first, so connect it to the local dev server
 # (10.0.2.2 is the host computer as seen from the Android emulator),
@@ -9,6 +9,11 @@ appId: com.stasdi.impostorleague
 - runFlow: dismiss-anr.yaml
 - launchApp:
     clearState: true
+# The first screen: Home in a release build, the launcher in a development build. CI reports how
+# long the launch and this wait took, as the app's cold start time.
+- extendedWaitUntil:
+    visible: 'New game|Development Build'
+    timeout: 30000
 - runFlow: dismiss-anr.yaml
 - runFlow:
     when:
@@ -25,3 +30,9 @@ appId: com.stasdi.impostorleague
           commands:
             - pressKey: back
             - waitForAnimationToEnd
+# Every flow starts on Home. A cold start on a slow CI emulator can take a while, so wait for it
+# (up to 30 s) before the flow's first step. These are waits, not retries: no Home, no pass.
+- extendedWaitUntil:
+    visible:
+      id: 'home-screen'
+    timeout: 30000

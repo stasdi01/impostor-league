@@ -41,6 +41,8 @@ adb install -r android/app/build/outputs/apk/release/app-release.apk || exit 1
 maestro test .maestro --test-output-dir=e2e-output 2>&1 | tee e2e-output/maestro.log
 status=$?
 
+echo "::notice title=App launch to first screen::$(python3 scripts/e2e-launch-times.py e2e-output)"
+
 # The Maestro launch subflow taps "Wait" on an "isn't responding" popup; say so when it did.
 popups=$(find e2e-output -name 'anr-popup*.png' | wc -l | tr -d ' ')
 if [ "$popups" -gt 0 ]; then
