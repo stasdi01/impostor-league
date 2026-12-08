@@ -13,6 +13,8 @@ type RoundData = {
   cardIndex: number;
   /** True once the current card was revealed, so "Done" can show (PRD 5.4). */
   revealedOnce: boolean;
+  /** True once Who starts has shown the starter, so the spin never runs again (PRD 4.4). */
+  starterShown: boolean;
 };
 
 type RoundActions = {
@@ -22,6 +24,7 @@ type RoundActions = {
    */
   startRound: (random?: Random) => void;
   markRevealed: () => void;
+  markStarterShown: () => void;
   /** Moves to the next player's card. Returns false when the last card is done. */
   nextCard: () => boolean;
   endRound: () => void;
@@ -29,7 +32,7 @@ type RoundActions = {
 
 export type RoundState = RoundData & RoundActions;
 
-const noRound: RoundData = { round: null, cardIndex: 0, revealedOnce: false };
+const noRound: RoundData = { round: null, cardIndex: 0, revealedOnce: false, starterShown: false };
 
 /** The round in progress (PRD 9.3). Kept in memory only, never saved. */
 export const useRoundStore = create<RoundState>()((set, get) => ({
@@ -45,10 +48,12 @@ export const useRoundStore = create<RoundState>()((set, get) => ({
       random,
     });
     useHistoryStore.getState().setHistory(nextHistory);
-    set({ round, cardIndex: 0, revealedOnce: false });
+    set({ round, cardIndex: 0, revealedOnce: false, starterShown: false });
   },
 
   markRevealed: () => set({ revealedOnce: true }),
+
+  markStarterShown: () => set({ starterShown: true }),
 
   nextCard: () => {
     const { round, cardIndex } = get();

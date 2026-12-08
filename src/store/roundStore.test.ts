@@ -16,7 +16,12 @@ beforeEach(() => {
 
 describe('roundStore', () => {
   it('has no round before one starts', () => {
-    expect(store()).toMatchObject({ round: null, cardIndex: 0, revealedOnce: false });
+    expect(store()).toMatchObject({
+      round: null,
+      cardIndex: 0,
+      revealedOnce: false,
+      starterShown: false,
+    });
   });
 
   it('starts a round from the saved setup, at the first card', () => {
@@ -53,10 +58,21 @@ describe('roundStore', () => {
     store().startRound(createSeededRandom(1));
     store().markRevealed();
     store().nextCard();
+    store().markStarterShown();
 
     store().startRound(createSeededRandom(2));
 
-    expect(store()).toMatchObject({ cardIndex: 0, revealedOnce: false });
+    expect(store()).toMatchObject({ cardIndex: 0, revealedOnce: false, starterShown: false });
+  });
+
+  it('remembers that the starter was shown, until the round ends', () => {
+    store().startRound(createSeededRandom(1));
+
+    store().markStarterShown();
+    expect(store().starterShown).toBe(true);
+
+    store().endRound();
+    expect(store().starterShown).toBe(false);
   });
 
   it('throws for a setup that cannot be played', () => {
@@ -96,7 +112,12 @@ describe('roundStore', () => {
 
     store().endRound();
 
-    expect(store()).toMatchObject({ round: null, cardIndex: 0, revealedOnce: false });
+    expect(store()).toMatchObject({
+      round: null,
+      cardIndex: 0,
+      revealedOnce: false,
+      starterShown: false,
+    });
   });
 
   it('is never saved on the phone', () => {
