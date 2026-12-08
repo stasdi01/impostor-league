@@ -6,8 +6,10 @@
 # If the dev menu still opens on the first launch, close it.
 appId: com.stasdi.impostorleague
 ---
+- runFlow: dismiss-anr.yaml
 - launchApp:
     clearState: true
+- runFlow: dismiss-anr.yaml
 - runFlow:
     when:
       visible: 'Development Build'

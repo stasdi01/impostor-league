@@ -1,0 +1,10 @@
+# Safety net only: if a slow emulator shows "<app> isn't responding" over the app, keep waiting.
+# The screenshot lets CI report every time this happened, so it never hides a problem quietly.
+appId: com.stasdi.impostorleague
+---
+- runFlow:
+    when:
+      visible: '.*isn.t responding.*'
+    commands:
+      - takeScreenshot: anr-popup
+      - tapOn: 'Wait'

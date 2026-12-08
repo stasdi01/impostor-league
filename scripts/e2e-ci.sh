@@ -41,6 +41,12 @@ adb install -r android/app/build/outputs/apk/release/app-release.apk || exit 1
 maestro test .maestro --test-output-dir=e2e-output 2>&1 | tee e2e-output/maestro.log
 status=$?
 
+# The Maestro launch subflow taps "Wait" on an "isn't responding" popup; say so when it did.
+popups=$(find e2e-output -name 'anr-popup*.png' | wc -l | tr -d ' ')
+if [ "$popups" -gt 0 ]; then
+  echo "::warning title=System popup dismissed::Maestro tapped Wait on an \"isn't responding\" popup in ${popups} flow(s)"
+fi
+
 if [ "$status" -ne 0 ]; then
   {
     grep -vE '^\s*$' e2e-output/maestro.log | tail -n 10
