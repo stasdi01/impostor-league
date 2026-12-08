@@ -1,0 +1,23 @@
+# Play again: a new round with the same players and mode, straight to the first card.
+appId: com.stasdi.impostorleague
+tags:
+  - round
+---
+- runFlow: subflows/launch.yaml
+- runFlow: subflows/add-three-players.yaml
+- tapOn: 'Different player'
+- tapOn: 'Start game'
+- runFlow: subflows/play-cards.yaml
+- runFlow: subflows/to-result.yaml
+- tapOn: 'Play again'
+
+# Straight to the first card, same mode, nothing revealed yet
+- assertVisible: 'Different player · player 1 of 3'
+- assertVisible: "Marko's turn"
+- assertVisible: 'Hold to reveal'
+- assertNotVisible: 'Done, pass the phone'
+
+# The second round plays through to its own result
+- runFlow: subflows/play-cards.yaml
+- runFlow: subflows/to-result.yaml
+- assertVisible: 'Everyone had'

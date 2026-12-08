@@ -1,0 +1,29 @@
+# Change setup (and the Android back button on Result) go back to Setup with everything filled in.
+appId: com.stasdi.impostorleague
+tags:
+  - round
+---
+- runFlow: subflows/launch.yaml
+- runFlow: subflows/add-three-players.yaml
+- tapOn: 'Different player'
+- tapOn: 'Start game'
+- runFlow: subflows/play-cards.yaml
+- runFlow: subflows/to-result.yaml
+- tapOn: 'Change setup'
+
+- assertVisible: 'Players · 3'
+- assertVisible: 'Marko'
+- assertVisible: 'Ana'
+- assertVisible: 'Jovan'
+- assertVisible:
+    text: 'Different player'
+    checked: true
+- takeScreenshot: setup-after-change
+
+# Android back on Result does the same
+- tapOn: 'Start game'
+- runFlow: subflows/play-cards.yaml
+- runFlow: subflows/to-result.yaml
+- pressKey: back
+- assertVisible: 'Players · 3'
+- assertVisible: 'Start game'

@@ -1,0 +1,13 @@
+# From Who starts: waits for the spin, reveals the impostor and waits for the result.
+appId: com.stasdi.impostorleague
+---
+- extendedWaitUntil:
+    visible: 'Reveal impostor'
+    timeout: 10000
+- tapOn: 'Reveal impostor'
+- extendedWaitUntil:
+    visible: 'Play again'
+    timeout: 10000
+- extendedWaitUntil:
+    visible: 'The impostors? (was|were)'
+    timeout: 10000
