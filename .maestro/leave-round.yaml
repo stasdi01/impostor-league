@@ -1,5 +1,6 @@
 # Round: a long hold hides the card again on release, and "Leave this round?" (from the close
-# button and from the Android back button) can stay in the round or go back to a filled Setup.
+# button and the Android back button, on the cards and on Who starts) can stay in the round or go
+# back to a filled Setup.
 appId: com.stasdi.impostorleague
 tags:
   - round
@@ -23,7 +24,14 @@ tags:
 - assertNotVisible: 'Leave this round\?'
 - assertVisible: "Marko's turn"
 
-# The Android back button asks the same question; Leave goes back to Setup, filled in
+# The Android back button asks the same question; back again closes the dialog (Stay)
+- pressKey: back
+- assertVisible: 'Leave this round\?'
+- pressKey: back
+- assertNotVisible: 'Leave this round\?'
+- assertVisible: "Marko's turn"
+
+# Leave goes back to Setup, filled in
 - pressKey: back
 - assertVisible: 'Leave this round\?'
 - tapOn: 'Leave'
@@ -31,3 +39,12 @@ tags:
 - assertVisible: 'Marko'
 - assertVisible: 'Start game'
 - takeScreenshot: setup-after-leave
+
+# Who starts has the same close button
+- tapOn: 'Start game'
+- runFlow: subflows/play-cards.yaml
+- tapOn: 'Leave this round'
+- assertVisible: 'Leave this round\?'
+- tapOn: 'Leave'
+- assertVisible: 'Players · 3'
+- assertVisible: 'Start game'
