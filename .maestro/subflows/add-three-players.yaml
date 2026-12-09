@@ -1,14 +1,18 @@
 # From Home: opens Setup and adds the players Marko, Ana and Jovan.
+# Each name is submitted with the keyboard's Done key: the dialog moves up while the keyboard
+# opens, so a tap on "Add" right after typing could miss it.
 appId: com.stasdi.impostorleague
 ---
 - tapOn: 'New game'
 - tapOn: 'Add player'
 - inputText: 'Marko'
-- tapOn: 'Add'
+- pressKey: Enter
+- assertVisible: 'Players · 1'
 - tapOn: 'Add player'
 - inputText: 'Ana'
-- tapOn: 'Add'
+- pressKey: Enter
+- assertVisible: 'Players · 2'
 - tapOn: 'Add player'
 - inputText: 'Jovan'
-- tapOn: 'Add'
+- pressKey: Enter
 - assertVisible: 'Players · 3'

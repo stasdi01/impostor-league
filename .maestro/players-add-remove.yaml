@@ -7,15 +7,21 @@ tags:
 - tapOn: 'New game'
 - assertVisible: 'Players · 0'
 
-# Add three players
+# Add three players with the "Add" button. The dialog moves up while the keyboard opens, so wait
+# for it to settle before tapping.
 - tapOn: 'Add player'
 - inputText: 'Marko'
+- waitForAnimationToEnd
 - tapOn: 'Add'
+- assertVisible: 'Players · 1'
 - tapOn: 'Add player'
 - inputText: 'Ana'
+- waitForAnimationToEnd
 - tapOn: 'Add'
+- assertVisible: 'Players · 2'
 - tapOn: 'Add player'
 - inputText: 'Jovan'
+- waitForAnimationToEnd
 - takeScreenshot: player-dialog-add
 - tapOn: 'Add'
 - assertVisible: 'Players · 3'
@@ -23,6 +29,7 @@ tags:
 # A duplicate name is rejected, in any case
 - tapOn: 'Add player'
 - inputText: 'ana'
+- waitForAnimationToEnd
 - tapOn: 'Add'
 - assertVisible: 'Someone in the group already has this name.'
 - takeScreenshot: player-dialog-duplicate
@@ -34,6 +41,7 @@ tags:
 - takeScreenshot: player-dialog-edit
 - eraseText
 - inputText: 'Mia'
+- waitForAnimationToEnd
 - tapOn: 'Save'
 - assertVisible: 'Mia'
 - assertNotVisible: 'Ana'
