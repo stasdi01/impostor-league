@@ -114,6 +114,16 @@ In CI, the `E2E` workflow does the same on every push to `main` and can be
 started by hand from the Actions tab. Its screenshots and reports are saved as
 the `maestro-output` artifact.
 
+The app follows the phone's Reduce motion setting: flips, spins and pops become
+simple fades. The CI emulator runs with its animations off, so CI tests the
+fades; a local `npm run e2e` with animations on tests the full motion.
+
+### Motion and the celebration
+
+Motion timings live in `src/theme/motion.ts`. The confetti on the result screen
+is made by this project, not downloaded: `node scripts/make-celebration.mjs`
+writes `assets/lottie/celebration.json` from the theme colours.
+
 ## Builds
 
 Builds run on [EAS Build](https://docs.expo.dev/build/introduction/), with three profiles in `eas.json`:
