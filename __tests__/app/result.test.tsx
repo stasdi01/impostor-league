@@ -1,6 +1,7 @@
 import { act, userEvent } from '@testing-library/react-native';
 import { renderRouter, screen } from 'expo-router/testing-library';
 import { BackHandler } from 'react-native';
+import * as Reanimated from 'react-native-reanimated';
 
 import GameLayout from '../../app/game/_layout';
 import CardsScreen from '../../app/game/cards';
@@ -69,6 +70,28 @@ describe('Result, Impostor mode', () => {
     await endPause();
 
     expect(haptics.impostorRevealed).toHaveBeenCalledTimes(1);
+  });
+
+  it('plays the celebration with the reveal, not during the pause', async () => {
+    startRound();
+    await renderResult();
+    expect(screen.queryByTestId('celebration', { includeHiddenElements: true })).toBeNull();
+
+    await endPause();
+
+    expect(screen.getByTestId('celebration', { includeHiddenElements: true })).toBeTruthy();
+  });
+
+  it('plays no celebration with Reduce motion', async () => {
+    const reduced = jest.spyOn(Reanimated, 'useReducedMotion').mockReturnValue(true);
+    startRound();
+    await renderResult();
+
+    await endPause();
+
+    expect(screen.queryByTestId('celebration', { includeHiddenElements: true })).toBeNull();
+    expect(screen.getByText('The word was')).toBeOnTheScreen();
+    reduced.mockRestore();
   });
 
   it('then shows the impostor with initials, and the word', async () => {

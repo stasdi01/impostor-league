@@ -26,3 +26,9 @@ jest.mock(
  * fails to load here and falls back to an empty module) is never used.
  */
 jest.mock('react-native-reanimated', () => jest.requireActual('./reanimatedMock'));
+
+/** Lottie draws natively; in tests the animation is a plain view with the same props. */
+jest.mock('lottie-react-native', () => {
+  const { View } = jest.requireActual<typeof import('react-native')>('react-native');
+  return { __esModule: true, default: View };
+});

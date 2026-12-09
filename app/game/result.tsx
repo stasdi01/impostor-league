@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import { Text, View } from 'react-native';
 import Animated, { Easing, FadeIn, ReduceMotion, ZoomIn } from 'react-native-reanimated';
 
+import { Celebration } from '@/components/Celebration';
 import { ResultActions } from '@/components/ResultActions';
 import { ResultImpostors } from '@/components/ResultImpostors';
 import { ResultWords } from '@/components/ResultWords';
@@ -39,7 +40,8 @@ function revealAnimations(motionPreference: MotionPreference) {
 export default function ResultScreen() {
   const round = useRoundStore((state) => state.round);
   const [revealed, setRevealed] = useState(false);
-  const { impostorsIn, wordsIn } = revealAnimations(useMotionPreference());
+  const motionPreference = useMotionPreference();
+  const { impostorsIn, wordsIn } = revealAnimations(motionPreference);
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -57,6 +59,8 @@ export default function ResultScreen() {
 
   return (
     <Screen testID="result-screen">
+      {/* Behind the content: the confetti comes out from behind the avatar. */}
+      {revealed && motionPreference === 'full' && <Celebration />}
       <View className="flex-1 items-center justify-center">
         <Text role="heading" className="font-body-regular text-body text-text-muted">
           {several ? 'The impostors were' : 'The impostor was'}
