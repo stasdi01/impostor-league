@@ -10,6 +10,11 @@ jest.mock('expo-haptics', () => ({
   NotificationFeedbackType: { Success: 'success' },
 }));
 
+const calls = {
+  impactAsync: Haptics.impactAsync,
+  notificationAsync: Haptics.notificationAsync,
+};
+
 describe('haptics (PRD 6.4)', () => {
   it.each([
     ['cardFlip', 'impactAsync', 'light'],
@@ -19,7 +24,7 @@ describe('haptics (PRD 6.4)', () => {
   ] as const)('%s plays %s(%s)', (moment, call, style) => {
     haptics[moment]();
 
-    expect(Haptics[call]).toHaveBeenCalledWith(style);
+    expect(calls[call]).toHaveBeenCalledWith(style);
   });
 
   it('spinTick plays a selection tick', () => {
