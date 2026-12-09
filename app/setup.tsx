@@ -1,5 +1,6 @@
 import { useRouter } from 'expo-router';
 import { ScrollView, Text, View } from 'react-native';
+import Animated, { LinearTransition } from 'react-native-reanimated';
 
 import { IconButton } from '@/components/IconButton';
 import { BackIcon } from '@/components/icons';
@@ -9,10 +10,13 @@ import { PlayersSection } from '@/components/PlayersSection';
 import { Screen } from '@/components/Screen';
 import { StartGame } from '@/components/StartGame';
 import { SportCategorySection } from '@/components/SportCategorySection';
-import { colors } from '@/theme';
+import { useMotionPreference } from '@/components/useMotionPreference';
+import { colors, motion } from '@/theme';
 
 export default function SetupScreen() {
   const router = useRouter();
+  const sectionsLayout =
+    useMotionPreference() === 'full' ? LinearTransition.duration(motion.chipIn) : undefined;
 
   return (
     <Screen testID="setup-screen">
@@ -26,9 +30,12 @@ export default function SetupScreen() {
       </View>
       <ScrollView className="flex-1" keyboardShouldPersistTaps="handled">
         <PlayersSection />
-        <SportCategorySection />
-        <ModeSection />
-        <ImpostorsSection />
+        {/* When the chip list gains or loses a row, the sections below glide along with it. */}
+        <Animated.View layout={sectionsLayout}>
+          <SportCategorySection />
+          <ModeSection />
+          <ImpostorsSection />
+        </Animated.View>
       </ScrollView>
       <StartGame />
     </Screen>
