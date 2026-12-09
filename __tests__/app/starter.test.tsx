@@ -1,6 +1,6 @@
 import { act, userEvent } from '@testing-library/react-native';
 import { renderRouter, screen } from 'expo-router/testing-library';
-import { Alert, BackHandler } from 'react-native';
+import { BackHandler } from 'react-native';
 
 import GameLayout from '../../app/game/_layout';
 import ResultScreen from '../../app/game/result';
@@ -112,7 +112,6 @@ describe('Who starts', () => {
   });
 
   it('asks "Leave this round?" on the Android back button', async () => {
-    jest.spyOn(Alert, 'alert').mockImplementation(() => {});
     const addListener = jest.spyOn(BackHandler, 'addEventListener');
     startRound();
     await renderStarter();
@@ -126,12 +125,18 @@ describe('Who starts', () => {
     });
 
     expect(handled).toBe(true);
-    expect(Alert.alert).toHaveBeenCalledWith(
-      'Leave this round?',
-      expect.any(String),
-      expect.any(Array),
-    );
-    jest.restoreAllMocks();
+    expect(screen.getByRole('heading', { name: 'Leave this round?' })).toBeOnTheScreen();
+    addListener.mockRestore();
+  });
+
+  it('has the same close button as the cards, for phones without a back button', async () => {
+    const user = userEvent.setup();
+    startRound();
+    await renderStarter();
+
+    await user.press(screen.getByRole('button', { name: 'Leave this round' }));
+
+    expect(screen.getByRole('heading', { name: 'Leave this round?' })).toBeOnTheScreen();
   });
 
   it('goes back to Setup when no round is running', async () => {

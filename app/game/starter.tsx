@@ -4,7 +4,7 @@ import { Text, View } from 'react-native';
 import { Button } from '@/components/Button';
 import { Screen } from '@/components/Screen';
 import { SpinName } from '@/components/SpinName';
-import { useLeaveRound } from '@/components/useLeaveRound';
+import { LeaveRoundButton } from '@/components/LeaveRoundButton';
 import { useRoundStore } from '@/store/roundStore';
 import { fontSize } from '@/theme';
 
@@ -14,8 +14,6 @@ export default function StarterScreen() {
   const round = useRoundStore((state) => state.round);
   const starterShown = useRoundStore((state) => state.starterShown);
   const markStarterShown = useRoundStore((state) => state.markStarterShown);
-  // Android back asks "Leave this round?", like on the cards.
-  useLeaveRound();
 
   if (!round) {
     return <Redirect href="/setup" />;
@@ -23,7 +21,10 @@ export default function StarterScreen() {
 
   return (
     <Screen testID="starter-screen">
-      <Text className="mt-6 text-center font-body-regular text-label text-text-muted">
+      <View className="-ml-2 flex-row">
+        <LeaveRoundButton />
+      </View>
+      <Text className="-mt-4 text-center font-body-regular text-label text-text-muted">
         Everyone has seen their card
       </Text>
       <View className="flex-1 items-center justify-center">

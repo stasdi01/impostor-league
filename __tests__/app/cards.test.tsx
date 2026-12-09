@@ -1,6 +1,6 @@
 import { act, fireEvent, userEvent } from '@testing-library/react-native';
 import { renderRouter, screen } from 'expo-router/testing-library';
-import { Alert, type AlertButton, BackHandler } from 'react-native';
+import { BackHandler } from 'react-native';
 
 import CardsScreen from '../../app/game/cards';
 import SetupScreen from '../../app/setup';
@@ -117,34 +117,26 @@ describe('card screen', () => {
   });
 
   describe('leaving the round', () => {
-    async function pressAlertButton(text: string) {
-      const buttons = jest.mocked(Alert.alert).mock.calls.at(-1)?.[2] as AlertButton[];
+    const dialogTitle = { name: 'Leave this round?' };
+
+    async function flushNavigation() {
       await act(async () => {
-        buttons.find((button) => button.text === text)?.onPress?.();
         jest.runOnlyPendingTimers();
       });
     }
-
-    beforeEach(() => {
-      jest.spyOn(Alert, 'alert').mockImplementation(() => {});
-    });
-
-    afterEach(() => {
-      jest.restoreAllMocks();
-    });
 
     it('asks "Leave this round?" from the close button', async () => {
       const user = userEvent.setup();
       startRound();
       await renderCards();
+      expect(screen.queryByRole('heading', dialogTitle)).not.toBeOnTheScreen();
 
       await user.press(screen.getByRole('button', { name: 'Leave this round' }));
 
-      expect(Alert.alert).toHaveBeenCalledWith(
-        'Leave this round?',
-        expect.any(String),
-        expect.any(Array),
-      );
+      expect(screen.getByRole('heading', dialogTitle)).toBeOnTheScreen();
+      expect(
+        screen.getByText('You go back to setup. Your players and settings stay.'),
+      ).toBeOnTheScreen();
     });
 
     it('stays on the card when the player picks Stay', async () => {
@@ -153,9 +145,22 @@ describe('card screen', () => {
       const router = await renderCards();
 
       await user.press(screen.getByRole('button', { name: 'Leave this round' }));
-      await pressAlertButton('Stay');
+      await user.press(screen.getByRole('button', { name: 'Stay' }));
 
+      expect(screen.queryByRole('heading', dialogTitle)).not.toBeOnTheScreen();
       expect(router.getPathname()).toBe('/game/cards');
+      expect(useRoundStore.getState().round).not.toBeNull();
+    });
+
+    it('stays when the player taps outside the dialog', async () => {
+      const user = userEvent.setup();
+      startRound();
+      await renderCards();
+
+      await user.press(screen.getByRole('button', { name: 'Leave this round' }));
+      await user.press(screen.getByLabelText('Stay in this round'));
+
+      expect(screen.queryByRole('heading', dialogTitle)).not.toBeOnTheScreen();
       expect(useRoundStore.getState().round).not.toBeNull();
     });
 
@@ -165,7 +170,8 @@ describe('card screen', () => {
       const router = await renderCards();
 
       await user.press(screen.getByRole('button', { name: 'Leave this round' }));
-      await pressAlertButton('Leave');
+      await user.press(screen.getByRole('button', { name: 'Leave' }));
+      await flushNavigation();
 
       expect(router.getPathname()).toBe('/setup');
       expect(useRoundStore.getState().round).toBeNull();
@@ -185,16 +191,13 @@ describe('card screen', () => {
         .filter(([event]) => event === 'hardwareBackPress')
         .at(-1)?.[1];
       let handled: boolean | null | undefined;
-      act(() => {
+      await act(async () => {
         handled = onBack?.({ type: 'hardwareBackPress', timeStamp: 0 });
       });
 
       expect(handled).toBe(true);
-      expect(Alert.alert).toHaveBeenCalledWith(
-        'Leave this round?',
-        expect.any(String),
-        expect.any(Array),
-      );
+      expect(screen.getByRole('heading', dialogTitle)).toBeOnTheScreen();
+      addListener.mockRestore();
     });
   });
 });
