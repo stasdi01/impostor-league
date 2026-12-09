@@ -9,4 +9,8 @@ describe('motion', () => {
     expect(motion.pressScale).toBeGreaterThan(0.9);
     expect(motion.pressScale).toBeLessThan(1);
   });
+
+  it('keeps the press feedback quick', () => {
+    expect(motion.pressDuration).toBeLessThanOrEqual(150);
+  });
 });

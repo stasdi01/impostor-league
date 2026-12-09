@@ -10,6 +10,8 @@ export const motion = {
   overshootBezier: [0.34, 1.56, 0.64, 1],
   /** Scale of a button while pressed. */
   pressScale: 0.97,
+  /** How fast a button scales down when pressed and back when let go. */
+  pressDuration: 100,
   /** Scale of the final name when the Who starts spin stops. */
   whoStartsPopScale: 1.18,
 } as const;

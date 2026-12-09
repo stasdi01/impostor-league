@@ -1,6 +1,16 @@
 import { render, screen, userEvent } from '@testing-library/react-native';
 
+import { haptics } from '@/lib/haptics';
+
 import { Button } from './Button';
+
+jest.mock('@/lib/haptics', () => ({
+  haptics: { primaryButton: jest.fn() },
+}));
+
+beforeEach(() => {
+  jest.mocked(haptics.primaryButton).mockClear();
+});
 
 describe('Button', () => {
   it('shows its label as a button', async () => {
@@ -39,5 +49,23 @@ describe('Button', () => {
     await user.press(button);
 
     expect(onPress).not.toHaveBeenCalled();
+  });
+
+  it('gives a light haptic for a primary button', async () => {
+    const user = userEvent.setup();
+    await render(<Button label="New game" onPress={jest.fn()} />);
+
+    await user.press(screen.getByRole('button', { name: 'New game' }));
+
+    expect(haptics.primaryButton).toHaveBeenCalledTimes(1);
+  });
+
+  it('gives no haptic for a secondary button', async () => {
+    const user = userEvent.setup();
+    await render(<Button label="How to play" variant="secondary" onPress={jest.fn()} />);
+
+    await user.press(screen.getByRole('button', { name: 'How to play' }));
+
+    expect(haptics.primaryButton).not.toHaveBeenCalled();
   });
 });
