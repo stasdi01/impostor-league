@@ -12,7 +12,7 @@
     "format": "prettier --write .",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "e2e": "maestro test .maestro --test-output-dir=e2e-output",
+    "e2e": "bash scripts/e2e-run.sh",
     "validate:words": "jest src/data/wordBank.validate.test.ts --coverage=false",
     "check": "npm run typecheck && npm run lint && npm run test:coverage && npm run validate:words"
   },

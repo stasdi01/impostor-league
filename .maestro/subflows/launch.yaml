@@ -11,10 +11,13 @@
 appId: com.stasdi.impostorleague
 ---
 - runFlow: dismiss-anr.yaml
-# Clear the app's data first, then start it without stopping it again: launchApp's own stop removes
-# the app's task a moment later, which on a slow emulator could cancel the start, so the app never
-# opened.
-- clearState
+# scripts/e2e-run.sh (npm run e2e and CI) clears the app before each flow and waits until Android
+# has removed its old task, then passes APP_RESET=done. A flow run on its own clears the app here.
+- runFlow:
+    when:
+      true: ${typeof APP_RESET === 'undefined' || APP_RESET != 'done'}
+    commands:
+      - clearState
 - launchApp:
     stopApp: false
 # The first screen: Home in a release build, the launcher in a development build. CI reports how

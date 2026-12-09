@@ -105,7 +105,10 @@ The Maestro flows in `.maestro/` run against the app on an Android emulator.
    npm run e2e
    ```
 
-   Screenshots and reports are saved in `e2e-output/`.
+   The flows run one at a time. Before each one the app's data is cleared,
+   and the script waits until Android has fully closed the app, so every flow
+   starts from a fresh install. Screenshots and reports are saved in
+   `e2e-output/`.
 
 In CI, the `E2E` workflow does the same on every push to `main` and can be
 started by hand from the Actions tab. Its screenshots and reports are saved as
