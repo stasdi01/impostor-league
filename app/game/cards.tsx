@@ -1,6 +1,6 @@
 import { Redirect, useRouter } from 'expo-router';
 import { Text, View } from 'react-native';
-import Animated, { FadeIn } from 'react-native-reanimated';
+import Animated, { FadeIn, ReduceMotion } from 'react-native-reanimated';
 
 import { Button } from '@/components/Button';
 import { IconButton } from '@/components/IconButton';
@@ -63,8 +63,12 @@ export default function CardsScreen() {
       </Text>
       <View className="flex-1" />
       {revealedOnce && (
-        // Fades in after the first reveal (PRD 5.4, 6.3); appears at once with Reduce motion.
-        <Animated.View entering={FadeIn.duration(motion.doneButtonFadeIn)}>
+        // Fades in after the first reveal (PRD 5.4, 6.3). A fade is fine with Reduce motion too, and
+        // it must always run: left to follow the system setting, Reanimated kept the button
+        // invisible when Reduce motion was on.
+        <Animated.View
+          entering={FadeIn.duration(motion.doneButtonFadeIn).reduceMotion(ReduceMotion.Never)}
+        >
           <Button label="Done, pass the phone" variant="secondary" onPress={done} />
         </Animated.View>
       )}
