@@ -6,6 +6,8 @@ export const motion = {
   doneButtonFadeIn: 250,
   whoStartsSpin: 1500,
   resultPause: 800,
+  /** A simple fade, used instead of flips and spins with Reduce motion. */
+  fade: 200,
   /** Small overshoot used for the card flip (cubic-bezier control points). */
   overshootBezier: [0.34, 1.56, 0.64, 1],
   /** Scale of a button while pressed. */

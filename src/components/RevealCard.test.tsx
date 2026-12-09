@@ -2,7 +2,11 @@ import { fireEvent, render, screen } from '@testing-library/react-native';
 
 import type { Card } from '@/game';
 
+import { haptics } from '@/lib/haptics';
+
 import { RevealCard } from './RevealCard';
+
+jest.mock('@/lib/haptics', () => ({ haptics: { cardFlip: jest.fn() } }));
 
 const label = 'Press and hold to reveal your card';
 
@@ -76,5 +80,16 @@ describe('RevealCard', () => {
     expect(screen.getByText('Football · player')).toBeOnTheScreen();
     expect(screen.queryByText('Crewmate')).not.toBeOnTheScreen();
     expect(screen.queryByText("You're the impostor")).not.toBeOnTheScreen();
+  });
+
+  it('gives a light haptic each time the card opens, not when it closes', async () => {
+    jest.mocked(haptics.cardFlip).mockClear();
+    const card = await renderCard({ player: 'Ana', type: 'crewmate', word: 'Luka Modrić' });
+
+    await fireEvent(card, 'pressIn');
+    expect(haptics.cardFlip).toHaveBeenCalledTimes(1);
+
+    await fireEvent(card, 'pressOut');
+    expect(haptics.cardFlip).toHaveBeenCalledTimes(1);
   });
 });
