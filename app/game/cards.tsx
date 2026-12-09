@@ -1,5 +1,6 @@
 import { Redirect, useRouter } from 'expo-router';
 import { Text, View } from 'react-native';
+import Animated, { FadeIn } from 'react-native-reanimated';
 
 import { Button } from '@/components/Button';
 import { IconButton } from '@/components/IconButton';
@@ -9,7 +10,7 @@ import { modeLabel, wordInfo } from '@/components/roundLabels';
 import { Screen } from '@/components/Screen';
 import { useLeaveRound } from '@/components/useLeaveRound';
 import { useRoundStore } from '@/store/roundStore';
-import { colors } from '@/theme';
+import { colors, motion } from '@/theme';
 
 /** One player's turn: hold the card to see it, then pass the phone (PRD 5.4). */
 export default function CardsScreen() {
@@ -61,7 +62,12 @@ export default function CardsScreen() {
           : 'Every card looks the same in this mode'}
       </Text>
       <View className="flex-1" />
-      {revealedOnce && <Button label="Done, pass the phone" variant="secondary" onPress={done} />}
+      {revealedOnce && (
+        // Fades in after the first reveal (PRD 5.4, 6.3); appears at once with Reduce motion.
+        <Animated.View entering={FadeIn.duration(motion.doneButtonFadeIn)}>
+          <Button label="Done, pass the phone" variant="secondary" onPress={done} />
+        </Animated.View>
+      )}
     </Screen>
   );
 }
