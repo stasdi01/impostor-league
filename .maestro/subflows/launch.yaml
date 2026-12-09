@@ -11,8 +11,12 @@
 appId: com.stasdi.impostorleague
 ---
 - runFlow: dismiss-anr.yaml
+# Clear the app's data first, then start it without stopping it again: launchApp's own stop removes
+# the app's task a moment later, which on a slow emulator could cancel the start, so the app never
+# opened.
+- clearState
 - launchApp:
-    clearState: true
+    stopApp: false
 # The first screen: Home in a release build, the launcher in a development build. CI reports how
 # long the launch and this wait took, as the app's cold start time.
 - extendedWaitUntil:
