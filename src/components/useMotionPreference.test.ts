@@ -1,10 +1,8 @@
 import { act, renderHook } from '@testing-library/react-native';
 import { AccessibilityInfo } from 'react-native';
-import { useReducedMotion } from 'react-native-reanimated';
+import * as Reanimated from 'react-native-reanimated';
 
 import { useMotionPreference } from './useMotionPreference';
-
-jest.mock('react-native-reanimated', () => ({ useReducedMotion: jest.fn(() => false) }));
 
 function lastReduceMotionListener(spy: jest.SpyInstance) {
   return spy.mock.calls.filter(([event]) => event === 'reduceMotionChanged').at(-1)?.[1] as (
@@ -20,11 +18,12 @@ describe('useMotionPreference', () => {
   });
 
   it('uses fades from the first render when Reduce motion was on at app start', async () => {
-    jest.mocked(useReducedMotion).mockReturnValueOnce(true);
+    const atStart = jest.spyOn(Reanimated, 'useReducedMotion').mockReturnValue(true);
 
     const { result } = await renderHook(() => useMotionPreference());
 
     expect(result.current).toBe('fade');
+    atStart.mockRestore();
   });
 
   it('follows the setting when it changes while the app runs', async () => {
