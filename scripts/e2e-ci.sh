@@ -29,6 +29,15 @@ wait_until_idle() {
   done
   echo "::notice title=Emulator ready::load average ${load:-none} after ${waited} s. Readings:${readings}"
 
+  # The app follows Reduce motion, which Android reads from the transition animation scale. With
+  # the emulator's animations off (0) the flows test the "fade" path; the full motion path is
+  # tested locally with `npm run e2e`.
+  local scales
+  scales=$(for key in transition_animation_scale animator_duration_scale window_animation_scale; do
+    printf '%s=%s ' "$key" "$(shell settings get global "$key")"
+  done)
+  echo "::notice title=Animation scales::${scales}(0 = Reduce motion on: the app uses fades)"
+
   # Close anything the system left open, then start from the home screen.
   adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS > /dev/null
   adb shell input keyevent KEYCODE_HOME
