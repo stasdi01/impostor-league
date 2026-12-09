@@ -6,6 +6,8 @@ export const motion = {
   doneButtonFadeIn: 250,
   whoStartsSpin: 1500,
   resultPause: 800,
+  /** The impostor's avatar and name scaling in after the pause. */
+  resultScaleIn: 450,
   /** A player chip sliding in when added; the other chips move over in the same time. */
   chipIn: 220,
   /** A player chip shrinking out when removed. */

@@ -11,9 +11,13 @@ import { createSeededRandom, type Mode } from '@/game';
 import { emptyHistory, useHistoryStore } from '@/store/historyStore';
 import { useRoundStore } from '@/store/roundStore';
 import { defaultSetup, useSetupStore } from '@/store/setupStore';
+import { haptics } from '@/lib/haptics';
 import { motion } from '@/theme';
 
 jest.mock('expo-keep-awake', () => ({ useKeepAwake: jest.fn() }));
+jest.mock('@/lib/haptics', () => ({
+  haptics: { impostorRevealed: jest.fn(), primaryButton: jest.fn() },
+}));
 
 const players = ['Marko', 'Ana Marija', 'Jovan', 'Luka', 'Mia'];
 
@@ -54,6 +58,17 @@ describe('Result, Impostor mode', () => {
     expect(screen.getByRole('heading', { name: 'The impostor was…' })).toBeOnTheScreen();
     expect(screen.queryByText(round.impostors[0]!)).not.toBeOnTheScreen();
     expect(screen.queryByText('The word was')).not.toBeOnTheScreen();
+  });
+
+  it('gives a heavy haptic when the impostor is revealed, not before', async () => {
+    jest.mocked(haptics.impostorRevealed).mockClear();
+    startRound();
+    await renderResult();
+    expect(haptics.impostorRevealed).not.toHaveBeenCalled();
+
+    await endPause();
+
+    expect(haptics.impostorRevealed).toHaveBeenCalledTimes(1);
   });
 
   it('then shows the impostor with initials, and the word', async () => {
