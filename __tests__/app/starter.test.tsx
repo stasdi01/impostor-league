@@ -10,9 +10,15 @@ import { createSeededRandom } from '@/game';
 import { emptyHistory, useHistoryStore } from '@/store/historyStore';
 import { useRoundStore } from '@/store/roundStore';
 import { defaultSetup, useSetupStore } from '@/store/setupStore';
+import * as Reanimated from 'react-native-reanimated';
+
+import { haptics } from '@/lib/haptics';
 import { motion } from '@/theme';
 
 jest.mock('expo-keep-awake', () => ({ useKeepAwake: jest.fn() }));
+jest.mock('@/lib/haptics', () => ({
+  haptics: { spinTick: jest.fn(), spinStop: jest.fn(), primaryButton: jest.fn() },
+}));
 
 const players = ['Marko', 'Ana', 'Jovan', 'Luka'];
 
@@ -43,6 +49,8 @@ async function finishSpin() {
 
 beforeEach(() => {
   useRoundStore.getState().endRound();
+  jest.mocked(haptics.spinTick).mockClear();
+  jest.mocked(haptics.spinStop).mockClear();
 });
 
 describe('Who starts', () => {
@@ -130,5 +138,42 @@ describe('Who starts', () => {
     const router = await renderStarter();
 
     expect(router.getPathname()).toBe('/setup');
+  });
+
+  it('ticks with a haptic on every name and gives a success haptic when it stops', async () => {
+    startRound();
+    await renderStarter();
+
+    await finishSpin();
+
+    expect(jest.mocked(haptics.spinTick).mock.calls.length).toBeGreaterThan(5);
+    expect(haptics.spinStop).toHaveBeenCalledTimes(1);
+  });
+
+  describe('with Reduce motion', () => {
+    beforeEach(() => {
+      jest.spyOn(Reanimated, 'useReducedMotion').mockReturnValue(true);
+    });
+
+    afterEach(() => {
+      jest.restoreAllMocks();
+    });
+
+    it('shows no ticking names, then the starter after the same pause', async () => {
+      const starter = startRound();
+      await renderStarter();
+
+      expect(screen.getByLabelText('Picking who starts')).toHaveTextContent('');
+      players
+        .filter((name) => name !== starter)
+        .forEach((name) => expect(screen.queryByText(name)).not.toBeOnTheScreen());
+
+      await finishSpin();
+
+      expect(screen.getByLabelText(`${starter} starts`)).toHaveTextContent(starter);
+      expect(haptics.spinTick).not.toHaveBeenCalled();
+      expect(haptics.spinStop).toHaveBeenCalledTimes(1);
+      expect(screen.getByRole('button', { name: 'Reveal impostor' })).toBeOnTheScreen();
+    });
   });
 });

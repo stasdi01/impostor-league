@@ -20,4 +20,7 @@ export const motion = {
   pressDuration: 100,
   /** Scale of the final name when the Who starts spin stops. */
   whoStartsPopScale: 1.18,
+  /** The final name growing to the pop scale, then settling back. */
+  whoStartsPopIn: 180,
+  whoStartsPopOut: 220,
 } as const;
