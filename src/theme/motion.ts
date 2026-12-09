@@ -6,6 +6,10 @@ export const motion = {
   doneButtonFadeIn: 250,
   whoStartsSpin: 1500,
   resultPause: 800,
+  /** A player chip sliding in when added; the other chips move over in the same time. */
+  chipIn: 220,
+  /** A player chip shrinking out when removed. */
+  chipOut: 160,
   /** A simple fade, used instead of flips and spins with Reduce motion. */
   fade: 200,
   /** Small overshoot used for the card flip (cubic-bezier control points). */
